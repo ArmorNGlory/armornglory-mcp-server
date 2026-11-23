@@ -1,5 +1,1540 @@
 [
   {
+    "id": 10462963269887,
+    "title": "Walk in Love Pastel Tartan Faith Pajama Pants",
+    "handle": "walk-in-love-pastel-tartan-faith-pajama-pants",
+    "url": "https://armornglory.com/products/walk-in-love-pastel-tartan-faith-pajama-pants",
+    "productType": "All Over Prints",
+    "category": "Pajamas & Sleepwear",
+    "aesthetics": [
+      "Sacred Symbols"
+    ],
+    "occasions": [
+      "Everyday Wear"
+    ],
+    "scriptures": [
+      "Ephesians 5:2"
+    ],
+    "minPrice": 58.99,
+    "maxPrice": 58.99,
+    "priceFormatted": "$58.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-03-091b722c33",
+      "ArmorNGlory",
+      "Christian Pajamas",
+      "Ephesians 5:2",
+      "Faith Loungewear",
+      "Pastel Plaid Pajama Pants",
+      "Walk in Love"
+    ],
+    "publishedAt": "2026-11-22T22:13:29-08:00",
+    "createdAt": "2026-11-22T22:13:26-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17769724391287030577_2048.jpg?v=1795414448",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17769724391287030577_2048.jpg?v=1795414448",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17587138114539908059_2048.jpg?v=1795414450",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/15701072740831274539_2048.jpg?v=1795414451",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4109010862978242749_2048.jpg?v=1795414453"
+    ],
+    "options": [
+      {
+        "name": "Size",
+        "position": 1,
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ]
+      }
+    ],
+    "availableColors": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "variants": [
+      {
+        "id": 51209986244863,
+        "title": "XS",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "16622807906281238384",
+        "option1": "XS",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17769724391287030577_2048.jpg?v=1795414448",
+        "checkoutUrl": "https://armornglory.com/cart/51209986244863:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209986277631,
+        "title": "S",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "58930178715893974322",
+        "option1": "S",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17769724391287030577_2048.jpg?v=1795414448",
+        "checkoutUrl": "https://armornglory.com/cart/51209986277631:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209986310399,
+        "title": "M",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "10897759180127481558",
+        "option1": "M",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17769724391287030577_2048.jpg?v=1795414448",
+        "checkoutUrl": "https://armornglory.com/cart/51209986310399:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209986343167,
+        "title": "L",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "33680820307756686014",
+        "option1": "L",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17769724391287030577_2048.jpg?v=1795414448",
+        "checkoutUrl": "https://armornglory.com/cart/51209986343167:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209986375935,
+        "title": "XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "28011635755322098500",
+        "option1": "XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17769724391287030577_2048.jpg?v=1795414448",
+        "checkoutUrl": "https://armornglory.com/cart/51209986375935:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209986408703,
+        "title": "2XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "14436443144524978414",
+        "option1": "2XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17769724391287030577_2048.jpg?v=1795414448",
+        "checkoutUrl": "https://armornglory.com/cart/51209986408703:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209986441471,
+        "title": "3XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "18041947263237878950",
+        "option1": "3XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17769724391287030577_2048.jpg?v=1795414448",
+        "checkoutUrl": "https://armornglory.com/cart/51209986441471:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209986474239,
+        "title": "4XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "21857467642649053642",
+        "option1": "4XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17769724391287030577_2048.jpg?v=1795414448",
+        "checkoutUrl": "https://armornglory.com/cart/51209986474239:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Bring grace to slow mornings and cozy evenings with the Armor & Glory Walk in Love Pastel Tartan Faith Pajama Pants. Designed in soft blush pink, pearlescent ivory, and slate-blue tartan with “Walk in Love” printed on the upper left thigh, these brushed-poly lounge pants blend feminine pastel style with everyday biblical truth.",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": null,
+      "careInstructions": null,
+      "shippingInfo": null
+    },
+    "rawBody": "Bring grace to slow mornings and cozy evenings with the Armor & Glory Walk in Love Pastel Tartan Faith Pajama Pants. Designed in soft blush pink, pearlescent ivory, and slate-blue tartan with “Walk in Love” printed on the upper left thigh, these brushed-poly lounge pants blend feminine pastel style with everyday biblical truth.\n\n Material: 100% brushed polyester (5.6 oz/yd² / 190 g/m²) for ultra-soft drape\n\n Fit & Finish: Relaxed elastic waistband, full-wrap dye-sublimation print, bilaterally mirrored plaid across both legs\n\n Care: Machine wash cold with like colors; tumble dry low or hang dry"
+  },
+  {
+    "id": 10462963237119,
+    "title": "Faithful Pastel Windowpane Plaid Faith Pajama Pants",
+    "handle": "faithful-pastel-windowpane-plaid-faith-pajama-pants",
+    "url": "https://armornglory.com/products/faithful-pastel-windowpane-plaid-faith-pajama-pants",
+    "productType": "All Over Prints",
+    "category": "Pajamas & Sleepwear",
+    "aesthetics": [
+      "Sacred Symbols"
+    ],
+    "occasions": [
+      "Everyday Wear",
+      "Holiday & Easter Gift"
+    ],
+    "scriptures": [],
+    "minPrice": 58.99,
+    "maxPrice": 58.99,
+    "priceFormatted": "$58.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-02-0fc02ec53d",
+      "ArmorNGlory",
+      "Christian Gift",
+      "Christian Pajamas",
+      "Faith Loungewear",
+      "Faithful",
+      "Pastel Plaid Pajama Pants"
+    ],
+    "publishedAt": "2026-11-22T22:13:26-08:00",
+    "createdAt": "2026-11-22T22:13:22-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8547437626582809585_2048.jpg?v=1795414440",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8547437626582809585_2048.jpg?v=1795414440",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2878303936970822406_2048.jpg?v=1795414443",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/3440308769972216357_2048.jpg?v=1795414444",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17049673512674452785_2048.jpg?v=1795414446"
+    ],
+    "options": [
+      {
+        "name": "Size",
+        "position": 1,
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ]
+      }
+    ],
+    "availableColors": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "variants": [
+      {
+        "id": 51209985949951,
+        "title": "XS",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "77106904226332404743",
+        "option1": "XS",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8547437626582809585_2048.jpg?v=1795414440",
+        "checkoutUrl": "https://armornglory.com/cart/51209985949951:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985982719,
+        "title": "S",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "33612781724358563425",
+        "option1": "S",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8547437626582809585_2048.jpg?v=1795414440",
+        "checkoutUrl": "https://armornglory.com/cart/51209985982719:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209986015487,
+        "title": "M",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "15897137633191010348",
+        "option1": "M",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8547437626582809585_2048.jpg?v=1795414440",
+        "checkoutUrl": "https://armornglory.com/cart/51209986015487:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209986048255,
+        "title": "L",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "30598578759717798872",
+        "option1": "L",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8547437626582809585_2048.jpg?v=1795414440",
+        "checkoutUrl": "https://armornglory.com/cart/51209986048255:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209986081023,
+        "title": "XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "27034616932997142515",
+        "option1": "XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8547437626582809585_2048.jpg?v=1795414440",
+        "checkoutUrl": "https://armornglory.com/cart/51209986081023:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209986113791,
+        "title": "2XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "40050093821679710545",
+        "option1": "2XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8547437626582809585_2048.jpg?v=1795414440",
+        "checkoutUrl": "https://armornglory.com/cart/51209986113791:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209986146559,
+        "title": "3XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "32634475923411583845",
+        "option1": "3XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8547437626582809585_2048.jpg?v=1795414440",
+        "checkoutUrl": "https://armornglory.com/cart/51209986146559:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209986179327,
+        "title": "4XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "17326717419889641509",
+        "option1": "4XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8547437626582809585_2048.jpg?v=1795414440",
+        "checkoutUrl": "https://armornglory.com/cart/51209986179327:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Rest in steady hope with the Armor & Glory Faithful Pastel Plaid Faith Pajama Pants. Featuring crisp powder-blue and ivory windowpane plaid accented with delicate dusty rose lines and vintage serif “Faithful” lettering on the upper left thigh, these brushed-poly lounge pants deliver heirloom softness and timeless encouragement.",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": null,
+      "careInstructions": null,
+      "shippingInfo": null
+    },
+    "rawBody": "Rest in steady hope with the Armor & Glory Faithful Pastel Plaid Faith Pajama Pants. Featuring crisp powder-blue and ivory windowpane plaid accented with delicate dusty rose lines and vintage serif “Faithful” lettering on the upper left thigh, these brushed-poly lounge pants deliver heirloom softness and timeless encouragement.\n\n Material: 100% brushed polyester (5.6 oz/yd² / 190 g/m²) for ultra-soft drape\n\n Fit & Finish: Relaxed elastic waistband, full-wrap dye-sublimation print, bilaterally mirrored plaid across both legs\n\n Care: Machine wash cold with like colors; tumble dry low or hang dry"
+  },
+  {
+    "id": 10462963204351,
+    "title": "Fear Not Pastel Gingham Faith Pajama Pants",
+    "handle": "fear-not-pastel-gingham-faith-pajama-pants",
+    "url": "https://armornglory.com/products/fear-not-pastel-gingham-faith-pajama-pants",
+    "productType": "All Over Prints",
+    "category": "Pajamas & Sleepwear",
+    "aesthetics": [
+      "Minimalist Core",
+      "Sacred Symbols"
+    ],
+    "occasions": [
+      "Everyday Wear",
+      "Encouragement & Overcoming"
+    ],
+    "scriptures": [
+      "Isaiah 41:10"
+    ],
+    "minPrice": 58.99,
+    "maxPrice": 58.99,
+    "priceFormatted": "$58.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-04-3617292509",
+      "ArmorNGlory",
+      "Christian Pajamas",
+      "Faith Loungewear",
+      "Fear Not",
+      "Isaiah 41:10",
+      "Pastel Gingham Pajama Pants"
+    ],
+    "publishedAt": "2026-11-22T22:13:22-08:00",
+    "createdAt": "2026-11-22T22:13:19-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18343343563392753563_2048.jpg?v=1795414430",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18343343563392753563_2048.jpg?v=1795414430",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/14980495671133116159_2048.jpg?v=1795414431",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2034416381813735810_2048.jpg?v=1795414434",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/14887508899163793497_2048.jpg?v=1795414435"
+    ],
+    "options": [
+      {
+        "name": "Size",
+        "position": 1,
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ]
+      }
+    ],
+    "availableColors": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "variants": [
+      {
+        "id": 51209985655039,
+        "title": "XS",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "32879849960194740993",
+        "option1": "XS",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18343343563392753563_2048.jpg?v=1795414430",
+        "checkoutUrl": "https://armornglory.com/cart/51209985655039:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985687807,
+        "title": "S",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "20255643962381335194",
+        "option1": "S",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18343343563392753563_2048.jpg?v=1795414430",
+        "checkoutUrl": "https://armornglory.com/cart/51209985687807:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985720575,
+        "title": "M",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "17841358525622413062",
+        "option1": "M",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18343343563392753563_2048.jpg?v=1795414430",
+        "checkoutUrl": "https://armornglory.com/cart/51209985720575:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985753343,
+        "title": "L",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "12699808625655362437",
+        "option1": "L",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18343343563392753563_2048.jpg?v=1795414430",
+        "checkoutUrl": "https://armornglory.com/cart/51209985753343:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985786111,
+        "title": "XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "20174454070481641134",
+        "option1": "XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18343343563392753563_2048.jpg?v=1795414430",
+        "checkoutUrl": "https://armornglory.com/cart/51209985786111:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985818879,
+        "title": "2XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "14434122940433304425",
+        "option1": "2XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18343343563392753563_2048.jpg?v=1795414430",
+        "checkoutUrl": "https://armornglory.com/cart/51209985818879:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985851647,
+        "title": "3XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "78379479827127811529",
+        "option1": "3XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18343343563392753563_2048.jpg?v=1795414430",
+        "checkoutUrl": "https://armornglory.com/cart/51209985851647:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985884415,
+        "title": "4XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "49609930013755723375",
+        "option1": "4XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18343343563392753563_2048.jpg?v=1795414430",
+        "checkoutUrl": "https://armornglory.com/cart/51209985884415:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Trade worry for peace with the Armor & Glory Fear Not Pastel Gingham Faith Pajama Pants. Crafted in soft blush pink, ivory, and powder-blue fine gingham with clean slate-blue “Fear Not” script on the upper left thigh, these cozy brushed-poly lounge pants offer breathable comfort and steady faith encouragement.",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": null,
+      "careInstructions": null,
+      "shippingInfo": null
+    },
+    "rawBody": "Trade worry for peace with the Armor & Glory Fear Not Pastel Gingham Faith Pajama Pants. Crafted in soft blush pink, ivory, and powder-blue fine gingham with clean slate-blue “Fear Not” script on the upper left thigh, these cozy brushed-poly lounge pants offer breathable comfort and steady faith encouragement.\n\n Material: 100% brushed polyester (5.6 oz/yd² / 190 g/m²) for ultra-soft drape\n\n Fit & Finish: Relaxed elastic waistband, full-wrap dye-sublimation print, bilaterally mirrored gingham across both legs\n\n Care: Machine wash cold with like colors; tumble dry low or hang dry"
+  },
+  {
+    "id": 10462963171583,
+    "title": "Be Loved Pastel Plaid Faith Pajama Pants",
+    "handle": "be-loved-pastel-plaid-faith-pajama-pants",
+    "url": "https://armornglory.com/products/be-loved-pastel-plaid-faith-pajama-pants",
+    "productType": "All Over Prints",
+    "category": "Pajamas & Sleepwear",
+    "aesthetics": [
+      "Minimalist Core",
+      "Sacred Symbols"
+    ],
+    "occasions": [
+      "Everyday Wear",
+      "Holiday & Easter Gift"
+    ],
+    "scriptures": [],
+    "minPrice": 58.99,
+    "maxPrice": 58.99,
+    "priceFormatted": "$58.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-01-c273c3603a",
+      "ArmorNGlory",
+      "Be Loved",
+      "Christian Gift",
+      "Christian Pajamas",
+      "Faith Loungewear",
+      "Pastel Plaid Pajama Pants"
+    ],
+    "publishedAt": "2026-11-22T22:13:18-08:00",
+    "createdAt": "2026-11-22T22:13:15-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16072014258068432854_2048.jpg?v=1795414420",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16072014258068432854_2048.jpg?v=1795414420",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8776910735341379598_2048.jpg?v=1795414422",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10389524109739810965_2048.jpg?v=1795414425",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/255960626781871477_2048.jpg?v=1795414428"
+    ],
+    "options": [
+      {
+        "name": "Size",
+        "position": 1,
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ]
+      }
+    ],
+    "availableColors": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "variants": [
+      {
+        "id": 51209985360127,
+        "title": "XS",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "19110505753080431683",
+        "option1": "XS",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16072014258068432854_2048.jpg?v=1795414420",
+        "checkoutUrl": "https://armornglory.com/cart/51209985360127:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985392895,
+        "title": "S",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "46146293784604676668",
+        "option1": "S",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16072014258068432854_2048.jpg?v=1795414420",
+        "checkoutUrl": "https://armornglory.com/cart/51209985392895:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985425663,
+        "title": "M",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "12504838429789629645",
+        "option1": "M",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16072014258068432854_2048.jpg?v=1795414420",
+        "checkoutUrl": "https://armornglory.com/cart/51209985425663:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985458431,
+        "title": "L",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "42412596216300004009",
+        "option1": "L",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16072014258068432854_2048.jpg?v=1795414420",
+        "checkoutUrl": "https://armornglory.com/cart/51209985458431:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985491199,
+        "title": "XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "17993510452250928782",
+        "option1": "XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16072014258068432854_2048.jpg?v=1795414420",
+        "checkoutUrl": "https://armornglory.com/cart/51209985491199:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985523967,
+        "title": "2XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "83494644889942667874",
+        "option1": "2XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16072014258068432854_2048.jpg?v=1795414420",
+        "checkoutUrl": "https://armornglory.com/cart/51209985523967:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985556735,
+        "title": "3XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "25997426566050885249",
+        "option1": "3XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16072014258068432854_2048.jpg?v=1795414420",
+        "checkoutUrl": "https://armornglory.com/cart/51209985556735:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985589503,
+        "title": "4XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "29376876666259498337",
+        "option1": "4XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16072014258068432854_2048.jpg?v=1795414420",
+        "checkoutUrl": "https://armornglory.com/cart/51209985589503:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Unwind in gentle grace with the Armor & Glory Be Loved Pastel Plaid Faith Pajama Pants. Crafted in airy blush pink, soft powder blue, and crisp ivory plaid with vertical slate-blue “Be Loved” script placed cleanly on the upper left thigh, these cozy brushed-poly lounge pants pair effortless comfort with quiet Christian encouragement.",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": null,
+      "careInstructions": null,
+      "shippingInfo": null
+    },
+    "rawBody": "Unwind in gentle grace with the Armor & Glory Be Loved Pastel Plaid Faith Pajama Pants. Crafted in airy blush pink, soft powder blue, and crisp ivory plaid with vertical slate-blue “Be Loved” script placed cleanly on the upper left thigh, these cozy brushed-poly lounge pants pair effortless comfort with quiet Christian encouragement.\n\n Material: 100% brushed polyester (5.6 oz/yd² / 190 g/m²) for ultra-soft drape\n\n Fit & Finish: Relaxed elastic waistband, full-wrap dye-sublimation print, bilaterally mirrored plaid across both legs\n\n Care: Machine wash cold with like colors; tumble dry low or hang dry"
+  },
+  {
+    "id": 10462963138815,
+    "title": "He Is Good Psalm 100:5 Gingham Faith Pajama Pants",
+    "handle": "he-is-good-psalm-100-5-gingham-faith-pajama-pants",
+    "url": "https://armornglory.com/products/he-is-good-psalm-100-5-gingham-faith-pajama-pants",
+    "productType": "All Over Prints",
+    "category": "Pajamas & Sleepwear",
+    "aesthetics": [
+      "Minimalist Core",
+      "Sacred Symbols"
+    ],
+    "occasions": [
+      "Everyday Wear"
+    ],
+    "scriptures": [
+      "Psalm 100:5"
+    ],
+    "minPrice": 58.99,
+    "maxPrice": 58.99,
+    "priceFormatted": "$58.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-04-9d6e01581d",
+      "ArmorNGlory",
+      "Christian Pajamas",
+      "Faith Loungewear",
+      "Gingham Pajama Pants",
+      "He Is Good",
+      "Psalm 100:5",
+      "Scripture Pajama Pants"
+    ],
+    "publishedAt": "2026-11-22T22:13:13-08:00",
+    "createdAt": "2026-11-22T22:13:11-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/779957543298187763_2048.jpg?v=1795414411",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/779957543298187763_2048.jpg?v=1795414411",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2610437309707339429_2048.jpg?v=1795414414",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/3337625834072654216_2048.jpg?v=1795414416",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13932985385812267287_2048.jpg?v=1795414419"
+    ],
+    "options": [
+      {
+        "name": "Size",
+        "position": 1,
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ]
+      }
+    ],
+    "availableColors": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "variants": [
+      {
+        "id": 51209985065215,
+        "title": "XS",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "23507840848925108369",
+        "option1": "XS",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/779957543298187763_2048.jpg?v=1795414411",
+        "checkoutUrl": "https://armornglory.com/cart/51209985065215:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985097983,
+        "title": "S",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "13322074260231566803",
+        "option1": "S",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/779957543298187763_2048.jpg?v=1795414411",
+        "checkoutUrl": "https://armornglory.com/cart/51209985097983:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985130751,
+        "title": "M",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "14524493744240563134",
+        "option1": "M",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/779957543298187763_2048.jpg?v=1795414411",
+        "checkoutUrl": "https://armornglory.com/cart/51209985130751:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985163519,
+        "title": "L",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "26978217544877642046",
+        "option1": "L",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/779957543298187763_2048.jpg?v=1795414411",
+        "checkoutUrl": "https://armornglory.com/cart/51209985163519:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985196287,
+        "title": "XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "41127974482653108813",
+        "option1": "XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/779957543298187763_2048.jpg?v=1795414411",
+        "checkoutUrl": "https://armornglory.com/cart/51209985196287:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985229055,
+        "title": "2XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "15622555525769895034",
+        "option1": "2XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/779957543298187763_2048.jpg?v=1795414411",
+        "checkoutUrl": "https://armornglory.com/cart/51209985229055:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985261823,
+        "title": "3XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "10794345571546179658",
+        "option1": "3XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/779957543298187763_2048.jpg?v=1795414411",
+        "checkoutUrl": "https://armornglory.com/cart/51209985261823:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209985294591,
+        "title": "4XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "71744909116813726322",
+        "option1": "4XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/779957543298187763_2048.jpg?v=1795414411",
+        "checkoutUrl": "https://armornglory.com/cart/51209985294591:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Celebrate gratitude in soft comfort with the Armor & Glory He Is Good Gingham Faith Pajama Pants. Featuring warm ivory, blush sand, and whisper mint fine gingham with “He Is Good — Psalm 100:5” cleanly printed on the upper left thigh, these brushed-poly lounge pants offer breathable softness and timeless faith style.",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": null,
+      "careInstructions": null,
+      "shippingInfo": null
+    },
+    "rawBody": "Celebrate gratitude in soft comfort with the Armor & Glory He Is Good Gingham Faith Pajama Pants. Featuring warm ivory, blush sand, and whisper mint fine gingham with “He Is Good — Psalm 100:5” cleanly printed on the upper left thigh, these brushed-poly lounge pants offer breathable softness and timeless faith style.\n\n Material: 100% brushed polyester (5.6 oz/yd² / 190 g/m²) for ultra-soft drape\n\n Fit & Finish: Relaxed elastic waistband, full-wrap dye-sublimation print, bilaterally mirrored gingham across both legs\n\n Care: Machine wash cold with like colors; tumble dry low or hang dry"
+  },
+  {
+    "id": 10462963106047,
+    "title": "Trust in the Lord Proverbs 3:5 Plaid Faith Pajama Pants",
+    "handle": "trust-in-the-lord-proverbs-3-5-plaid-faith-pajama-pants",
+    "url": "https://armornglory.com/products/trust-in-the-lord-proverbs-3-5-plaid-faith-pajama-pants",
+    "productType": "All Over Prints",
+    "category": "Pajamas & Sleepwear",
+    "aesthetics": [
+      "Sacred Symbols"
+    ],
+    "occasions": [
+      "Everyday Wear"
+    ],
+    "scriptures": [
+      "Proverbs 3:5-6"
+    ],
+    "minPrice": 58.99,
+    "maxPrice": 58.99,
+    "priceFormatted": "$58.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-03-710c1fb7dd",
+      "ArmorNGlory",
+      "Christian Pajamas",
+      "Faith Loungewear",
+      "Plaid Pajama Pants",
+      "Proverbs 3:5",
+      "Scripture Pajama Pants",
+      "Trust in the Lord"
+    ],
+    "publishedAt": "2026-11-22T22:13:11-08:00",
+    "createdAt": "2026-11-22T22:13:07-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17000343774758134011_2048.jpg?v=1795414404",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17000343774758134011_2048.jpg?v=1795414404",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7649555939495137607_2048.jpg?v=1795414405",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13627872956023540115_2048.jpg?v=1795414407",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/86191418341639918_2048.jpg?v=1795414409"
+    ],
+    "options": [
+      {
+        "name": "Size",
+        "position": 1,
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ]
+      }
+    ],
+    "availableColors": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "variants": [
+      {
+        "id": 51209984770303,
+        "title": "XS",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "19064408842484184996",
+        "option1": "XS",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17000343774758134011_2048.jpg?v=1795414404",
+        "checkoutUrl": "https://armornglory.com/cart/51209984770303:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984803071,
+        "title": "S",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "19449495632689852390",
+        "option1": "S",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17000343774758134011_2048.jpg?v=1795414404",
+        "checkoutUrl": "https://armornglory.com/cart/51209984803071:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984835839,
+        "title": "M",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "21499007236762799195",
+        "option1": "M",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17000343774758134011_2048.jpg?v=1795414404",
+        "checkoutUrl": "https://armornglory.com/cart/51209984835839:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984868607,
+        "title": "L",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "20013280211268310067",
+        "option1": "L",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17000343774758134011_2048.jpg?v=1795414404",
+        "checkoutUrl": "https://armornglory.com/cart/51209984868607:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984901375,
+        "title": "XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "17165931637753364542",
+        "option1": "XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17000343774758134011_2048.jpg?v=1795414404",
+        "checkoutUrl": "https://armornglory.com/cart/51209984901375:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984934143,
+        "title": "2XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "24343500136574400330",
+        "option1": "2XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17000343774758134011_2048.jpg?v=1795414404",
+        "checkoutUrl": "https://armornglory.com/cart/51209984934143:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984966911,
+        "title": "3XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "80458019813962682487",
+        "option1": "3XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17000343774758134011_2048.jpg?v=1795414404",
+        "checkoutUrl": "https://armornglory.com/cart/51209984966911:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984999679,
+        "title": "4XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "24109519741575854360",
+        "option1": "4XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17000343774758134011_2048.jpg?v=1795414404",
+        "checkoutUrl": "https://armornglory.com/cart/51209984999679:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Start and end each day anchored in scripture with the Armor & Glory Trust in the Lord Plaid Faith Pajama Pants. Designed in pearlescent ivory, soft lavender-blush, and chambray tartan with “Trust in the Lord — Prov 3:5” printed on the upper left thigh, these cozy brushed-poly lounge pants pair gentle pastel style with everyday encouragement.",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": null,
+      "careInstructions": null,
+      "shippingInfo": null
+    },
+    "rawBody": "Start and end each day anchored in scripture with the Armor & Glory Trust in the Lord Plaid Faith Pajama Pants. Designed in pearlescent ivory, soft lavender-blush, and chambray tartan with “Trust in the Lord — Prov 3:5” printed on the upper left thigh, these cozy brushed-poly lounge pants pair gentle pastel style with everyday encouragement.\n\n Material: 100% brushed polyester (5.6 oz/yd² / 190 g/m²) for ultra-soft drape\n\n Fit & Finish: Relaxed elastic waistband, full-wrap dye-sublimation print, bilaterally mirrored plaid across both legs\n\n Care: Machine wash cold with like colors; tumble dry low or hang dry"
+  },
+  {
+    "id": 10462963073279,
+    "title": "Everlasting Jeremiah 31:3 Plaid Faith Pajama Pants",
+    "handle": "everlasting-jeremiah-31-3-plaid-faith-pajama-pants",
+    "url": "https://armornglory.com/products/everlasting-jeremiah-31-3-plaid-faith-pajama-pants",
+    "productType": "All Over Prints",
+    "category": "Pajamas & Sleepwear",
+    "aesthetics": [
+      "Minimalist Core",
+      "Sacred Symbols"
+    ],
+    "occasions": [
+      "Everyday Wear"
+    ],
+    "scriptures": [
+      "Jeremiah 31:3"
+    ],
+    "minPrice": 58.99,
+    "maxPrice": 58.99,
+    "priceFormatted": "$58.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-02-3337d7c1e5",
+      "ArmorNGlory",
+      "Christian Pajamas",
+      "Everlasting",
+      "Faith Loungewear",
+      "Jeremiah 31:3",
+      "Plaid Pajama Pants",
+      "Scripture Pajama Pants"
+    ],
+    "publishedAt": "2026-11-22T22:13:07-08:00",
+    "createdAt": "2026-11-22T22:13:04-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10541211999740047483_2048.jpg?v=1795414394",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10541211999740047483_2048.jpg?v=1795414394",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10173816345984883904_2048.jpg?v=1795414397",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13818779154548241071_2048.jpg?v=1795414398",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8575660475792441179_2048.jpg?v=1795414400"
+    ],
+    "options": [
+      {
+        "name": "Size",
+        "position": 1,
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ]
+      }
+    ],
+    "availableColors": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "variants": [
+      {
+        "id": 51209984475391,
+        "title": "XS",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "33082199312378415982",
+        "option1": "XS",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10541211999740047483_2048.jpg?v=1795414394",
+        "checkoutUrl": "https://armornglory.com/cart/51209984475391:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984508159,
+        "title": "S",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "12565043406441015121",
+        "option1": "S",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10541211999740047483_2048.jpg?v=1795414394",
+        "checkoutUrl": "https://armornglory.com/cart/51209984508159:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984540927,
+        "title": "M",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "30789938778471445531",
+        "option1": "M",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10541211999740047483_2048.jpg?v=1795414394",
+        "checkoutUrl": "https://armornglory.com/cart/51209984540927:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984573695,
+        "title": "L",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "18562331789755906288",
+        "option1": "L",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10541211999740047483_2048.jpg?v=1795414394",
+        "checkoutUrl": "https://armornglory.com/cart/51209984573695:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984606463,
+        "title": "XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "20545451561141433518",
+        "option1": "XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10541211999740047483_2048.jpg?v=1795414394",
+        "checkoutUrl": "https://armornglory.com/cart/51209984606463:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984639231,
+        "title": "2XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "31831240140871110913",
+        "option1": "2XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10541211999740047483_2048.jpg?v=1795414394",
+        "checkoutUrl": "https://armornglory.com/cart/51209984639231:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984671999,
+        "title": "3XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "32274829967118537688",
+        "option1": "3XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10541211999740047483_2048.jpg?v=1795414394",
+        "checkoutUrl": "https://armornglory.com/cart/51209984671999:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984704767,
+        "title": "4XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "13304494291389747509",
+        "option1": "4XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10541211999740047483_2048.jpg?v=1795414394",
+        "checkoutUrl": "https://armornglory.com/cart/51209984704767:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Rest in the promise of unfailing love with the Armor & Glory Everlasting Plaid Faith Pajama Pants. Crafted in buttercream ivory, powder blue, and dusty rose windowpane plaid with “Everlasting — Jer 31:3” placed cleanly on the upper left thigh, these soft brushed-poly lounge pants bring heirloom warmth to everyday rest.",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": null,
+      "careInstructions": null,
+      "shippingInfo": null
+    },
+    "rawBody": "Rest in the promise of unfailing love with the Armor & Glory Everlasting Plaid Faith Pajama Pants. Crafted in buttercream ivory, powder blue, and dusty rose windowpane plaid with “Everlasting — Jer 31:3” placed cleanly on the upper left thigh, these soft brushed-poly lounge pants bring heirloom warmth to everyday rest.\n\n Material: 100% brushed polyester (5.6 oz/yd² / 190 g/m²) for ultra-soft drape\n\n Fit & Finish: Relaxed elastic waistband, full-wrap dye-sublimation print, bilaterally mirrored plaid across both legs\n\n Care: Machine wash cold with like colors; tumble dry low or hang dry"
+  },
+  {
+    "id": 10462963040511,
+    "title": "My Peace John 14:27 Plaid Faith Pajama Pants",
+    "handle": "my-peace-john-14-27-plaid-faith-pajama-pants",
+    "url": "https://armornglory.com/products/my-peace-john-14-27-plaid-faith-pajama-pants",
+    "productType": "All Over Prints",
+    "category": "Pajamas & Sleepwear",
+    "aesthetics": [
+      "Sacred Symbols"
+    ],
+    "occasions": [
+      "Everyday Wear"
+    ],
+    "scriptures": [
+      "John 14:27"
+    ],
+    "minPrice": 58.99,
+    "maxPrice": 58.99,
+    "priceFormatted": "$58.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-01-40fd7427bd",
+      "ArmorNGlory",
+      "Christian Pajamas",
+      "Faith Loungewear",
+      "John 14:27",
+      "My Peace",
+      "Plaid Pajama Pants",
+      "Scripture Pajama Pants"
+    ],
+    "publishedAt": "2026-11-22T22:13:01-08:00",
+    "createdAt": "2026-11-22T22:12:52-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16726503984756240772_2048.jpg?v=1795414383",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16726503984756240772_2048.jpg?v=1795414383",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10500401008432906542_2048.jpg?v=1795414387",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17619106744702341570_2048.jpg?v=1795414390",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/9692364338991599231_2048.jpg?v=1795414392"
+    ],
+    "options": [
+      {
+        "name": "Size",
+        "position": 1,
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ]
+      }
+    ],
+    "availableColors": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "variants": [
+      {
+        "id": 51209984180479,
+        "title": "XS",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "10633680633405739081",
+        "option1": "XS",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16726503984756240772_2048.jpg?v=1795414383",
+        "checkoutUrl": "https://armornglory.com/cart/51209984180479:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984213247,
+        "title": "S",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "26445306095878906524",
+        "option1": "S",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16726503984756240772_2048.jpg?v=1795414383",
+        "checkoutUrl": "https://armornglory.com/cart/51209984213247:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984246015,
+        "title": "M",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "25821353771269008666",
+        "option1": "M",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16726503984756240772_2048.jpg?v=1795414383",
+        "checkoutUrl": "https://armornglory.com/cart/51209984246015:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984278783,
+        "title": "L",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "26832627552748836059",
+        "option1": "L",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16726503984756240772_2048.jpg?v=1795414383",
+        "checkoutUrl": "https://armornglory.com/cart/51209984278783:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984311551,
+        "title": "XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "33425052601234141991",
+        "option1": "XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16726503984756240772_2048.jpg?v=1795414383",
+        "checkoutUrl": "https://armornglory.com/cart/51209984311551:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984344319,
+        "title": "2XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "10778658268895371346",
+        "option1": "2XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16726503984756240772_2048.jpg?v=1795414383",
+        "checkoutUrl": "https://armornglory.com/cart/51209984344319:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984377087,
+        "title": "3XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "97507670231530842519",
+        "option1": "3XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16726503984756240772_2048.jpg?v=1795414383",
+        "checkoutUrl": "https://armornglory.com/cart/51209984377087:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51209984409855,
+        "title": "4XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "33176529713337732219",
+        "option1": "4XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16726503984756240772_2048.jpg?v=1795414383",
+        "checkoutUrl": "https://armornglory.com/cart/51209984409855:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Wrap yourself in quiet rest and promise with the Armor & Glory My Peace Plaid Faith Pajama Pants. Featuring soft eucalyptus sage, warm cream, and mist plaid with “My Peace — John 14:27” printed subtly on the upper left thigh, these brushed-poly lounge pants pair effortless comfort with timeless scripture encouragement.",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": null,
+      "careInstructions": null,
+      "shippingInfo": null
+    },
+    "rawBody": "Wrap yourself in quiet rest and promise with the Armor & Glory My Peace Plaid Faith Pajama Pants. Featuring soft eucalyptus sage, warm cream, and mist plaid with “My Peace — John 14:27” printed subtly on the upper left thigh, these brushed-poly lounge pants pair effortless comfort with timeless scripture encouragement.\n\n Material: 100% brushed polyester (5.6 oz/yd² / 190 g/m²) for ultra-soft drape\n\n Fit & Finish: Relaxed elastic waistband, full-wrap dye-sublimation print, bilaterally mirrored plaid across both legs\n\n Care: Machine wash cold with like colors; tumble dry low or hang dry"
+  },
+  {
     "id": 10438486262015,
     "title": "The Lord Is Near | Philippians 4:5 Tough Magnetic Phone Case",
     "handle": "the-lord-is-near-philippians-4-5-tough-magnetic-phone-case",
