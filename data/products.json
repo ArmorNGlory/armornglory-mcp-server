@@ -1,5 +1,799 @@
 [
   {
+    "id": 10464067551487,
+    "title": "Olive Sprig & Wildflower Christian Pajama Pants",
+    "handle": "olive-sprig-wildflower-botanical-christian-pajama-pants",
+    "url": "https://armornglory.com/products/olive-sprig-wildflower-botanical-christian-pajama-pants",
+    "productType": "All Over Prints",
+    "category": "Pajamas & Sleepwear",
+    "aesthetics": [
+      "Minimalist Core",
+      "Sacred Symbols"
+    ],
+    "occasions": [
+      "Everyday Wear",
+      "Holiday & Easter Gift"
+    ],
+    "scriptures": [
+      "Genesis 8:11",
+      "Psalm 52:8"
+    ],
+    "minPrice": 58.99,
+    "maxPrice": 58.99,
+    "priceFormatted": "$58.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-01-8b8f295ac8",
+      "ArmorNGlory",
+      "Botanical Pajama Pants",
+      "Christian Gift",
+      "Christian Pajamas",
+      "Faith Loungewear",
+      "Olive Branch Print"
+    ],
+    "publishedAt": "2026-11-23T09:21:33-08:00",
+    "createdAt": "2026-11-23T09:21:30-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/olive-sprig-wildflower-botanical-christian-pajama-pants-01-bedroom-hero.jpg?v=1795456252",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/olive-sprig-wildflower-botanical-christian-pajama-pants-01-bedroom-hero.jpg?v=1795456252",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/olive-sprig-wildflower-botanical-christian-pajama-pants-03-living-closeup.jpg?v=1795456252",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/olive-sprig-wildflower-botanical-christian-pajama-pants-02-farmhouse-seated.jpg?v=1795456252",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/olive-sprig-wildflower-botanical-christian-pajama-pants-04-cabin-stride.jpg?v=1795456252",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2590418637740221125_2048.jpg?v=1795454513",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/15268146765417069195_2048.jpg?v=1795454517",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2638619520953770154_2048.jpg?v=1795454519",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8420240932609093507_2048.jpg?v=1795454521",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/pajama_1251_xs_4xl_85354d37-b158-4a15-90c8-d45ae479a13b.jpg?v=1795456067"
+    ],
+    "options": [
+      {
+        "name": "Size",
+        "position": 1,
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ]
+      }
+    ],
+    "availableColors": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "variants": [
+      {
+        "id": 51219802423551,
+        "title": "XS",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "23326920514335136867",
+        "option1": "XS",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2590418637740221125_2048.jpg?v=1795454513",
+        "checkoutUrl": "https://armornglory.com/cart/51219802423551:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219802456319,
+        "title": "S",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "29833926316432136711",
+        "option1": "S",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2590418637740221125_2048.jpg?v=1795454513",
+        "checkoutUrl": "https://armornglory.com/cart/51219802456319:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219802489087,
+        "title": "M",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "69681592601786483208",
+        "option1": "M",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2590418637740221125_2048.jpg?v=1795454513",
+        "checkoutUrl": "https://armornglory.com/cart/51219802489087:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219802521855,
+        "title": "L",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "28811130537970923601",
+        "option1": "L",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2590418637740221125_2048.jpg?v=1795454513",
+        "checkoutUrl": "https://armornglory.com/cart/51219802521855:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219802554623,
+        "title": "XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "25079192030889582943",
+        "option1": "XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2590418637740221125_2048.jpg?v=1795454513",
+        "checkoutUrl": "https://armornglory.com/cart/51219802554623:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219802587391,
+        "title": "2XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "76992306866242686392",
+        "option1": "2XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2590418637740221125_2048.jpg?v=1795454513",
+        "checkoutUrl": "https://armornglory.com/cart/51219802587391:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219802620159,
+        "title": "3XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "12505714544418531692",
+        "option1": "3XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2590418637740221125_2048.jpg?v=1795454513",
+        "checkoutUrl": "https://armornglory.com/cart/51219802620159:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219802652927,
+        "title": "4XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "25764563999415658030",
+        "option1": "4XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2590418637740221125_2048.jpg?v=1795454513",
+        "checkoutUrl": "https://armornglory.com/cart/51219802652927:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Unwind in quiet peace with the Armor & Glory Olive Sprig & Wildflower Christian Pajama Pants. Inspired by the olive leaf of covenant peace ( Genesis 8:11 ) and flourishing in God’s steadfast love ( Psalm 52:8 ), this word-free woodblock botanical print pairs deep eucalyptus-sage olive sprigs and delicate sand-gold wildflowers across a crisp alabaster ground.",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": "Women’s all-over-print relaxed wide-leg pajama pants (pants only; top not included)\n\n 100% brushed polyester; light 5.6 oz/yd² (190 g/m²) soft breathable drape\n\n Comfortable elastic waistband with printed-in size and care label; sizes XS–4XL\n\n Full-wrap dye-sublimation print engineered with bilaterally balanced leg symmetry\n\n Assembled in the USA from globally sourced parts\n\n Care: Machine wash cold (max 30°C / 90°F); tumble dry low; do not bleach, iron, or dry clean.\n\n Explore more faith-rooted sleepwear in our Armor & Glory Pajamas Collection .\n\n Size and Fit \n Available in women’s sizes XS–4XL with a relaxed elastic waistband (no drawstring). Measurements below reflect the garment laid flat in inches, not body dimensions.\n\n Size \n Waist Width (in) \n Hips Width (in) \n Outseam (in) \n\n XS \n 12.99–14.02 \n 16.50 \n 39.21 \n\n S \n 14.02–15.00 \n 17.52 \n 40.00 \n\n M \n 15.00–15.98 \n 19.02 \n 40.20 \n\n L \n 17.01–18.50 \n 22.52 \n 40.79 \n\n XL \n 18.50–19.49 \n 24.49 \n 41.18 \n\n 2XL \n 19.49–20.51 \n 26.50 \n 42.01 \n\n 3XL \n 20.51–21.50 \n 28.50 \n 42.01 \n\n 4XL \n 21.50–22.52 \n 30.51 \n 42.01 \n\n Frequently Asked Questions What is the Christian meaning behind the Olive Sprig & Wildflower print? The word-free botanical artwork draws from the olive leaf of covenant peace in Genesis 8:11 and the flourishing olive tree in Psalm 52:8, offering subtle faith inspiration you can wear effortlessly at home.\n\n Is this a matching pajama set? No. This listing is for the wide-leg pajama pants only; a top is not included.\n\n What fabric and waistband do these pajama pants use? They are crafted from 100% brushed polyester (5.6 oz/yd²) for ultra-soft drape with a stretchy elastic waistband and no drawstring.\n\n How should I choose my size and care for them? Compare the flat garment measurements in our XS–4XL",
+      "careInstructions": null,
+      "shippingInfo": null
+    },
+    "rawBody": "Unwind in quiet peace with the Armor & Glory Olive Sprig & Wildflower Christian Pajama Pants. Inspired by the olive leaf of covenant peace ( Genesis 8:11 ) and flourishing in God’s steadfast love ( Psalm 52:8 ), this word-free woodblock botanical print pairs deep eucalyptus-sage olive sprigs and delicate sand-gold wildflowers across a crisp alabaster ground.\n\n Product Details \n Women’s all-over-print relaxed wide-leg pajama pants (pants only; top not included)\n\n 100% brushed polyester; light 5.6 oz/yd² (190 g/m²) soft breathable drape\n\n Comfortable elastic waistband with printed-in size and care label; sizes XS–4XL\n\n Full-wrap dye-sublimation print engineered with bilaterally balanced leg symmetry\n\n Assembled in the USA from globally sourced parts\n\n Care: Machine wash cold (max 30°C / 90°F); tumble dry low; do not bleach, iron, or dry clean.\n\n Explore more faith-rooted sleepwear in our Armor & Glory Pajamas Collection .\n\n Size and Fit \n Available in women’s sizes XS–4XL with a relaxed elastic waistband (no drawstring). Measurements below reflect the garment laid flat in inches, not body dimensions.\n\n Size \n Waist Width (in) \n Hips Width (in) \n Outseam (in) \n\n XS \n 12.99–14.02 \n 16.50 \n 39.21 \n\n S \n 14.02–15.00 \n 17.52 \n 40.00 \n\n M \n 15.00–15.98 \n 19.02 \n 40.20 \n\n L \n 17.01–18.50 \n 22.52 \n 40.79 \n\n XL \n 18.50–19.49 \n 24.49 \n 41.18 \n\n 2XL \n 19.49–20.51 \n 26.50 \n 42.01 \n\n 3XL \n 20.51–21.50 \n 28.50 \n 42.01 \n\n 4XL \n 21.50–22.52 \n 30.51 \n 42.01 \n\n Frequently Asked Questions What is the Christian meaning behind the Olive Sprig & Wildflower print? The word-free botanical artwork draws from the olive leaf of covenant peace in Genesis 8:11 and the flourishing olive tree in Psalm 52:8, offering subtle faith inspiration you can wear effortlessly at home.\n\n Is this a matching pajama set? No. This listing is for the wide-leg pajama pants only; a top is not included.\n\n What fabric and waistband do these pajama pants use? They are crafted from 100% brushed polyester (5.6 oz/yd²) for ultra-soft drape with a stretchy elastic waistband and no drawstring.\n\n How should I choose my size and care for them? Compare the flat garment measurements in our XS–4XL size chart above with a favorite pair of lounge pants. Machine wash cold and tumble dry low."
+  },
+  {
+    "id": 10464067485951,
+    "title": "Lilies of the Field Botanical Christian Pajama Pants",
+    "handle": "lilies-of-the-field-ditsy-botanical-christian-pajama-pants",
+    "url": "https://armornglory.com/products/lilies-of-the-field-ditsy-botanical-christian-pajama-pants",
+    "productType": "All Over Prints",
+    "category": "Pajamas & Sleepwear",
+    "aesthetics": [
+      "Minimalist Core",
+      "Sacred Symbols"
+    ],
+    "occasions": [
+      "Everyday Wear",
+      "Holiday & Easter Gift",
+      "Encouragement & Overcoming"
+    ],
+    "scriptures": [
+      "Matthew 6:28-29"
+    ],
+    "minPrice": 58.99,
+    "maxPrice": 58.99,
+    "priceFormatted": "$58.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-02-a473af8122",
+      "ArmorNGlory",
+      "Christian Gift",
+      "Christian Pajamas",
+      "Faith Loungewear",
+      "Floral Pajama Pants",
+      "Lilies of the Field"
+    ],
+    "publishedAt": "2026-11-23T09:21:30-08:00",
+    "createdAt": "2026-11-23T09:21:26-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/lilies-of-the-field-ditsy-botanical-christian-pajama-pants-01-bedroom-hero.jpg?v=1795456260",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/lilies-of-the-field-ditsy-botanical-christian-pajama-pants-01-bedroom-hero.jpg?v=1795456260",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/lilies-of-the-field-ditsy-botanical-christian-pajama-pants-03-farmhouse-closeup.jpg?v=1795456261",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/lilies-of-the-field-ditsy-botanical-christian-pajama-pants-02-living-seated.jpg?v=1795456260",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/lilies-of-the-field-ditsy-botanical-christian-pajama-pants-04-cabin-stride.jpg?v=1795456260",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4724682664481375795_2048.jpg?v=1795454504",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17154231570826182478_2048.jpg?v=1795454506",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4442528041957296756_2048.jpg?v=1795454508",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/3129942926823608365_2048.jpg?v=1795454510",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/pajama_1251_xs_4xl_8e9f4ef0-2c5e-4a4d-9a21-76a4159e4e8a.jpg?v=1795456137"
+    ],
+    "options": [
+      {
+        "name": "Size",
+        "position": 1,
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ]
+      }
+    ],
+    "availableColors": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "variants": [
+      {
+        "id": 51219802095871,
+        "title": "XS",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "15810644656081597868",
+        "option1": "XS",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4724682664481375795_2048.jpg?v=1795454504",
+        "checkoutUrl": "https://armornglory.com/cart/51219802095871:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219802128639,
+        "title": "S",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "62138820644529095951",
+        "option1": "S",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4724682664481375795_2048.jpg?v=1795454504",
+        "checkoutUrl": "https://armornglory.com/cart/51219802128639:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219802161407,
+        "title": "M",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "21335667750025928891",
+        "option1": "M",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4724682664481375795_2048.jpg?v=1795454504",
+        "checkoutUrl": "https://armornglory.com/cart/51219802161407:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219802194175,
+        "title": "L",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "21045660727572633696",
+        "option1": "L",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4724682664481375795_2048.jpg?v=1795454504",
+        "checkoutUrl": "https://armornglory.com/cart/51219802194175:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219802226943,
+        "title": "XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "21978427889315967642",
+        "option1": "XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4724682664481375795_2048.jpg?v=1795454504",
+        "checkoutUrl": "https://armornglory.com/cart/51219802226943:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219802259711,
+        "title": "2XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "29688080752159720909",
+        "option1": "2XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4724682664481375795_2048.jpg?v=1795454504",
+        "checkoutUrl": "https://armornglory.com/cart/51219802259711:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219802292479,
+        "title": "3XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "22815612098433061406",
+        "option1": "3XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4724682664481375795_2048.jpg?v=1795454504",
+        "checkoutUrl": "https://armornglory.com/cart/51219802292479:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219802325247,
+        "title": "4XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "18194452796467011152",
+        "option1": "4XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4724682664481375795_2048.jpg?v=1795454504",
+        "checkoutUrl": "https://armornglory.com/cart/51219802325247:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Let go of worry and rest in God’s daily care with the Armor & Glory Lilies of the Field Christian Pajama Pants. Rooted in Matthew 6:28–29 (“Consider the lilies of the field, how they grow”), this word-free fine-art botanical print scatters vintage mauve-rose and soft blush field lilies with slender olive stems across bright porcelain white.",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": "Women’s all-over-print relaxed wide-leg pajama pants (pants only; top not included)\n\n 100% brushed polyester; light 5.6 oz/yd² (190 g/m²) soft breathable drape\n\n Comfortable elastic waistband with printed-in size and care label; sizes XS–4XL\n\n Full-wrap dye-sublimation print engineered with bilaterally balanced leg symmetry\n\n Assembled in the USA from globally sourced parts\n\n Care: Machine wash cold (max 30°C / 90°F); tumble dry low; do not bleach, iron, or dry clean.\n\n Explore more faith-rooted sleepwear in our Armor & Glory Pajamas Collection .\n\n Size and Fit \n Available in women’s sizes XS–4XL with a relaxed elastic waistband (no drawstring). Measurements below reflect the garment laid flat in inches, not body dimensions.\n\n Size \n Waist Width (in) \n Hips Width (in) \n Outseam (in) \n\n XS \n 12.99–14.02 \n 16.50 \n 39.21 \n\n S \n 14.02–15.00 \n 17.52 \n 40.00 \n\n M \n 15.00–15.98 \n 19.02 \n 40.20 \n\n L \n 17.01–18.50 \n 22.52 \n 40.79 \n\n XL \n 18.50–19.49 \n 24.49 \n 41.18 \n\n 2XL \n 19.49–20.51 \n 26.50 \n 42.01 \n\n 3XL \n 20.51–21.50 \n 28.50 \n 42.01 \n\n 4XL \n 21.50–22.52 \n 30.51 \n 42.01 \n\n Frequently Asked Questions What scripture inspired the Lilies of the Field pajama pants? The delicate mauve-rose and blush field lily print is inspired by Jesus’s encouragement in Matthew 6:28–29 to rest in God’s faithful provision without anxiety.\n\n Is this a matching pajama set? No. This listing is for the wide-leg pajama pants only; a top is not included.\n\n What fabric and waistband do these pajama pants use? They are crafted from 100% brushed polyester (5.6 oz/yd²) for ultra-soft drape with a stretchy elastic waistband and no drawstring.\n\n How should I choose my size and care for them? Compare the flat garment measurements in our XS–4XL",
+      "careInstructions": null,
+      "shippingInfo": null
+    },
+    "rawBody": "Let go of worry and rest in God’s daily care with the Armor & Glory Lilies of the Field Christian Pajama Pants. Rooted in Matthew 6:28–29 (“Consider the lilies of the field, how they grow”), this word-free fine-art botanical print scatters vintage mauve-rose and soft blush field lilies with slender olive stems across bright porcelain white.\n\n Product Details \n Women’s all-over-print relaxed wide-leg pajama pants (pants only; top not included)\n\n 100% brushed polyester; light 5.6 oz/yd² (190 g/m²) soft breathable drape\n\n Comfortable elastic waistband with printed-in size and care label; sizes XS–4XL\n\n Full-wrap dye-sublimation print engineered with bilaterally balanced leg symmetry\n\n Assembled in the USA from globally sourced parts\n\n Care: Machine wash cold (max 30°C / 90°F); tumble dry low; do not bleach, iron, or dry clean.\n\n Explore more faith-rooted sleepwear in our Armor & Glory Pajamas Collection .\n\n Size and Fit \n Available in women’s sizes XS–4XL with a relaxed elastic waistband (no drawstring). Measurements below reflect the garment laid flat in inches, not body dimensions.\n\n Size \n Waist Width (in) \n Hips Width (in) \n Outseam (in) \n\n XS \n 12.99–14.02 \n 16.50 \n 39.21 \n\n S \n 14.02–15.00 \n 17.52 \n 40.00 \n\n M \n 15.00–15.98 \n 19.02 \n 40.20 \n\n L \n 17.01–18.50 \n 22.52 \n 40.79 \n\n XL \n 18.50–19.49 \n 24.49 \n 41.18 \n\n 2XL \n 19.49–20.51 \n 26.50 \n 42.01 \n\n 3XL \n 20.51–21.50 \n 28.50 \n 42.01 \n\n 4XL \n 21.50–22.52 \n 30.51 \n 42.01 \n\n Frequently Asked Questions What scripture inspired the Lilies of the Field pajama pants? The delicate mauve-rose and blush field lily print is inspired by Jesus’s encouragement in Matthew 6:28–29 to rest in God’s faithful provision without anxiety.\n\n Is this a matching pajama set? No. This listing is for the wide-leg pajama pants only; a top is not included.\n\n What fabric and waistband do these pajama pants use? They are crafted from 100% brushed polyester (5.6 oz/yd²) for ultra-soft drape with a stretchy elastic waistband and no drawstring.\n\n How should I choose my size and care for them? Compare the flat garment measurements in our XS–4XL size chart above with a favorite pair of lounge pants. Machine wash cold and tumble dry low."
+  },
+  {
+    "id": 10464067420415,
+    "title": "Royal Pomegranate & Temple Vine Christian Pajama Pants",
+    "handle": "royal-pomegranate-temple-vine-christian-pajama-pants",
+    "url": "https://armornglory.com/products/royal-pomegranate-temple-vine-christian-pajama-pants",
+    "productType": "All Over Prints",
+    "category": "Pajamas & Sleepwear",
+    "aesthetics": [
+      "Minimalist Core"
+    ],
+    "occasions": [
+      "Everyday Wear",
+      "Holiday & Easter Gift"
+    ],
+    "scriptures": [
+      "Exodus 28:33-34",
+      "Song of Solomon 4:13"
+    ],
+    "minPrice": 58.99,
+    "maxPrice": 58.99,
+    "priceFormatted": "$58.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-03-da4c64acb7",
+      "ArmorNGlory",
+      "Christian Gift",
+      "Christian Pajamas",
+      "Faith Loungewear",
+      "Heirloom Botanical Pajamas",
+      "Pomegranate Print"
+    ],
+    "publishedAt": "2026-11-23T09:21:25-08:00",
+    "createdAt": "2026-11-23T09:21:22-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/royal-pomegranate-temple-vine-christian-pajama-pants-01-cabin-hero.jpg?v=1795456269",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/royal-pomegranate-temple-vine-christian-pajama-pants-01-cabin-hero.jpg?v=1795456269",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/royal-pomegranate-temple-vine-christian-pajama-pants-03-bedroom-closeup.jpg?v=1795456269",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/royal-pomegranate-temple-vine-christian-pajama-pants-04-farmhouse-seated.jpg?v=1795456269",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/royal-pomegranate-temple-vine-christian-pajama-pants-02-living-stride.jpg?v=1795456269",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8262016662024785347_2048.jpg?v=1795454493",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/5134262799924672548_2048.jpg?v=1795454497",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/9578076183068341790_2048.jpg?v=1795454500",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4883062489089306377_2048.jpg?v=1795454502",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/pajama_1251_xs_4xl_11f116d9-1743-4ef1-898a-1b5894e9ad28.jpg?v=1795456150"
+    ],
+    "options": [
+      {
+        "name": "Size",
+        "position": 1,
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ]
+      }
+    ],
+    "availableColors": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "variants": [
+      {
+        "id": 51219801735423,
+        "title": "XS",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "21525625192654249337",
+        "option1": "XS",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8262016662024785347_2048.jpg?v=1795454493",
+        "checkoutUrl": "https://armornglory.com/cart/51219801735423:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219801768191,
+        "title": "S",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "21143228601096898499",
+        "option1": "S",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8262016662024785347_2048.jpg?v=1795454493",
+        "checkoutUrl": "https://armornglory.com/cart/51219801768191:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219801800959,
+        "title": "M",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "14266576550508469061",
+        "option1": "M",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8262016662024785347_2048.jpg?v=1795454493",
+        "checkoutUrl": "https://armornglory.com/cart/51219801800959:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219801833727,
+        "title": "L",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "56552957419734506459",
+        "option1": "L",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8262016662024785347_2048.jpg?v=1795454493",
+        "checkoutUrl": "https://armornglory.com/cart/51219801833727:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219801866495,
+        "title": "XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "22315100746751614061",
+        "option1": "XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8262016662024785347_2048.jpg?v=1795454493",
+        "checkoutUrl": "https://armornglory.com/cart/51219801866495:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219801899263,
+        "title": "2XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "21945254540891001356",
+        "option1": "2XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8262016662024785347_2048.jpg?v=1795454493",
+        "checkoutUrl": "https://armornglory.com/cart/51219801899263:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219801932031,
+        "title": "3XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "20365256355933760591",
+        "option1": "3XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8262016662024785347_2048.jpg?v=1795454493",
+        "checkoutUrl": "https://armornglory.com/cart/51219801932031:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219801964799,
+        "title": "4XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "31595322458320550446",
+        "option1": "4XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8262016662024785347_2048.jpg?v=1795454493",
+        "checkoutUrl": "https://armornglory.com/cart/51219801964799:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Wrap your evenings in heirloom botanical artistry with the Armor & Glory Royal Pomegranate & Temple Vine Christian Pajama Pants. Drawing from the biblical pomegranates woven into the priestly garments and temple pillars ( Exodus 28:33–34 ; Song of Solomon 4:13 ), this word-free woodblock vine print pairs spiced terracotta whole and halved pomegranates with curling olive and honey-ochre foliage on luminous linen white.",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": "Women’s all-over-print relaxed wide-leg pajama pants (pants only; top not included)\n\n 100% brushed polyester; light 5.6 oz/yd² (190 g/m²) soft breathable drape\n\n Comfortable elastic waistband with printed-in size and care label; sizes XS–4XL\n\n Full-wrap dye-sublimation print engineered with bilaterally balanced leg symmetry\n\n Assembled in the USA from globally sourced parts\n\n Care: Machine wash cold (max 30°C / 90°F); tumble dry low; do not bleach, iron, or dry clean.\n\n Explore more faith-rooted sleepwear in our Armor & Glory Pajamas Collection .\n\n Size and Fit \n Available in women’s sizes XS–4XL with a relaxed elastic waistband (no drawstring). Measurements below reflect the garment laid flat in inches, not body dimensions.\n\n Size \n Waist Width (in) \n Hips Width (in) \n Outseam (in) \n\n XS \n 12.99–14.02 \n 16.50 \n 39.21 \n\n S \n 14.02–15.00 \n 17.52 \n 40.00 \n\n M \n 15.00–15.98 \n 19.02 \n 40.20 \n\n L \n 17.01–18.50 \n 22.52 \n 40.79 \n\n XL \n 18.50–19.49 \n 24.49 \n 41.18 \n\n 2XL \n 19.49–20.51 \n 26.50 \n 42.01 \n\n 3XL \n 20.51–21.50 \n 28.50 \n 42.01 \n\n 4XL \n 21.50–22.52 \n 30.51 \n 42.01 \n\n Frequently Asked Questions What is the biblical significance of the Royal Pomegranate & Temple Vine motif? Pomegranates adorned the hem of the High Priest’s robe in Exodus 28:33–34 and symbolize fruitfulness and covenant beauty in Song of Solomon 4:13, rendered here in a timeless word-free woodblock print.\n\n Is this a matching pajama set? No. This listing is for the wide-leg pajama pants only; a top is not included.\n\n What fabric and waistband do these pajama pants use? They are crafted from 100% brushed polyester (5.6 oz/yd²) for ultra-soft drape with a stretchy elastic waistband and no drawstring.\n\n How should I choose my size and care for them? Compare the flat garment measurements in our XS–4XL",
+      "careInstructions": null,
+      "shippingInfo": null
+    },
+    "rawBody": "Wrap your evenings in heirloom botanical artistry with the Armor & Glory Royal Pomegranate & Temple Vine Christian Pajama Pants. Drawing from the biblical pomegranates woven into the priestly garments and temple pillars ( Exodus 28:33–34 ; Song of Solomon 4:13 ), this word-free woodblock vine print pairs spiced terracotta whole and halved pomegranates with curling olive and honey-ochre foliage on luminous linen white.\n\n Product Details \n Women’s all-over-print relaxed wide-leg pajama pants (pants only; top not included)\n\n 100% brushed polyester; light 5.6 oz/yd² (190 g/m²) soft breathable drape\n\n Comfortable elastic waistband with printed-in size and care label; sizes XS–4XL\n\n Full-wrap dye-sublimation print engineered with bilaterally balanced leg symmetry\n\n Assembled in the USA from globally sourced parts\n\n Care: Machine wash cold (max 30°C / 90°F); tumble dry low; do not bleach, iron, or dry clean.\n\n Explore more faith-rooted sleepwear in our Armor & Glory Pajamas Collection .\n\n Size and Fit \n Available in women’s sizes XS–4XL with a relaxed elastic waistband (no drawstring). Measurements below reflect the garment laid flat in inches, not body dimensions.\n\n Size \n Waist Width (in) \n Hips Width (in) \n Outseam (in) \n\n XS \n 12.99–14.02 \n 16.50 \n 39.21 \n\n S \n 14.02–15.00 \n 17.52 \n 40.00 \n\n M \n 15.00–15.98 \n 19.02 \n 40.20 \n\n L \n 17.01–18.50 \n 22.52 \n 40.79 \n\n XL \n 18.50–19.49 \n 24.49 \n 41.18 \n\n 2XL \n 19.49–20.51 \n 26.50 \n 42.01 \n\n 3XL \n 20.51–21.50 \n 28.50 \n 42.01 \n\n 4XL \n 21.50–22.52 \n 30.51 \n 42.01 \n\n Frequently Asked Questions What is the biblical significance of the Royal Pomegranate & Temple Vine motif? Pomegranates adorned the hem of the High Priest’s robe in Exodus 28:33–34 and symbolize fruitfulness and covenant beauty in Song of Solomon 4:13, rendered here in a timeless word-free woodblock print.\n\n Is this a matching pajama set? No. This listing is for the wide-leg pajama pants only; a top is not included.\n\n What fabric and waistband do these pajama pants use? They are crafted from 100% brushed polyester (5.6 oz/yd²) for ultra-soft drape with a stretchy elastic waistband and no drawstring.\n\n How should I choose my size and care for them? Compare the flat garment measurements in our XS–4XL size chart above with a favorite pair of lounge pants. Machine wash cold and tumble dry low."
+  },
+  {
+    "id": 10464067322111,
+    "title": "True Vine & Harvest Wheat Christian Pajama Pants",
+    "handle": "true-vine-harvest-wheat-copperplate-christian-pajama-pants",
+    "url": "https://armornglory.com/products/true-vine-harvest-wheat-copperplate-christian-pajama-pants",
+    "productType": "All Over Prints",
+    "category": "Pajamas & Sleepwear",
+    "aesthetics": [
+      "Minimalist Core"
+    ],
+    "occasions": [
+      "Everyday Wear",
+      "Holiday & Easter Gift"
+    ],
+    "scriptures": [
+      "John 15:5",
+      "John 12:24"
+    ],
+    "minPrice": 58.99,
+    "maxPrice": 58.99,
+    "priceFormatted": "$58.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-04-133db7217f",
+      "ArmorNGlory",
+      "Blue and Buttercream Pajamas",
+      "Christian Gift",
+      "Christian Pajamas",
+      "Faith Loungewear",
+      "True Vine"
+    ],
+    "publishedAt": "2026-11-23T09:21:21-08:00",
+    "createdAt": "2026-11-23T09:21:17-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/true-vine-harvest-wheat-copperplate-christian-pajama-pants-01-farmhouse-hero.jpg?v=1795456279",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/true-vine-harvest-wheat-copperplate-christian-pajama-pants-01-farmhouse-hero.jpg?v=1795456279",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/true-vine-harvest-wheat-copperplate-christian-pajama-pants-03-living-closeup.jpg?v=1795456278",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/true-vine-harvest-wheat-copperplate-christian-pajama-pants-02-bedroom-seated.jpg?v=1795456278",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/true-vine-harvest-wheat-copperplate-christian-pajama-pants-04-cabin-stride.jpg?v=1795456278",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7299606939467165572_2048.jpg?v=1795454483",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12265568951891760214_2048.jpg?v=1795454486",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12616392751662993651_2048.jpg?v=1795454488",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16525323824625011552_2048.jpg?v=1795454489",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/pajama_1251_xs_4xl_8287f0be-52e6-4ac8-a008-a14671f5311d.jpg?v=1795456192"
+    ],
+    "options": [
+      {
+        "name": "Size",
+        "position": 1,
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ]
+      }
+    ],
+    "availableColors": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "variants": [
+      {
+        "id": 51219801374975,
+        "title": "XS",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "13727706853683393142",
+        "option1": "XS",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7299606939467165572_2048.jpg?v=1795454483",
+        "checkoutUrl": "https://armornglory.com/cart/51219801374975:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219801407743,
+        "title": "S",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "30127991466726272839",
+        "option1": "S",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7299606939467165572_2048.jpg?v=1795454483",
+        "checkoutUrl": "https://armornglory.com/cart/51219801407743:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219801440511,
+        "title": "M",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "28170409692762782383",
+        "option1": "M",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7299606939467165572_2048.jpg?v=1795454483",
+        "checkoutUrl": "https://armornglory.com/cart/51219801440511:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219801473279,
+        "title": "L",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "81896575410433106251",
+        "option1": "L",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7299606939467165572_2048.jpg?v=1795454483",
+        "checkoutUrl": "https://armornglory.com/cart/51219801473279:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219801506047,
+        "title": "XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "71571136762253372214",
+        "option1": "XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7299606939467165572_2048.jpg?v=1795454483",
+        "checkoutUrl": "https://armornglory.com/cart/51219801506047:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219801538815,
+        "title": "2XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "12318634971508834505",
+        "option1": "2XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7299606939467165572_2048.jpg?v=1795454483",
+        "checkoutUrl": "https://armornglory.com/cart/51219801538815:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219801571583,
+        "title": "3XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "29815149270023059417",
+        "option1": "3XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7299606939467165572_2048.jpg?v=1795454483",
+        "checkoutUrl": "https://armornglory.com/cart/51219801571583:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51219801604351,
+        "title": "4XL",
+        "price": 58.99,
+        "priceFormatted": "$58.99",
+        "available": true,
+        "sku": "18787341605752247471",
+        "option1": "4XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7299606939467165572_2048.jpg?v=1795454483",
+        "checkoutUrl": "https://armornglory.com/cart/51219801604351:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Abide in grace with the Armor & Glory True Vine & Harvest Wheat Christian Pajama Pants. Inspired by Christ’s words “I am the vine; you are the branches” ( John 15:5 ) and classic Communion imagery of grapevine and harvest wheat ( John 12:24 ), this word-free French copperplate print pairs delicate indigo grape clusters with slender wheat stalks on sunlit buttercream.",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": "Women’s all-over-print relaxed wide-leg pajama pants (pants only; top not included)\n\n 100% brushed polyester; light 5.6 oz/yd² (190 g/m²) soft breathable drape\n\n Comfortable elastic waistband with printed-in size and care label; sizes XS–4XL\n\n Full-wrap dye-sublimation print engineered with bilaterally balanced leg symmetry\n\n Assembled in the USA from globally sourced parts\n\n Care: Machine wash cold (max 30°C / 90°F); tumble dry low; do not bleach, iron, or dry clean.\n\n Explore more faith-rooted sleepwear in our Armor & Glory Pajamas Collection .\n\n Size and Fit \n Available in women’s sizes XS–4XL with a relaxed elastic waistband (no drawstring). Measurements below reflect the garment laid flat in inches, not body dimensions.\n\n Size \n Waist Width (in) \n Hips Width (in) \n Outseam (in) \n\n XS \n 12.99–14.02 \n 16.50 \n 39.21 \n\n S \n 14.02–15.00 \n 17.52 \n 40.00 \n\n M \n 15.00–15.98 \n 19.02 \n 40.20 \n\n L \n 17.01–18.50 \n 22.52 \n 40.79 \n\n XL \n 18.50–19.49 \n 24.49 \n 41.18 \n\n 2XL \n 19.49–20.51 \n 26.50 \n 42.01 \n\n 3XL \n 20.51–21.50 \n 28.50 \n 42.01 \n\n 4XL \n 21.50–22.52 \n 30.51 \n 42.01 \n\n Frequently Asked Questions How is the True Vine & Harvest Wheat print connected to Scripture? The French-indigo grape clusters and slender wheat stalks honor John 15:5 (“I am the vine; you are the branches”) and John 12:24, bringing classic Communion symbolism to quiet everyday rest.\n\n Is this a matching pajama set? No. This listing is for the wide-leg pajama pants only; a top is not included.\n\n What fabric and waistband do these pajama pants use? They are crafted from 100% brushed polyester (5.6 oz/yd²) for ultra-soft drape with a stretchy elastic waistband and no drawstring.\n\n How should I choose my size and care for them? Compare the flat garment measurements in our XS–4XL",
+      "careInstructions": null,
+      "shippingInfo": null
+    },
+    "rawBody": "Abide in grace with the Armor & Glory True Vine & Harvest Wheat Christian Pajama Pants. Inspired by Christ’s words “I am the vine; you are the branches” ( John 15:5 ) and classic Communion imagery of grapevine and harvest wheat ( John 12:24 ), this word-free French copperplate print pairs delicate indigo grape clusters with slender wheat stalks on sunlit buttercream.\n\n Product Details \n Women’s all-over-print relaxed wide-leg pajama pants (pants only; top not included)\n\n 100% brushed polyester; light 5.6 oz/yd² (190 g/m²) soft breathable drape\n\n Comfortable elastic waistband with printed-in size and care label; sizes XS–4XL\n\n Full-wrap dye-sublimation print engineered with bilaterally balanced leg symmetry\n\n Assembled in the USA from globally sourced parts\n\n Care: Machine wash cold (max 30°C / 90°F); tumble dry low; do not bleach, iron, or dry clean.\n\n Explore more faith-rooted sleepwear in our Armor & Glory Pajamas Collection .\n\n Size and Fit \n Available in women’s sizes XS–4XL with a relaxed elastic waistband (no drawstring). Measurements below reflect the garment laid flat in inches, not body dimensions.\n\n Size \n Waist Width (in) \n Hips Width (in) \n Outseam (in) \n\n XS \n 12.99–14.02 \n 16.50 \n 39.21 \n\n S \n 14.02–15.00 \n 17.52 \n 40.00 \n\n M \n 15.00–15.98 \n 19.02 \n 40.20 \n\n L \n 17.01–18.50 \n 22.52 \n 40.79 \n\n XL \n 18.50–19.49 \n 24.49 \n 41.18 \n\n 2XL \n 19.49–20.51 \n 26.50 \n 42.01 \n\n 3XL \n 20.51–21.50 \n 28.50 \n 42.01 \n\n 4XL \n 21.50–22.52 \n 30.51 \n 42.01 \n\n Frequently Asked Questions How is the True Vine & Harvest Wheat print connected to Scripture? The French-indigo grape clusters and slender wheat stalks honor John 15:5 (“I am the vine; you are the branches”) and John 12:24, bringing classic Communion symbolism to quiet everyday rest.\n\n Is this a matching pajama set? No. This listing is for the wide-leg pajama pants only; a top is not included.\n\n What fabric and waistband do these pajama pants use? They are crafted from 100% brushed polyester (5.6 oz/yd²) for ultra-soft drape with a stretchy elastic waistband and no drawstring.\n\n How should I choose my size and care for them? Compare the flat garment measurements in our XS–4XL size chart above with a favorite pair of lounge pants. Machine wash cold and tumble dry low."
+  },
+  {
     "id": 10462963269887,
     "title": "Walk in Love Pastel Tartan Faith Pajama Pants",
     "handle": "walk-in-love-pastel-tartan-faith-pajama-pants",
@@ -35,7 +829,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17769724391287030577_2048.jpg?v=1795414448",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17587138114539908059_2048.jpg?v=1795414450",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/15701072740831274539_2048.jpg?v=1795414451",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4109010862978242749_2048.jpg?v=1795414453"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4109010862978242749_2048.jpg?v=1795414453",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_65817676a5c363_ff451959-39fc-4883-912b-2a35f28d682e.png?v=1795458321"
     ],
     "options": [
       {
@@ -225,7 +1020,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8547437626582809585_2048.jpg?v=1795414440",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2878303936970822406_2048.jpg?v=1795414443",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/3440308769972216357_2048.jpg?v=1795414444",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17049673512674452785_2048.jpg?v=1795414446"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17049673512674452785_2048.jpg?v=1795414446",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_65817676a5c363_a25f30bd-b7a4-4920-b3b1-fbb3df18b610.png?v=1795458319"
     ],
     "options": [
       {
@@ -418,7 +1214,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18343343563392753563_2048.jpg?v=1795414430",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/14980495671133116159_2048.jpg?v=1795414431",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2034416381813735810_2048.jpg?v=1795414434",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/14887508899163793497_2048.jpg?v=1795414435"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/14887508899163793497_2048.jpg?v=1795414435",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_65817676a5c363_0f7b33d4-97dc-40f3-bdad-2cf4df705232.png?v=1795458316"
     ],
     "options": [
       {
@@ -609,7 +1406,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16072014258068432854_2048.jpg?v=1795414420",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8776910735341379598_2048.jpg?v=1795414422",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10389524109739810965_2048.jpg?v=1795414425",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/255960626781871477_2048.jpg?v=1795414428"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/255960626781871477_2048.jpg?v=1795414428",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_65817676a5c363_f97551cc-0f68-4a79-860a-3792e848305e.png?v=1795458313"
     ],
     "options": [
       {
@@ -802,7 +1600,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/779957543298187763_2048.jpg?v=1795414411",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2610437309707339429_2048.jpg?v=1795414414",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/3337625834072654216_2048.jpg?v=1795414416",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13932985385812267287_2048.jpg?v=1795414419"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13932985385812267287_2048.jpg?v=1795414419",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_65817676a5c363_462399f6-6987-4020-9868-e240fb6ee754.png?v=1795458311"
     ],
     "options": [
       {
@@ -994,7 +1793,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17000343774758134011_2048.jpg?v=1795414404",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7649555939495137607_2048.jpg?v=1795414405",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13627872956023540115_2048.jpg?v=1795414407",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/86191418341639918_2048.jpg?v=1795414409"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/86191418341639918_2048.jpg?v=1795414409",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_65817676a5c363_20e1ac23-fc90-4e5b-be98-786912c1e9ef.png?v=1795458308"
     ],
     "options": [
       {
@@ -1187,7 +1987,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10541211999740047483_2048.jpg?v=1795414394",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10173816345984883904_2048.jpg?v=1795414397",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13818779154548241071_2048.jpg?v=1795414398",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8575660475792441179_2048.jpg?v=1795414400"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8575660475792441179_2048.jpg?v=1795414400",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_65817676a5c363_22bbd2cd-c007-47e1-9a73-d042ed0a634b.png?v=1795458305"
     ],
     "options": [
       {
@@ -1379,7 +2180,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16726503984756240772_2048.jpg?v=1795414383",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10500401008432906542_2048.jpg?v=1795414387",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17619106744702341570_2048.jpg?v=1795414390",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/9692364338991599231_2048.jpg?v=1795414392"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/9692364338991599231_2048.jpg?v=1795414392",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_65817676a5c363.png?v=1795458303"
     ],
     "options": [
       {
@@ -1675,7 +2477,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/15819246958255710384_2048.jpg?v=1794724491",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/rejected_01_male_city_lifestyle_art_texture.png?v=1795188808",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/rejected_02_female_city_lifestyle_art_texture.png?v=1795188809",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/rejected_03_urban_case_hero_art_texture.png?v=1795188808"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/rejected_03_urban_case_hero_art_texture.png?v=1795188808",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_914644ad131ddc_8cbf37a5-7c60-4ad4-9e57-61d1785168b7.png?v=1795458300"
     ],
     "options": [
       {
@@ -2401,7 +3204,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6751773410017005716_2048.jpg?v=1794724158",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/rejected_01_male_coastal_model.png?v=1795188763",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/rejected_02_female_coastal_model.png?v=1795188763",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/rejected_03_coastal_product_hero.png?v=1795188763"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/rejected_03_coastal_product_hero.png?v=1795188763",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_914644ad131ddc_ee053083-2025-47fe-b619-5031c4aa656e.png?v=1795458297"
     ],
     "options": [
       {
@@ -3122,7 +3926,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16042648310541200761_2048.jpg?v=1794723755",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/14908408780791318574_2048.jpg?v=1794723756",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/113882029465556385_2048.jpg?v=1794723758",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12574234599809325330_2048.jpg?v=1794723760"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12574234599809325330_2048.jpg?v=1794723760",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_914644ad131ddc_c92a835f-22c2-4dff-a5de-9d41ffea35a2.png?v=1795458295"
     ],
     "options": [
       {
@@ -3843,7 +4648,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/5949895822759951807_2048.jpg?v=1794724769",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7751091164126611858_2048.jpg?v=1794724771",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8742628059246467220_2048.jpg?v=1794724772",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6144008632138486777_2048.jpg?v=1794724773"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6144008632138486777_2048.jpg?v=1794724773",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_914644ad131ddc_404740a9-09af-4c72-8a55-1df209f11d1f.png?v=1795458292"
     ],
     "options": [
       {
@@ -4562,7 +5368,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18027171393141398332_2048.jpg?v=1794724414",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2536445156787135663_2048.jpg?v=1794724415",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/5540708322135480677_2048.jpg?v=1794724417",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/1400183234589821315_2048.jpg?v=1794724420"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/1400183234589821315_2048.jpg?v=1794724420",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_914644ad131ddc_71182802-9d7b-4b39-bacc-40b867fc61eb.png?v=1795458289"
     ],
     "options": [
       {
@@ -5282,7 +6089,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10184126807164546846_2048.jpg?v=1794724098",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12475098918911239593_2048.jpg?v=1794724099",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4131187453482955694_2048.jpg?v=1794724101",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6441766562276436937_2048.jpg?v=1794724102"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6441766562276436937_2048.jpg?v=1794724102",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_914644ad131ddc.png?v=1795458286"
     ],
     "options": [
       {
@@ -124876,7 +125684,10 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/HERO_THUMBNAIL_PROMP_original.png?v=1765666682",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/LIFESTYLE_IMAGE_PROM_original_1.png?v=1765666682",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/LIFESTYLE_IMAGE_PROM_original.png?v=1765666682",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/pajama_1251_xs_xl_30b4cb0e-5522-4005-bf4c-02c8253a11c0.png?v=1791653388"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/pajama_1251_xs_xl_30b4cb0e-5522-4005-bf4c-02c8253a11c0.png?v=1791653388",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/01_female_front_bedroom.png?v=1795475343",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/02_female_three_quarter_lounge.png?v=1795475343",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/03_female_waist_to_midcalf_detail.png?v=1795475343"
     ],
     "options": [
       {
