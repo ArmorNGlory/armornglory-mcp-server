@@ -55,6 +55,7 @@ import {
   AUTHORITY_STYLE_AND_BUYER_GUIDES,
   buildLiveScriptureConcordance
 } from "./authority-knowledge.js";
+import { renderPrivacyPage, renderSupportPage, renderTermsPage } from "./legal.js";
 
 export type { ProductVariant, ProductStory, Product, Collection, BrandInfo };
 export { isSafeAndSecureUrl };
@@ -2135,6 +2136,18 @@ async function run() {
         }
         res.writeHead(200, { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" });
         res.end(challenge);
+        return;
+      }
+
+      // Serve dedicated Plugin Support, Privacy Policy, and Terms of Service pages
+      if (req.method === "GET" && (pathname === "/support" || pathname === "/privacy" || pathname === "/terms")) {
+        const html = pathname === "/support"
+          ? renderSupportPage(products.length, collections.length)
+          : pathname === "/privacy"
+            ? renderPrivacyPage(products.length)
+            : renderTermsPage();
+        res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=300" });
+        res.end(html);
         return;
       }
 
