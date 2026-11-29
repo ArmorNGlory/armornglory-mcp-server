@@ -217,6 +217,10 @@ const logsDir = join(__dirname, "..", "logs");
 
 function logAgentActivity(toolName: string, args: Record<string, unknown>, resultSummary: string | number) {
   triggerBackgroundRevalidateIfStale();
+  // In hosted HTTP mode (e.g. Render), avoid persisting raw user queries on disk unless explicitly opted in.
+  if (process.env.PORT && process.env.ARMORNGLORY_ENABLE_ACTIVITY_LOG !== "true") {
+    return;
+  }
   try {
     if (!existsSync(logsDir)) {
       mkdirSync(logsDir, { recursive: true });
@@ -2119,6 +2123,19 @@ async function run() {
           res.end("openapi.yaml not found");
           return;
         }
+      }
+
+      // Serve OpenAI Apps / Plugin domain ownership verification challenge
+      if (pathname === "/.well-known/openai-apps-challenge" && req.method === "GET") {
+        const challenge = (process.env.OPENAI_APPS_CHALLENGE || "").trim();
+        if (!challenge) {
+          res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
+          res.end("Not configured");
+          return;
+        }
+        res.writeHead(200, { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" });
+        res.end(challenge);
+        return;
       }
 
       // Serve .well-known/ai-plugin.json
