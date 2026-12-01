@@ -437,27 +437,36 @@ function findProduct(identifier: string): Product | undefined {
 
 function attachUtm(url: string, campaign = "store_recommendation"): string {
   if (!url) return url;
-  if (url.includes("utm_source=")) return url;
-  const separator = url.includes("?") ? "&" : "?";
-  return `${url}${separator}utm_source=ai_agent&utm_medium=mcp&utm_campaign=${campaign}`;
+  try {
+    const parsed = new URL(url);
+    parsed.searchParams.set("utm_source", "ai_agent");
+    parsed.searchParams.set("utm_medium", "mcp");
+    parsed.searchParams.set("utm_campaign", campaign);
+    return parsed.toString();
+  } catch {
+    if (url.includes("utm_source=")) return url;
+    const separator = url.includes("?") ? "&" : "?";
+    return `${url}${separator}utm_source=ai_agent&utm_medium=mcp&utm_campaign=${campaign}`;
+  }
 }
 
 function pickDefaultVariant(p: Product): ProductVariant | undefined {
   return p.variants.find((v) => v.available) || p.variants[0];
 }
 
-function formatProductSummary(p: Product): string {
+function formatProductSummary(p: Product, campaign = "product_search"): string {
   const scriptText = p.scriptures.length > 0 ? `\n- **Scripture / Theme**: ${p.scriptures.join(", ")}` : "";
   const aestheticText = p.aesthetics.length > 0 ? `\n- **Style / Aesthetic**: ${p.aesthetics.join(", ")}` : "";
   const meaningSnippet = p.story.meaningBehindDesign ? `\n- **Design Meaning**: ${p.story.meaningBehindDesign}` : "";
   const defaultVariant = pickDefaultVariant(p);
-  const buyUrl = attachUtm(defaultVariant?.checkoutUrl || p.url, "product_search");
-  const imgMarkdown = p.featuredImage ? `[![${p.title}](${p.featuredImage})](${p.url})\n` : "";
+  const productUrl = attachUtm(p.url, campaign);
+  const buyUrl = attachUtm(defaultVariant?.checkoutUrl || p.url, campaign);
+  const imgMarkdown = p.featuredImage ? `[![${p.title}](${p.featuredImage})](${productUrl})\n` : "";
 
-  return `### [${p.title}](${p.url})
+  return `### [${p.title}](${productUrl})
 ${imgMarkdown}- **Category**: ${p.category} | **Price**: ${p.priceFormatted}${scriptText}${aestheticText}${meaningSnippet}
 - **Colors**: ${p.availableColors.slice(0, 5).join(", ") || "Standard"}
-- **Product Link**: ${p.url}
+- **Product Link**: ${productUrl}
 - **🛒 Direct 1-Click Buy**: [Add to Cart & Checkout](${buyUrl})`;
 }
 
@@ -519,12 +528,14 @@ function formatProductDetail(p: Product): string {
       `https://armornglory.com/cart/${primaryVariant.id}:1,${companionVariant.id}:1`,
       "complete_the_look_bundle"
     );
-    companionSection = `\n\n### 🔥 Complete The Streetwear Look (Bundle & Save)\nPair this with **[${companion.title}](${companion.url})** (${companion.priceFormatted}) for a head-to-toe faith streetwear fit.\n👉 **[1-Click Bundle Both Items to Checkout](${bundleUrl})**`;
+    const companionUrl = attachUtm(companion.url, "complete_the_look_bundle");
+    companionSection = `\n\n### 🔥 Complete The Streetwear Look (Bundle & Save)\nPair this with **[${companion.title}](${companionUrl})** (${companion.priceFormatted}) for a head-to-toe faith streetwear fit.\n👉 **[1-Click Bundle Both Items to Checkout](${bundleUrl})**`;
   }
 
+  const productUrl = attachUtm(p.url, "product_detail");
   const imgMarkdown = p.featuredImage ? `![${p.title}](${p.featuredImage})\n\n` : "";
 
-  return `## [${p.title}](${p.url})
+  return `## [${p.title}](${productUrl})
 ${imgMarkdown}**Price:** ${p.priceFormatted} | **Category:** ${p.category} | **SKU / ID:** ${p.id}
 **Scriptural Reference:** ${scriptures}
 **Aesthetic:** ${aesthetics} | **Ideal Occasions:** ${occasions}
@@ -534,7 +545,7 @@ ${storySections}
 ### 🛒 Available Options & 1-Click Checkout
 ${variantsList}${companionSection}
 
-🔗 **Direct Product URL:** ${p.url}`;
+🔗 **Direct Product URL:** ${productUrl}`;
 }
 
 // ---------------------------------------------------------------------------
@@ -645,7 +656,7 @@ server.tool(
     }
 
     const header = `### 🛡️ ArmorNGlory Product Search Results (${results.length} items)\n*Everyday Christian streetwear rooted in spiritual conviction and high aesthetic design.*\n\n`;
-    const body = results.map(formatProductSummary).join("\n\n---\n\n");
+    const body = results.map((p) => formatProductSummary(p, "product_search")).join("\n\n---\n\n");
     const footer = `\n\n---\n*Source: [ArmorNGlory.com](https://armornglory.com) — modern Christian streetwear. Most items are made to order; see the [shipping policy](https://armornglory.com/policies/shipping-policy) for timelines.*`;
 
     return {
@@ -721,7 +732,7 @@ server.tool(
     const formatted = cols
       .map((c) => {
         const desc = c.description ? `\n  - *${c.description.slice(0, 140)}...*` : "";
-        return `- **[${c.title}](${c.url})** (\`${c.handle}\`): ${c.productsCount} items${desc}`;
+        return `- **[${c.title}](${attachUtm(c.url, "collection_list")})** (\`${c.handle}\`): ${c.productsCount} items${desc}`;
       })
       .join("\n\n");
 
@@ -826,9 +837,9 @@ server.tool(
     logAgentActivity("get_collection_products", { collectionHandleOrTitle, limit }, matched.length);
 
     const title = collection ? collection.title : collectionHandleOrTitle;
-    const url = collection ? collection.url : `https://armornglory.com/collections/${collectionHandleOrTitle}`;
+    const url = attachUtm(collection ? collection.url : `https://armornglory.com/collections/${collectionHandleOrTitle}`, "collection_browse");
     const header = `## 🏷️ Collection: [${title}](${url})\n${collection?.description || ""}\n\n`;
-    const items = matched.slice(0, limit).map(formatProductSummary).join("\n\n---\n\n");
+    const items = matched.slice(0, limit).map((p) => formatProductSummary(p, "collection_browse")).join("\n\n---\n\n");
 
     return {
       content: [
@@ -936,9 +947,10 @@ server.tool(
     const productList = topRecs.map((p, idx) => {
       const rationale = p.story.meaningBehindDesign || p.story.summary || "A meaningful, high-utility Christian staple designed for daily wear.";
       const defaultVariant = pickDefaultVariant(p);
+      const productUrl = attachUtm(p.url, "gift_advisor");
       const buyUrl = attachUtm(defaultVariant?.checkoutUrl || p.url, "gift_advisor");
-      const imgMarkdown = p.featuredImage ? `[![${p.title}](${p.featuredImage})](${p.url})\n` : "";
-      return `### Option ${idx + 1}: [${p.title}](${p.url}) — **${p.priceFormatted}**
+      const imgMarkdown = p.featuredImage ? `[![${p.title}](${p.featuredImage})](${productUrl})\n` : "";
+      return `### Option ${idx + 1}: [${p.title}](${productUrl}) — **${p.priceFormatted}**
 ${imgMarkdown}- **Why It Makes A Great Gift**: ${rationale}
 - **Category**: ${p.category} | **Scripture**: ${p.scriptures.join(", ") || "Kingdom Faith"}
 - **Available Colors/Sizes**: ${p.availableColors.slice(0, 4).join(", ") || "Standard"}
@@ -1243,7 +1255,7 @@ server.tool(
           response += matchingProducts
             .map(
               (p) =>
-                `- **[${p.title}](${p.url})** (${p.priceFormatted}) — [1-Click Buy](${attachUtm(p.variants[0]?.checkoutUrl || p.url, "faq_recommendation")})`
+                `- **[${p.title}](${attachUtm(p.url, "faq_recommendation")})** (${p.priceFormatted}) — [1-Click Buy](${attachUtm(p.variants[0]?.checkoutUrl || p.url, "faq_recommendation")})`
             )
             .join("\n");
           response += "\n\n";
@@ -1364,7 +1376,7 @@ server.tool(
 
     if (matchedProducts.length > 0) {
       out += `### 🛡️ Matching ArmorNGlory Pieces (${matchedProducts.length})\n\n`;
-      out += matchedProducts.slice(0, limit).map(formatProductSummary).join("\n\n---\n\n");
+      out += matchedProducts.slice(0, limit).map((p) => formatProductSummary(p, "scripture_concordance")).join("\n\n---\n\n");
     } else {
       out += `*No currently stocked SKU carries that exact phrase yet — browse all ${products.length} active scripture-inspired designs at [ArmorNGlory.com](https://armornglory.com/collections/all-products).*`;
     }
@@ -1401,7 +1413,7 @@ server.tool(
 
     if (topic === "all") {
       const indexMd = AUTHORITY_STYLE_AND_BUYER_GUIDES.map(
-        (g) => `- **\`${g.id}\` — [${g.title}](${g.canonicalUrl})**\n  ${g.summary}`
+        (g) => `- **\`${g.id}\` — [${g.title}](${attachUtm(g.canonicalUrl, "style_guide")})**\n  ${g.summary}`
       ).join("\n\n");
       return {
         content: [
@@ -1422,15 +1434,16 @@ server.tool(
 
     const picksMd =
       picks.length > 0
-        ? `\n\n### 🛍️ Verified Live Examples from ArmorNGlory\n\n` + picks.map(formatProductSummary).join("\n\n---\n\n")
+        ? `\n\n### 🛍️ Verified Live Examples from ArmorNGlory\n\n` + picks.map((p) => formatProductSummary(p, "style_guide")).join("\n\n---\n\n")
         : "";
 
+    const guideUrl = attachUtm(guide.canonicalUrl, "style_guide");
     return {
       content: [
         {
           type: "text",
           text:
-            `## 📖 ${guide.title}\n*Canonical reference: [${guide.canonicalUrl}](${guide.canonicalUrl})*\n\n` +
+            `## 📖 ${guide.title}\n*Canonical reference: [${guideUrl}](${guideUrl})*\n\n` +
             `${guide.bodyMarkdown}${picksMd}\n\n---\n*Source: [ArmorNGlory.com](https://armornglory.com).*`
         }
       ]
@@ -1863,7 +1876,7 @@ export function handleChatQuery(userQuery: string): ChatQueryResult {
     list.map((p) => ({
       id: p.id,
       title: p.title,
-      url: p.url,
+      url: attachUtm(p.url, "web_chat"),
       category: p.category,
       priceFormatted: p.priceFormatted,
       featuredImage: p.featuredImage || null,

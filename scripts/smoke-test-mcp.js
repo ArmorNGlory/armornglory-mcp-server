@@ -53,6 +53,7 @@ if (guideId) {
 
 const nl = await client.callTool({ name: "search_armornglory_products", arguments: { query: "a christian trucker hat for my dad" } });
 check("natural-language search returns hats", /Hats & Headwear/.test(textOf(nl)));
+check("search product & checkout URLs carry product_search UTM", /\/products\/[^\s)]+\?utm_source=ai_agent&utm_medium=mcp&utm_campaign=product_search/.test(textOf(nl)) && /\/cart\/\d+:1\?utm_source=ai_agent&utm_medium=mcp&utm_campaign=product_search/.test(textOf(nl)));
 
 const verse = await client.callTool({ name: "search_armornglory_products", arguments: { scripture: "Romans 8:37" } });
 check("scripture filter", /Romans 8:37/i.test(textOf(verse)));
