@@ -8,7 +8,8 @@ Use this launch kit to submit, index, and promote the MCP Server across AI devel
 |---|---|---|
 | npm `armornglory-mcp-server` | Live at **v1.3.2** ✅ | 13 tools, Scripture Concordance, 387 live-synced products, full per-tool UTMs, 0 vulns |
 | Official MCP Registry | Live at **v1.3.2** ✅ | Published via GitHub Actions OIDC (`io.github.ArmorNGlory/armornglory-mcp-server`) + remote `streamable-http` URL |
-| Remote Streamable HTTP | Live on Render ✅ | `https://armornglory-mcp-server.onrender.com/mcp` (+ `/health`, `/chat`, `/privacy`, `/terms`, `/support`) |
+| Remote Streamable HTTP | Live on Render ✅ | `https://armornglory-mcp-server.onrender.com/mcp` (+ `/health`, `/chat`, `/privacy`, `/terms`, `/support`, `/.well-known/openai-apps-challenge`) |
+| ChatGPT Apps / Plugins | Draft 100% Green ⏳ | Domain verified + 13-tool MCP scan clean (0 findings) + walkthrough video hosted on `v1.3.2` release (`plugin_asdk_app_6b0fbba62e4481918ebe01f2147499bb`); holding Submit until Business Verification is completed |
 | GitHub Repo & Release | Live at **v1.3.2** ✅ | Topics + homepage (`https://armornglory.com`) set; Release live at `https://github.com/ArmorNGlory/armornglory-mcp-server/releases/tag/v1.3.2` |
 | `awesome-mcp-servers` | PR Opened ✅ | PR #21428 (`https://github.com/punkpeye/awesome-mcp-servers/pull/21428`, E-Commerce section, no-reply email verified) |
 | Glama (Server + Remote Connector) | Claimed & Synced ✅ | Server synced to `94ebda6` (`v1.3.2`); Remote Connector live (`Healthy / 100% uptime / 13 tools / TDQS A 3.5/5.0`) at `https://glama.ai/mcp/connectors/io.github.ArmorNGlory/armornglory-mcp-server` |
