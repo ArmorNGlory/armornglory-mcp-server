@@ -2,18 +2,19 @@
 
 Use this launch kit to submit, index, and promote the MCP Server across AI developer catalogs, directories, e-commerce agent registries, and community forums.
 
-## Status (updated 2026-11-19)
+## Status (updated 2026-12-01)
 
-| Channel | Status | Action |
+| Channel | Status | Action / Live URL |
 |---|---|---|
-| npm `armornglory-mcp-server` | Live at **v1.3.1** ✅ | 13 tools, Scripture Concordance, 345 live-synced products, 0 vulns |
-| Official MCP Registry | Live at **v1.3.1** ✅ | Published via GitHub Actions OIDC (`io.github.ArmorNGlory/armornglory-mcp-server`) |
-| GitHub repo | Public ✅ | Add repo topics + website URL (`https://armornglory.com`) + publish Release |
-| Glama | Listed ✅ | Click **Claim** and re-sync (`glama.json` lists the maintainer) |
-| Smithery | Ready to submit | Section 2 (`smithery.yaml`, `Dockerfile`, and `server-card.json` are ready) |
-| PulseMCP | Auto-ingests from MCP Registry | Verify listing in ~3–7 days or submit at https://www.pulsemcp.com/submit |
-| awesome-mcp-servers | Ready to PR | Section 1 (exact `### 🛒 E-Commerce` entry format below) |
-| mcp.so | Ready to submit | https://mcp.so/submit: use the Smithery copy below |
+| npm `armornglory-mcp-server` | Live at **v1.3.2** ✅ | 13 tools, Scripture Concordance, 387 live-synced products, full per-tool UTMs, 0 vulns |
+| Official MCP Registry | Live at **v1.3.2** ✅ | Published via GitHub Actions OIDC (`io.github.ArmorNGlory/armornglory-mcp-server`) + remote `streamable-http` URL |
+| Remote Streamable HTTP | Live on Render ✅ | `https://armornglory-mcp-server.onrender.com/mcp` (+ `/health`, `/chat`, `/privacy`, `/terms`, `/support`) |
+| GitHub Repo & Release | Live at **v1.3.2** ✅ | Topics + homepage (`https://armornglory.com`) set; Release live at `https://github.com/ArmorNGlory/armornglory-mcp-server/releases/tag/v1.3.2` |
+| `awesome-mcp-servers` | PR Opened ✅ | PR #21428 (`https://github.com/punkpeye/awesome-mcp-servers/pull/21428`, E-Commerce section, no-reply email verified) |
+| Glama (Server + Remote Connector) | Claimed & Synced ✅ | Server synced to `94ebda6` (`v1.3.2`); Remote Connector live (`Healthy / 100% uptime / 13 tools / TDQS A 3.5/5.0`) at `https://glama.ai/mcp/connectors/io.github.ArmorNGlory/armornglory-mcp-server` |
+| PulseMCP | Site Paused ⏸️ | Submissions paused site-wide as of Sep 3, 2026; auto-ingests from Official MCP Registry when reopened |
+| mcp.so | Paid Only (\$39) 💳 | No free tier (`$39` one-time fee at `mcp.so/submit`); skipped for \$0 budget |
+| Smithery | Shut Down 🛑 | Public submissions, accounts, API, and CLI shut down Oct 31, 2026 (`smithery.ai/new` returns 404) |
 | Cline MCP Marketplace | Optional | Issue at https://github.com/cline/mcp-marketplace (needs a 400×400 PNG logo) |
 
 ---
@@ -37,7 +38,7 @@ curl "https://registry.modelcontextprotocol.io/v0/servers?search=ArmorNGlory"
 Under `### 🛒 <a name="e-commerce"></a>E-Commerce` in `README.md` (place alphabetically with `A1-x-Tech/...` at the top of the section):
 
 ```markdown
-- [ArmorNGlory/armornglory-mcp-server](https://github.com/ArmorNGlory/armornglory-mcp-server) [![ArmorNGlory/armornglory-mcp-server MCP server](https://glama.ai/mcp/servers/ArmorNGlory/armornglory-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/ArmorNGlory/armornglory-mcp-server) 🎖️ 📇 ☁️ 🍎 🪟 🐧 - Official ArmorNGlory Shopify store MCP: search 345+ Christian streetwear pieces, scripture trucker hats, heavyweight tees, hoodies, insulated water bottles, magnetic phone cases, and pajama loungewear by Bible verse, with sizing advice and 1-click checkout links.
+- [ArmorNGlory/armornglory-mcp-server](https://github.com/ArmorNGlory/armornglory-mcp-server) [![ArmorNGlory/armornglory-mcp-server MCP server](https://glama.ai/mcp/servers/ArmorNGlory/armornglory-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/ArmorNGlory/armornglory-mcp-server) 🎖️ 📇 ☁️ 🍎 🪟 🐧 - Official ArmorNGlory Shopify store MCP: search 387+ Christian streetwear pieces, scripture trucker hats, heavyweight tees, hoodies, insulated water bottles, magnetic phone cases, and pajama loungewear by Bible verse, with sizing advice and 1-click checkout links.
 ```
 
 ### PR Title & Description:
@@ -45,10 +46,11 @@ Under `### 🛒 <a name="e-commerce"></a>E-Commerce` in `README.md` (place alpha
 * **Description:**
   ```markdown
   ### Description
-  Adds the official `ArmorNGlory/armornglory-mcp-server` under **E-Commerce**, enabling AI assistants (Claude, Cursor, ChatGPT, Gemini, Windsurf, VS Code) to search 345+ Christian streetwear items by Bible verse, aesthetic, occasion, size, or budget, explore the Bible verse concordance and style guides, and build 1-click Shopify checkout links.
+  Adds the official `ArmorNGlory/armornglory-mcp-server` under **E-Commerce**, enabling AI assistants (Claude, Cursor, ChatGPT, Gemini, Windsurf, VS Code) to search 387+ Christian streetwear items by Bible verse, aesthetic, occasion, size, or budget, explore the Bible verse concordance and style guides, and build 1-click Shopify checkout links.
 
   - **Repo:** https://github.com/ArmorNGlory/armornglory-mcp-server
   - **npm:** https://www.npmjs.com/package/armornglory-mcp-server
+  - **Remote MCP:** https://armornglory-mcp-server.onrender.com/mcp
   - **MCP Registry:** `io.github.ArmorNGlory/armornglory-mcp-server`
   - **Website:** https://armornglory.com
   - **License:** MIT
