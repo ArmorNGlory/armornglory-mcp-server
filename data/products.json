@@ -1,5 +1,201 @@
 [
   {
+    "id": 10486451175679,
+    "title": "Angel Collection Buttercream Meadow Plaid Christian Pajama Pants",
+    "handle": "angel-collection-buttercream-meadow-plaid-christian-pajama-pants",
+    "url": "https://armornglory.com/products/angel-collection-buttercream-meadow-plaid-christian-pajama-pants",
+    "productType": "All Over Prints",
+    "category": "Pajamas & Sleepwear",
+    "aesthetics": [
+      "Minimalist Core",
+      "Sacred Symbols"
+    ],
+    "occasions": [
+      "Everyday Wear",
+      "Holiday & Easter Gift",
+      "Mother's Day & Gifts for Women"
+    ],
+    "scriptures": [
+      "Psalm 91:11"
+    ],
+    "minPrice": 54.99,
+    "maxPrice": 54.99,
+    "priceFormatted": "$54.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-02-747198c44c",
+      "Angel Collection",
+      "ArmorNGlory",
+      "Butter Yellow Pajama Pants",
+      "Christian Gift for Her",
+      "Christian Pajamas",
+      "Faith Loungewear",
+      "Psalm 91:11",
+      "Yellow Plaid Pajamas"
+    ],
+    "publishedAt": "2026-12-02T19:29:58-08:00",
+    "createdAt": "2026-12-02T19:29:52-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4052267088774325204_2048.jpg?v=1796268599",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4052267088774325204_2048.jpg?v=1796268599",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/14767865518721044023_2048.jpg?v=1796268600",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/208700294980589207_2048.jpg?v=1796268602",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18207562396792748571_2048.jpg?v=1796268604"
+    ],
+    "options": [
+      {
+        "name": "Size",
+        "position": 1,
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ]
+      }
+    ],
+    "availableColors": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "variants": [
+      {
+        "id": 51481320882431,
+        "title": "XS",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
+        "available": true,
+        "sku": "17809934083097855393",
+        "option1": "XS",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4052267088774325204_2048.jpg?v=1796268599",
+        "checkoutUrl": "https://armornglory.com/cart/51481320882431:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51481320915199,
+        "title": "S",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
+        "available": true,
+        "sku": "30145323507140575990",
+        "option1": "S",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4052267088774325204_2048.jpg?v=1796268599",
+        "checkoutUrl": "https://armornglory.com/cart/51481320915199:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51481320947967,
+        "title": "M",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
+        "available": true,
+        "sku": "97392351392901866286",
+        "option1": "M",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4052267088774325204_2048.jpg?v=1796268599",
+        "checkoutUrl": "https://armornglory.com/cart/51481320947967:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51481320980735,
+        "title": "L",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
+        "available": true,
+        "sku": "14803393252191695838",
+        "option1": "L",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4052267088774325204_2048.jpg?v=1796268599",
+        "checkoutUrl": "https://armornglory.com/cart/51481320980735:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51481321013503,
+        "title": "XL",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
+        "available": true,
+        "sku": "12971144766961280185",
+        "option1": "XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4052267088774325204_2048.jpg?v=1796268599",
+        "checkoutUrl": "https://armornglory.com/cart/51481321013503:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51481321046271,
+        "title": "2XL",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
+        "available": true,
+        "sku": "27145614977292297672",
+        "option1": "2XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4052267088774325204_2048.jpg?v=1796268599",
+        "checkoutUrl": "https://armornglory.com/cart/51481321046271:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51481321079039,
+        "title": "3XL",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
+        "available": true,
+        "sku": "12970319089593199022",
+        "option1": "3XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4052267088774325204_2048.jpg?v=1796268599",
+        "checkoutUrl": "https://armornglory.com/cart/51481321079039:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51481321111807,
+        "title": "4XL",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
+        "available": true,
+        "sku": "25383233851307434177",
+        "option1": "4XL",
+        "option2": null,
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4052267088774325204_2048.jpg?v=1796268599",
+        "checkoutUrl": "https://armornglory.com/cart/51481321111807:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Wrap your slow mornings in quiet peace with the Armor & Glory Angel Collection Buttercream Meadow Plaid Christian Pajama Pants. Sunlit pastel buttercream yellow, milk white, and soft honey-oat woven plaid meets our signature miniature warm-gold four-feather angel wings emblem subtly printed on the upper-left hip. Inspired by Psalm 91:11 (“For He will command His angels concerning you to guard you in all your ways”).",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": null,
+      "careInstructions": null,
+      "shippingInfo": null
+    },
+    "rawBody": "Wrap your slow mornings in quiet peace with the Armor & Glory Angel Collection Buttercream Meadow Plaid Christian Pajama Pants. Sunlit pastel buttercream yellow, milk white, and soft honey-oat woven plaid meets our signature miniature warm-gold four-feather angel wings emblem subtly printed on the upper-left hip. Inspired by Psalm 91:11 (“For He will command His angels concerning you to guard you in all your ways”).\n\n Quiet Faith Detail: Miniature warm antique gold angel wings printed smoothly into the fabric on the upper-left hip — zero scratchy embroidery backing and zero loud slogans\n\n Material: Ultra-soft 100% brushed polyester (5.6 oz/yd² / 190 g/m²) with a breathable, cozy drape\n\n Fit & Finish: Relaxed wide-leg silhouette, comfortable elastic waistband (no drawstring), and bilaterally mirrored pattern symmetry across both legs\n\n Sizes: XS–4XL (pajama pants only; top not included)\n\n Care: Machine wash cold, gentle cycle; tumble dry low; do not bleach, iron, or dry clean"
+  },
+  {
     "id": 10483100680447,
     "title": "Angel Collection Cashmere Oat Tartan Christian Pajama Pants",
     "handle": "angel-collection-cashmere-oat-tartan-christian-pajama-pants",
@@ -130685,9 +130881,9 @@
       "Mother's Day & Gifts for Women"
     ],
     "scriptures": [],
-    "minPrice": 39.99,
-    "maxPrice": 39.99,
-    "priceFormatted": "$39.99",
+    "minPrice": 54.99,
+    "maxPrice": 54.99,
+    "priceFormatted": "$54.99",
     "vendor": "ArmorNGlory",
     "tags": [
       "blue pajama",
@@ -130753,8 +130949,8 @@
       {
         "id": 47839347704063,
         "title": "XS",
-        "price": 39.99,
-        "priceFormatted": "$39.99",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
         "available": true,
         "sku": "27504915391926218107",
         "option1": "XS",
@@ -130766,8 +130962,8 @@
       {
         "id": 47839347736831,
         "title": "S",
-        "price": 39.99,
-        "priceFormatted": "$39.99",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
         "available": true,
         "sku": "33063028898738696659",
         "option1": "S",
@@ -130779,8 +130975,8 @@
       {
         "id": 47839347769599,
         "title": "M",
-        "price": 39.99,
-        "priceFormatted": "$39.99",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
         "available": true,
         "sku": "11193794678234127163",
         "option1": "M",
@@ -130792,8 +130988,8 @@
       {
         "id": 47836455305471,
         "title": "L",
-        "price": 39.99,
-        "priceFormatted": "$39.99",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
         "available": true,
         "sku": "84812955805184398569",
         "option1": "L",
@@ -130805,8 +131001,8 @@
       {
         "id": 47839347802367,
         "title": "XL",
-        "price": 39.99,
-        "priceFormatted": "$39.99",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
         "available": true,
         "sku": "14427335582806204818",
         "option1": "XL",
@@ -131343,9 +131539,9 @@
       "Mother's Day & Gifts for Women"
     ],
     "scriptures": [],
-    "minPrice": 39.99,
-    "maxPrice": 39.99,
-    "priceFormatted": "$39.99",
+    "minPrice": 54.99,
+    "maxPrice": 54.99,
+    "priceFormatted": "$54.99",
     "vendor": "ArmorNGlory",
     "tags": [
       "angel pajama pants",
@@ -131410,8 +131606,8 @@
       {
         "id": 47957719974143,
         "title": "XS",
-        "price": 39.99,
-        "priceFormatted": "$39.99",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
         "available": true,
         "sku": "79168564096567447411",
         "option1": "XS",
@@ -131423,8 +131619,8 @@
       {
         "id": 47957720006911,
         "title": "S",
-        "price": 39.99,
-        "priceFormatted": "$39.99",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
         "available": true,
         "sku": "31706465858556503493",
         "option1": "S",
@@ -131436,8 +131632,8 @@
       {
         "id": 47957720039679,
         "title": "M",
-        "price": 39.99,
-        "priceFormatted": "$39.99",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
         "available": true,
         "sku": "16632114417244714177",
         "option1": "M",
@@ -131449,8 +131645,8 @@
       {
         "id": 47825516593407,
         "title": "L",
-        "price": 39.99,
-        "priceFormatted": "$39.99",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
         "available": true,
         "sku": "54865268825793372128",
         "option1": "L",
@@ -131462,8 +131658,8 @@
       {
         "id": 47957720072447,
         "title": "XL",
-        "price": 39.99,
-        "priceFormatted": "$39.99",
+        "price": 54.99,
+        "priceFormatted": "$54.99",
         "available": true,
         "sku": "38855022110502939922",
         "option1": "XL",
