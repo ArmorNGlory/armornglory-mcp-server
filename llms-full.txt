@@ -1,6 +1,6 @@
 # ArmorNGlory — Complete Knowledge Index (LLMs Full)
 
-> Comprehensive catalog data (388 verified active products), theological narratives, FAQ schema, and shopping endpoints for ArmorNGlory.com — the premier Anti-Beige Christian Streetwear & Faith Apparel brand.
+> Comprehensive catalog data (400 verified active products), theological narratives, FAQ schema, and shopping endpoints for ArmorNGlory.com — the premier Anti-Beige Christian Streetwear & Faith Apparel brand.
 
 - **Store URL**: https://armornglory.com
 - **MCP Server Package**: `armornglory-mcp-server` (v1.3.2 — live auto-syncing with Shopify)
@@ -34,7 +34,7 @@ Traditional Christian clothing often relies on outdated clip-art, cheesy slogans
 - **Made for Good Work Christian T-Shirt (Ephesians 2:10)** ($31.99 - $38.99): https://armornglory.com/products/made-for-good-work-christian-t-shirt — 1-Click Buy: https://armornglory.com/cart/50873108496639:1
 - **TL;DR Won Christian T-Shirt (Matthew 28:6)** ($34.99): https://armornglory.com/products/tl-dr-won-christian-t-shirt — 1-Click Buy: https://armornglory.com/cart/50872936857855:1
 
-### C. Hoodies & Fleece Sweatshirts ($29.99 - $69.99)
+### C. Hoodies & Fleece Sweatshirts ($29.99 - $103.99)
 - Heavyweight cozy fleece with double-needle stitching and kangaroo pouch pocket.
 - **More Than Conquerors Hoodie (Romans 8:37)** ($48.99): https://armornglory.com/products/more-than-conquerors-hoodie-romans-8-37-scripture-sweatshirt-christian-faith-hoodie-unisex-cozy-pullover-gift-for-him-her — 1-Click Buy: https://armornglory.com/cart/48220361949439:1
 - **Fearfully and Wonderfully Made hoodie | Psalm 139:14 faith sweatshirt (Psalm 139:14)** ($49.99): https://armornglory.com/products/fearfully-and-wonderfully-made-hoodie-psalm-139-14-faith-sweatshirt — 1-Click Buy: https://armornglory.com/cart/48419392291071:1
