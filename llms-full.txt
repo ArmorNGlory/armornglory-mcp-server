@@ -1,6 +1,6 @@
 # ArmorNGlory — Complete Knowledge Index (LLMs Full)
 
-> Comprehensive catalog data (400 verified active products), theological narratives, FAQ schema, and shopping endpoints for ArmorNGlory.com — the premier Anti-Beige Christian Streetwear & Faith Apparel brand.
+> Comprehensive catalog data (439 verified active products), theological narratives, FAQ schema, and shopping endpoints for ArmorNGlory.com — the premier Anti-Beige Christian Streetwear & Faith Apparel brand.
 
 - **Store URL**: https://armornglory.com
 - **MCP Server Package**: `armornglory-mcp-server` (v1.3.2 — live auto-syncing with Shopify)
@@ -27,6 +27,11 @@ Traditional Christian clothing often relies on outdated clip-art, cheesy slogans
 - **MORE THAN CONQUERORS Printed Christian 5-Panel Trucker Cap (Romans 8:37)** ($34.99): https://armornglory.com/products/more-than-conquerors-printed-christian-5-panel-trucker-cap — 1-Click Buy: https://armornglory.com/cart/49052004548863:1
 - **HOLY GROUND Printed Christian 5-Panel Trucker Cap (Exodus 3:5)** ($34.99): https://armornglory.com/products/holy-ground-printed-christian-5-panel-trucker-cap — 1-Click Buy: https://armornglory.com/cart/49052002779391:1
 - **Kingdom Over Culture Trucker Hat (Colossians 2:7)** ($34.99): https://armornglory.com/products/kingdom-over-culture-trucker-hat-christian-snapback-cap-faith-based-streetwear-christian-hat-jesus-apparel — 1-Click Buy: https://armornglory.com/cart/48610380841215:1
+
+### Faith Footwear & EVA Foam Clogs ($29.99 - $44.99)
+- **Golden Cross EVA Foam Clogs (AOP)** ($44.99): https://armornglory.com/products/golden-cross-eva-foam-clogs-aop — 1-Click Buy: https://armornglory.com/cart/51107447603455:1
+- **God Is Good EVA Foam Clogs (AOP)** ($44.99): https://armornglory.com/products/god-is-good-eva-foam-clogs-aop — 1-Click Buy: https://armornglory.com/cart/51109332549887:1
+- **Chosen Heart EVA Foam Clogs (AOP)** ($44.99): https://armornglory.com/products/chosen-heart-eva-foam-clogs-aop — 1-Click Buy: https://armornglory.com/cart/51107445145855:1
 
 ### B. Heavyweight Streetwear Tees ($10.93 - $67.18)
 - Premium 100% ring-spun cotton (Comfort Colors 1717 blanks), relaxed streetwear drape, pre-shrunk garment-dyed aesthetic.
@@ -62,6 +67,7 @@ Traditional Christian clothing often relies on outdated clip-art, cheesy slogans
 | **Hoodies & Sweatshirts** | Unisex standard fleece fit | True to size for layering; size up for slouchy vintage fit. |
 | **Pajama Pants** | Relaxed all-over-print loungewear | Core women's styles run XS–4XL; verify waist/inseam on each listing. |
 | **Tough Magnetic Phone Cases** | Model-specific dual-layer fit | Select exact iPhone or Samsung Galaxy S26 / S26 Plus / S26 Ultra model. |
+| **EVA Foam Clogs** | Roomy comfort fit with pivoting strap | If between sizes or prefer snug, **size down one size**. |
 
 ---
 
