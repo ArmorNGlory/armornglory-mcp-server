@@ -122081,9 +122081,9 @@
     "scriptures": [
       "Judges 16:28"
     ],
-    "minPrice": 32.99,
-    "maxPrice": 32.99,
-    "priceFormatted": "$32.99",
+    "minPrice": 25.47,
+    "maxPrice": 36.63,
+    "priceFormatted": "$25.47 - $36.63",
     "vendor": "ArmorNGlory",
     "tags": [
       "Bodybuilding Shirt",
@@ -122102,24 +122102,14 @@
     ],
     "publishedAt": "2026-01-29T23:53:48-08:00",
     "createdAt": "2026-01-14T23:24:36-08:00",
-    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/XVI7.jpg?v=1769759507",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16262858625647206736_2048_gpu.jpg?v=1796791970",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/XVI7.jpg?v=1769759507",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/XVI2.jpg?v=1771915181",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/XVI3.jpg?v=1771915181",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/9453742078018552643_2048.jpg?v=1771915181",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7089388836023350543_2048.jpg?v=1771915181",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12794342923628704368_2048.jpg?v=1771915181",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/XVI1.jpg?v=1771915181",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2471883991844170869_2048.jpg?v=1771915181",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/XVI4.jpg?v=1771915181",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/XVI6.jpg?v=1771915181",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/XVI5.jpg?v=1771915181",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/Gemini_Generated_Image_urkp5murkp5murkp.jpg?v=1771915181",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/samson-breaking-pillars-shirt-stoic-gym-pump-cover-christian-streetwear-tee-dark-academia-woodcut-art-religious-bodybuilding-gift_1.jpg?v=1778819546",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/samson-breaking-pillars-shirt-stoic-gym-pump-cover-christian-streetwear-tee-dark-academia-woodcut-art-religious-bodybuilding-gift_2.jpg?v=1778819546",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/Back_Grey.jpg?v=1780164296",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/comfort_colors_1717_s_3xl.png?v=1791657637"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16262858625647206736_2048_gpu.jpg?v=1796791970",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13629095052627264859_2048_gpu.jpg?v=1796791971",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16951271218898981149_2048_gpu.jpg?v=1796791972",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/11229963420014924513_2048_gpu.jpg?v=1796791972",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/9769406732322859543_2048_gpu.jpg?v=1796791973",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/545939926352187079_2048_gpu.jpg?v=1796791974"
     ],
     "options": [
       {
@@ -122139,7 +122129,8 @@
           "L",
           "XL",
           "2XL",
-          "3XL"
+          "3XL",
+          "4XL"
         ]
       }
     ],
@@ -122153,33 +122144,47 @@
       "L",
       "XL",
       "2XL",
-      "3XL"
+      "3XL",
+      "4XL"
     ],
     "variants": [
       {
         "id": 48528190800127,
         "title": "Grey / S",
-        "price": 32.99,
-        "priceFormatted": "$32.99",
+        "price": 25.47,
+        "priceFormatted": "$25.47",
         "available": true,
         "sku": "11304320901516757269",
         "option1": "Grey",
         "option2": "S",
         "option3": null,
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/Back_Grey.jpg?v=1780164296",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13629095052627264859_2048_gpu.jpg?v=1796791971",
         "checkoutUrl": "https://armornglory.com/cart/48528190800127:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51627204509951,
+        "title": "Pepper / S",
+        "price": 28.02,
+        "priceFormatted": "$28.02",
+        "available": true,
+        "sku": "31112878133097665139",
+        "option1": "Pepper",
+        "option2": "S",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16262858625647206736_2048_gpu.jpg?v=1796791970",
+        "checkoutUrl": "https://armornglory.com/cart/51627204509951:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
       },
       {
         "id": 48528190832895,
         "title": "Grey / M",
-        "price": 32.99,
-        "priceFormatted": "$32.99",
+        "price": 25.47,
+        "priceFormatted": "$25.47",
         "available": true,
         "sku": "17476603581558053448",
         "option1": "Grey",
         "option2": "M",
         "option3": null,
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/Back_Grey.jpg?v=1780164296",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13629095052627264859_2048_gpu.jpg?v=1796791971",
         "checkoutUrl": "https://armornglory.com/cart/48528190832895:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
       },
       {
@@ -122192,20 +122197,20 @@
         "option1": "Pepper",
         "option2": "M",
         "option3": null,
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/XVI7.jpg?v=1769759507",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16262858625647206736_2048_gpu.jpg?v=1796791970",
         "checkoutUrl": "https://armornglory.com/cart/48055806820607:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
       },
       {
         "id": 48528190865663,
         "title": "Grey / L",
-        "price": 32.99,
-        "priceFormatted": "$32.99",
+        "price": 25.47,
+        "priceFormatted": "$25.47",
         "available": true,
         "sku": "16462192601790846357",
         "option1": "Grey",
         "option2": "L",
         "option3": null,
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/Back_Grey.jpg?v=1780164296",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13629095052627264859_2048_gpu.jpg?v=1796791971",
         "checkoutUrl": "https://armornglory.com/cart/48528190865663:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
       },
       {
@@ -122218,20 +122223,20 @@
         "option1": "Pepper",
         "option2": "L",
         "option3": null,
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/XVI7.jpg?v=1769759507",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16262858625647206736_2048_gpu.jpg?v=1796791970",
         "checkoutUrl": "https://armornglory.com/cart/48055806853375:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
       },
       {
         "id": 48528190898431,
         "title": "Grey / XL",
-        "price": 32.99,
-        "priceFormatted": "$32.99",
+        "price": 25.47,
+        "priceFormatted": "$25.47",
         "available": true,
         "sku": "15350606413586875132",
         "option1": "Grey",
         "option2": "XL",
         "option3": null,
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/Back_Grey.jpg?v=1780164296",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13629095052627264859_2048_gpu.jpg?v=1796791971",
         "checkoutUrl": "https://armornglory.com/cart/48528190898431:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
       },
       {
@@ -122244,21 +122249,47 @@
         "option1": "Pepper",
         "option2": "XL",
         "option3": null,
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/XVI7.jpg?v=1769759507",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16262858625647206736_2048_gpu.jpg?v=1796791970",
         "checkoutUrl": "https://armornglory.com/cart/48055806886143:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
       },
       {
         "id": 48528190931199,
         "title": "Grey / 2XL",
-        "price": 32.99,
-        "priceFormatted": "$32.99",
+        "price": 27.97,
+        "priceFormatted": "$27.97",
         "available": true,
         "sku": "16456328989024132519",
         "option1": "Grey",
         "option2": "2XL",
         "option3": null,
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/Back_Grey.jpg?v=1780164296",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13629095052627264859_2048_gpu.jpg?v=1796791971",
         "checkoutUrl": "https://armornglory.com/cart/48528190931199:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51627204542719,
+        "title": "Pepper / 2XL",
+        "price": 29.91,
+        "priceFormatted": "$29.91",
+        "available": true,
+        "sku": "12982054319099896142",
+        "option1": "Pepper",
+        "option2": "2XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16262858625647206736_2048_gpu.jpg?v=1796791970",
+        "checkoutUrl": "https://armornglory.com/cart/51627204542719:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51627204575487,
+        "title": "Grey / 3XL",
+        "price": 33.12,
+        "priceFormatted": "$33.12",
+        "available": true,
+        "sku": "78513943877502137109",
+        "option1": "Grey",
+        "option2": "3XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13629095052627264859_2048_gpu.jpg?v=1796791971",
+        "checkoutUrl": "https://armornglory.com/cart/51627204575487:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
       },
       {
         "id": 48055806918911,
@@ -122270,8 +122301,21 @@
         "option1": "Pepper",
         "option2": "3XL",
         "option3": null,
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/XVI7.jpg?v=1769759507",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16262858625647206736_2048_gpu.jpg?v=1796791970",
         "checkoutUrl": "https://armornglory.com/cart/48055806918911:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51627204608255,
+        "title": "Grey / 4XL",
+        "price": 36.63,
+        "priceFormatted": "$36.63",
+        "available": true,
+        "sku": "21255880271165784232",
+        "option1": "Grey",
+        "option2": "4XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13629095052627264859_2048_gpu.jpg?v=1796791971",
+        "checkoutUrl": "https://armornglory.com/cart/51627204608255:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
       }
     ],
     "story": {
