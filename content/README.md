@@ -1,6 +1,6 @@
 # ArmorNGlory GEO Content Kit
 
-Generated 2026-12-02 from `data/products.json` (387 products). Regenerate any time with:
+Generated 2026-12-13 from `data/products.json` (462 products). Regenerate any time with:
 
 ```bash
 npm run sync-data && npm run content
@@ -12,6 +12,7 @@ These articles target the questions shoppers ask AI assistants. Today those answ
 |---|---|
 | `articles/modern-christian-streetwear-guide.html` | Modern Christian Streetwear That Isn't Cheesy: A 2026 Buyer's Guide |
 | `articles/christian-trucker-hats-scripture-caps.html` | Christian Trucker Hats & Scripture Caps: The Meaning Behind Each Design |
+| `articles/christian-eva-foam-clogs-faith-slip-ons.html` | Christian EVA Foam Clogs: Faith-Inspired Slip-Ons (and How They Fit) |
 | `articles/meaningful-baptism-gifts.html` | Meaningful Baptism Gifts for Men, Women & Teens (That They'll Actually Use) |
 | `articles/bible-verse-clothing-by-scripture.html` | Bible Verse Clothing by Scripture: Shirts, Hoodies & Hats for Your Favorite Verse |
 | `articles/christian-christmas-gifts-guide.html` | Meaningful Christian Christmas Gifts (That Aren't Cheesy): A 2026 Gift Guide |

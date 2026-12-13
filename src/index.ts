@@ -6,7 +6,7 @@
  * Official Model Context Protocol server for ArmorNGlory.com —
  * allowing external AI assistants (Claude Desktop, Cursor, Antigravity, ChatGPT, Gemini, Windsurf)
  * to natively discover, recommend, style, answer FAQs, and generate instant checkout links
- * for 345+ Christian streetwear tees, scripture hats, hoodies, insulated drinkware, phone cases,
+ * for 460+ Christian streetwear tees, scripture hats, hoodies, insulated drinkware, phone cases,
  * pajama loungewear, and wall art.
  *
  * Transport: stdio (default) or Streamable HTTP / SSE (--http)
