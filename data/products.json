@@ -1,5 +1,1121 @@
 [
   {
+    "id": 10552376918271,
+    "title": "Shut In By His Hand | Comfort Colors Christian Tee",
+    "handle": "shut-in-by-his-hand-comfort-colors-christian-tee",
+    "url": "https://armornglory.com/products/shut-in-by-his-hand-comfort-colors-christian-tee",
+    "productType": "T-Shirt",
+    "category": "T-Shirts & Tops",
+    "aesthetics": [
+      "Minimalist Core"
+    ],
+    "occasions": [
+      "Everyday Wear",
+      "Church & Fellowship"
+    ],
+    "scriptures": [
+      "Genesis 6-9",
+      "Genesis 7:16"
+    ],
+    "minPrice": 39.99,
+    "maxPrice": 39.99,
+    "priceFormatted": "$39.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-02-49959eca05",
+      "Armor & Glory",
+      "Genesis 7:16",
+      "The Ark Collection"
+    ],
+    "publishedAt": "2026-12-17T20:37:02-08:00",
+    "createdAt": "2026-12-17T20:36:58-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7309997229135841505_2048_gpu.jpg?v=1797568644",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7309997229135841505_2048_gpu.jpg?v=1797568644",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/11927015540797971978_2048_gpu.jpg?v=1797568644",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12208419884269017053_2048_gpu.jpg?v=1797568645",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8187480301448890749_2048_gpu.jpg?v=1797568646",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4377750015132916547_2048_gpu.jpg?v=1797568647",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7832860554026665579_2048_gpu.jpg?v=1797568648",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/5826268397843161230_2048_gpu.jpg?v=1797568648",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2665873247327944237_2048_gpu.jpg?v=1797568649",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7703703485895471274_2048_gpu.jpg?v=1797568650",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/1322110748509672583_2048_gpu.jpg?v=1797568650",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/9016353511480126109_2048_gpu.jpg?v=1797568651",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/814141385362773420_2048_gpu.jpg?v=1797568652",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13066303553215504935_2048_gpu.jpg?v=1797568652",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_1b072ff50118ca_4e13145e-ca75-414c-88e4-1bb411b0f3fa.png?v=1797611957"
+    ],
+    "options": [
+      {
+        "name": "Color",
+        "position": 1,
+        "values": [
+          "Black",
+          "Blue Jean",
+          "Pepper"
+        ]
+      },
+      {
+        "name": "Size",
+        "position": 2,
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL"
+        ]
+      }
+    ],
+    "availableColors": [
+      "Black",
+      "Blue Jean",
+      "Pepper"
+    ],
+    "availableSizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "variants": [
+      {
+        "id": 51899486765311,
+        "title": "Black / S",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "95119783237752456714",
+        "option1": "Black",
+        "option2": "S",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12208419884269017053_2048_gpu.jpg?v=1797568645",
+        "checkoutUrl": "https://armornglory.com/cart/51899486765311:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899486798079,
+        "title": "Blue Jean / S",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "12340701727564766915",
+        "option1": "Blue Jean",
+        "option2": "S",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/11927015540797971978_2048_gpu.jpg?v=1797568644",
+        "checkoutUrl": "https://armornglory.com/cart/51899486798079:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899486830847,
+        "title": "Pepper / S",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "21748735622214845740",
+        "option1": "Pepper",
+        "option2": "S",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7309997229135841505_2048_gpu.jpg?v=1797568644",
+        "checkoutUrl": "https://armornglory.com/cart/51899486830847:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899486863615,
+        "title": "Black / M",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "80638707064458542416",
+        "option1": "Black",
+        "option2": "M",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12208419884269017053_2048_gpu.jpg?v=1797568645",
+        "checkoutUrl": "https://armornglory.com/cart/51899486863615:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899486896383,
+        "title": "Blue Jean / M",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "18506660980536900284",
+        "option1": "Blue Jean",
+        "option2": "M",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/11927015540797971978_2048_gpu.jpg?v=1797568644",
+        "checkoutUrl": "https://armornglory.com/cart/51899486896383:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899486929151,
+        "title": "Pepper / M",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "11543174168846253019",
+        "option1": "Pepper",
+        "option2": "M",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7309997229135841505_2048_gpu.jpg?v=1797568644",
+        "checkoutUrl": "https://armornglory.com/cart/51899486929151:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899486961919,
+        "title": "Black / L",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "30594865696852333643",
+        "option1": "Black",
+        "option2": "L",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12208419884269017053_2048_gpu.jpg?v=1797568645",
+        "checkoutUrl": "https://armornglory.com/cart/51899486961919:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899486994687,
+        "title": "Blue Jean / L",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "20087155865692216239",
+        "option1": "Blue Jean",
+        "option2": "L",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/11927015540797971978_2048_gpu.jpg?v=1797568644",
+        "checkoutUrl": "https://armornglory.com/cart/51899486994687:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899487027455,
+        "title": "Pepper / L",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "16021932250738072302",
+        "option1": "Pepper",
+        "option2": "L",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7309997229135841505_2048_gpu.jpg?v=1797568644",
+        "checkoutUrl": "https://armornglory.com/cart/51899487027455:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899487060223,
+        "title": "Black / XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "35287323082210236405",
+        "option1": "Black",
+        "option2": "XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12208419884269017053_2048_gpu.jpg?v=1797568645",
+        "checkoutUrl": "https://armornglory.com/cart/51899487060223:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899487092991,
+        "title": "Blue Jean / XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "25408738509993140128",
+        "option1": "Blue Jean",
+        "option2": "XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/11927015540797971978_2048_gpu.jpg?v=1797568644",
+        "checkoutUrl": "https://armornglory.com/cart/51899487092991:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899487125759,
+        "title": "Pepper / XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "21719610009784151620",
+        "option1": "Pepper",
+        "option2": "XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7309997229135841505_2048_gpu.jpg?v=1797568644",
+        "checkoutUrl": "https://armornglory.com/cart/51899487125759:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899487158527,
+        "title": "Black / 2XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "17028309719822831916",
+        "option1": "Black",
+        "option2": "2XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12208419884269017053_2048_gpu.jpg?v=1797568645",
+        "checkoutUrl": "https://armornglory.com/cart/51899487158527:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899487191295,
+        "title": "Blue Jean / 2XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "18575996331575272806",
+        "option1": "Blue Jean",
+        "option2": "2XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/11927015540797971978_2048_gpu.jpg?v=1797568644",
+        "checkoutUrl": "https://armornglory.com/cart/51899487191295:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899487224063,
+        "title": "Pepper / 2XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "13491036663692270846",
+        "option1": "Pepper",
+        "option2": "2XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7309997229135841505_2048_gpu.jpg?v=1797568644",
+        "checkoutUrl": "https://armornglory.com/cart/51899487224063:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899487256831,
+        "title": "Black / 3XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "29128195909016581111",
+        "option1": "Black",
+        "option2": "3XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12208419884269017053_2048_gpu.jpg?v=1797568645",
+        "checkoutUrl": "https://armornglory.com/cart/51899487256831:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899487289599,
+        "title": "Blue Jean / 3XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "61687108014670893253",
+        "option1": "Blue Jean",
+        "option2": "3XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/11927015540797971978_2048_gpu.jpg?v=1797568644",
+        "checkoutUrl": "https://armornglory.com/cart/51899487289599:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899487322367,
+        "title": "Pepper / 3XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "17312995061437997629",
+        "option1": "Pepper",
+        "option2": "3XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7309997229135841505_2048_gpu.jpg?v=1797568644",
+        "checkoutUrl": "https://armornglory.com/cart/51899487322367:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Shut In By His Hand | Comfort Colors Christian Tee — Fine-line woodcut engraving of the sealed timber Ark door holding fast against dark storm swells—a quiet reminder that what God seals, no flood can breach. Rooted in Genesis 7:16 and crafted as part of The Ark Collection by Armor & Glory.",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": "& Fit \n\n Comfort Colors® 1717 Unisex Garment-Dyed T-shirt; 100% ring-spun US cotton, heavyweight 6.1 oz fabric, relaxed unisex fit, sewn-in label, and printed DTG artwork.\n Care: Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection .\n\n EU representative : HONSON VENTURES LIMITED, gpsr@honsonventures.com, 3, Gnaftis House flat 102, Limassol, Mesa Geitonia, 4003, CY\n\n Product information : Comfort Colors® Print on Demand 1717, two year warranty in the EU and Northern Ireland",
+      "careInstructions": "Machine wash: cold (max 30C or 90F), Do not bleach, Tumble dry: low heat, Iron, steam or dry: low heat, Do not dryclean\n\n Frequently Asked Questions What design is featured on this t-shirt? The design is titled “Shut In By His Hand | Comfort Colors Christian Tee.” See the product images for the complete artwork and placement.\n\n Which sizes are available? Available sizes on this listing: S, M, L, XL, 2XL, 3XL. The attached Comfort Colors 1717 Garment-Dyed Tee guide shows the supplier measurements for this listing.\n\n How should I care for it? Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.",
+      "shippingInfo": null
+    },
+    "rawBody": "Shut In By His Hand | Comfort Colors Christian Tee — Fine-line woodcut engraving of the sealed timber Ark door holding fast against dark storm swells—a quiet reminder that what God seals, no flood can breach. Rooted in Genesis 7:16 and crafted as part of The Ark Collection by Armor & Glory.\n\n Specifications & Fit \n\n Comfort Colors® 1717 Unisex Garment-Dyed T-shirt; 100% ring-spun US cotton, heavyweight 6.1 oz fabric, relaxed unisex fit, sewn-in label, and printed DTG artwork.\n Care: Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection .\n\n EU representative : HONSON VENTURES LIMITED, gpsr@honsonventures.com, 3, Gnaftis House flat 102, Limassol, Mesa Geitonia, 4003, CY\n\n Product information : Comfort Colors® Print on Demand 1717, two year warranty in the EU and Northern Ireland\n\n Care instructions : Machine wash: cold (max 30C or 90F), Do not bleach, Tumble dry: low heat, Iron, steam or dry: low heat, Do not dryclean\n\n Frequently Asked Questions What design is featured on this t-shirt? The design is titled “Shut In By His Hand | Comfort Colors Christian Tee.” See the product images for the complete artwork and placement.\n\n Which sizes are available? Available sizes on this listing: S, M, L, XL, 2XL, 3XL. The attached Comfort Colors 1717 Garment-Dyed Tee guide shows the supplier measurements for this listing.\n\n How should I care for it? Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork."
+  },
+  {
+    "id": 10552375771391,
+    "title": "Dry Ground Ahead | Comfort Colors Christian Tee",
+    "handle": "dry-ground-ahead-comfort-colors-christian-tee",
+    "url": "https://armornglory.com/products/dry-ground-ahead-comfort-colors-christian-tee",
+    "productType": "T-Shirt",
+    "category": "T-Shirts & Tops",
+    "aesthetics": [
+      "Sacred Symbols"
+    ],
+    "occasions": [
+      "Everyday Wear",
+      "Church & Fellowship"
+    ],
+    "scriptures": [
+      "Genesis 6-9",
+      "Genesis 8:14"
+    ],
+    "minPrice": 39.99,
+    "maxPrice": 39.99,
+    "priceFormatted": "$39.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-04-61d990541a",
+      "Armor & Glory",
+      "Genesis 8:14",
+      "The Ark Collection"
+    ],
+    "publishedAt": "2026-12-17T20:36:33-08:00",
+    "createdAt": "2026-12-17T20:36:30-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6244451612053915823_2048_gpu.jpg?v=1797568634",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6244451612053915823_2048_gpu.jpg?v=1797568634",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16542260424234532060_2048_gpu.jpg?v=1797568635",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16566366102796043549_2048_gpu.jpg?v=1797568636",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7280239117543666864_2048_gpu.jpg?v=1797568636",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/15735156823374289250_2048_gpu.jpg?v=1797568637",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6970228164191908979_2048_gpu.jpg?v=1797568638",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12867231052338833172_2048_gpu.jpg?v=1797568638",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/417294067313804341_2048_gpu.jpg?v=1797568639",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4266783673602346672_2048_gpu.jpg?v=1797568640",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18307085125046422267_2048_gpu.jpg?v=1797568640",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13189115963782828373_2048_gpu.jpg?v=1797568641",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/11229505493324023082_2048_gpu.jpg?v=1797568642",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10440458912045717852_2048_gpu.jpg?v=1797568642",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_1b072ff50118ca_7f1c3114-3105-4a89-a2f1-dab8212365e4.png?v=1797611942"
+    ],
+    "options": [
+      {
+        "name": "Color",
+        "position": 1,
+        "values": [
+          "Black",
+          "Moss",
+          "Pepper"
+        ]
+      },
+      {
+        "name": "Size",
+        "position": 2,
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL"
+        ]
+      }
+    ],
+    "availableColors": [
+      "Black",
+      "Moss",
+      "Pepper"
+    ],
+    "availableSizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "variants": [
+      {
+        "id": 51899484274943,
+        "title": "Black / S",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "13996577438724509618",
+        "option1": "Black",
+        "option2": "S",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16566366102796043549_2048_gpu.jpg?v=1797568636",
+        "checkoutUrl": "https://armornglory.com/cart/51899484274943:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484307711,
+        "title": "Moss / S",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "25003438315823742103",
+        "option1": "Moss",
+        "option2": "S",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16542260424234532060_2048_gpu.jpg?v=1797568635",
+        "checkoutUrl": "https://armornglory.com/cart/51899484307711:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484340479,
+        "title": "Pepper / S",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "18061109880191119254",
+        "option1": "Pepper",
+        "option2": "S",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6244451612053915823_2048_gpu.jpg?v=1797568634",
+        "checkoutUrl": "https://armornglory.com/cart/51899484340479:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484373247,
+        "title": "Black / M",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "22716318446591410791",
+        "option1": "Black",
+        "option2": "M",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16566366102796043549_2048_gpu.jpg?v=1797568636",
+        "checkoutUrl": "https://armornglory.com/cart/51899484373247:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484406015,
+        "title": "Moss / M",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "87336547236359505555",
+        "option1": "Moss",
+        "option2": "M",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16542260424234532060_2048_gpu.jpg?v=1797568635",
+        "checkoutUrl": "https://armornglory.com/cart/51899484406015:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484438783,
+        "title": "Pepper / M",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "16863446566828327485",
+        "option1": "Pepper",
+        "option2": "M",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6244451612053915823_2048_gpu.jpg?v=1797568634",
+        "checkoutUrl": "https://armornglory.com/cart/51899484438783:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484471551,
+        "title": "Black / L",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "28547937007129980972",
+        "option1": "Black",
+        "option2": "L",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16566366102796043549_2048_gpu.jpg?v=1797568636",
+        "checkoutUrl": "https://armornglory.com/cart/51899484471551:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484504319,
+        "title": "Moss / L",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "23657171944925319009",
+        "option1": "Moss",
+        "option2": "L",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16542260424234532060_2048_gpu.jpg?v=1797568635",
+        "checkoutUrl": "https://armornglory.com/cart/51899484504319:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484537087,
+        "title": "Pepper / L",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "22479735224526049311",
+        "option1": "Pepper",
+        "option2": "L",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6244451612053915823_2048_gpu.jpg?v=1797568634",
+        "checkoutUrl": "https://armornglory.com/cart/51899484537087:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484569855,
+        "title": "Black / XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "29047600568785693598",
+        "option1": "Black",
+        "option2": "XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16566366102796043549_2048_gpu.jpg?v=1797568636",
+        "checkoutUrl": "https://armornglory.com/cart/51899484569855:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484602623,
+        "title": "Moss / XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "91002795654132479339",
+        "option1": "Moss",
+        "option2": "XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16542260424234532060_2048_gpu.jpg?v=1797568635",
+        "checkoutUrl": "https://armornglory.com/cart/51899484602623:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484635391,
+        "title": "Pepper / XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "31375901991618590582",
+        "option1": "Pepper",
+        "option2": "XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6244451612053915823_2048_gpu.jpg?v=1797568634",
+        "checkoutUrl": "https://armornglory.com/cart/51899484635391:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484668159,
+        "title": "Black / 2XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "17304175273615264916",
+        "option1": "Black",
+        "option2": "2XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16566366102796043549_2048_gpu.jpg?v=1797568636",
+        "checkoutUrl": "https://armornglory.com/cart/51899484668159:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484700927,
+        "title": "Moss / 2XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "48241974138911640164",
+        "option1": "Moss",
+        "option2": "2XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16542260424234532060_2048_gpu.jpg?v=1797568635",
+        "checkoutUrl": "https://armornglory.com/cart/51899484700927:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484733695,
+        "title": "Pepper / 2XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "28071891765294096413",
+        "option1": "Pepper",
+        "option2": "2XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6244451612053915823_2048_gpu.jpg?v=1797568634",
+        "checkoutUrl": "https://armornglory.com/cart/51899484733695:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484766463,
+        "title": "Black / 3XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "15286064599084328423",
+        "option1": "Black",
+        "option2": "3XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16566366102796043549_2048_gpu.jpg?v=1797568636",
+        "checkoutUrl": "https://armornglory.com/cart/51899484766463:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484799231,
+        "title": "Moss / 3XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "77139187071589879817",
+        "option1": "Moss",
+        "option2": "3XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16542260424234532060_2048_gpu.jpg?v=1797568635",
+        "checkoutUrl": "https://armornglory.com/cart/51899484799231:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899484831999,
+        "title": "Pepper / 3XL",
+        "price": 39.99,
+        "priceFormatted": "$39.99",
+        "available": true,
+        "sku": "96067853804688872365",
+        "option1": "Pepper",
+        "option2": "3XL",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6244451612053915823_2048_gpu.jpg?v=1797568634",
+        "checkoutUrl": "https://armornglory.com/cart/51899484831999:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Dry Ground Ahead | Comfort Colors Christian Tee — Botanical line-etched olive branch crossing receding tide lines—celebrating renewal and steady footing on the other side of the deluge. Rooted in Genesis 8:14 and crafted as part of The Ark Collection by Armor & Glory.",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": "& Fit \n\n Comfort Colors® 1717 Unisex Garment-Dyed T-shirt; 100% ring-spun US cotton, heavyweight 6.1 oz fabric, relaxed unisex fit, sewn-in label, and printed DTG artwork.\n Care: Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection .\n\n Frequently Asked Questions What design is featured on this t-shirt? The design is titled “Dry Ground Ahead | Comfort Colors Christian Tee.” See the product images for the complete artwork and placement.\n\n Which sizes are available? Available sizes on this listing: S, M, L, XL, 2XL, 3XL. The attached Comfort Colors 1717 Garment-Dyed Tee guide shows the supplier measurements for this listing.\n\n How should I care for it? Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.",
+      "careInstructions": null,
+      "shippingInfo": null
+    },
+    "rawBody": "Dry Ground Ahead | Comfort Colors Christian Tee — Botanical line-etched olive branch crossing receding tide lines—celebrating renewal and steady footing on the other side of the deluge. Rooted in Genesis 8:14 and crafted as part of The Ark Collection by Armor & Glory.\n\n Specifications & Fit \n\n Comfort Colors® 1717 Unisex Garment-Dyed T-shirt; 100% ring-spun US cotton, heavyweight 6.1 oz fabric, relaxed unisex fit, sewn-in label, and printed DTG artwork.\n Care: Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection .\n\n Frequently Asked Questions What design is featured on this t-shirt? The design is titled “Dry Ground Ahead | Comfort Colors Christian Tee.” See the product images for the complete artwork and placement.\n\n Which sizes are available? Available sizes on this listing: S, M, L, XL, 2XL, 3XL. The attached Comfort Colors 1717 Garment-Dyed Tee guide shows the supplier measurements for this listing.\n\n How should I care for it? Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork."
+  },
+  {
+    "id": 10552374919423,
+    "title": "Above The Flood | Heavyweight Christian Hoodie",
+    "handle": "above-the-flood-heavyweight-christian-hoodie",
+    "url": "https://armornglory.com/products/above-the-flood-heavyweight-christian-hoodie",
+    "productType": "Hoodie",
+    "category": "Hoodies & Sweatshirts",
+    "aesthetics": [
+      "Minimalist Core",
+      "Sacred Symbols"
+    ],
+    "occasions": [
+      "Everyday Wear",
+      "Church & Fellowship"
+    ],
+    "scriptures": [
+      "Genesis 6-9",
+      "Genesis 7:18"
+    ],
+    "minPrice": 68.99,
+    "maxPrice": 68.99,
+    "priceFormatted": "$68.99",
+    "vendor": "ArmorNGlory",
+    "tags": [
+      "ag-pdp-07-8287918da6",
+      "Armor & Glory",
+      "Genesis 7:18",
+      "The Ark Collection"
+    ],
+    "publishedAt": "2026-12-17T20:36:10-08:00",
+    "createdAt": "2026-12-17T20:36:04-08:00",
+    "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6964548014687771276_2048.jpg?v=1797568574",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6964548014687771276_2048.jpg?v=1797568574",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13935556688881591208_2048.jpg?v=1797568578",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17137976545167785606_2048.jpg?v=1797568581",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12162574706928587933_2048.jpg?v=1797568584",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17939204114210974607_2048.jpg?v=1797568587",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/14472862207340777627_2048.jpg?v=1797568590",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6813933283346015855_2048.jpg?v=1797568595",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/1093824660160237291_2048.jpg?v=1797568599",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/15088327152422719476_2048.jpg?v=1797568603",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12498127514516895299_2048.jpg?v=1797568608",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/1731139868393472579_2048.jpg?v=1797568611",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/1155359658396012436_2048.jpg?v=1797568615",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/9414465086772526748_2048.jpg?v=1797568623",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18227212750763449316_2048.jpg?v=1797568626",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/5689930375621036008_2048.jpg?v=1797568629",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4617688626640060036_2048.jpg?v=1797568632",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/1751973356273049065_2048.jpg?v=1797568634",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_417dcf37503deb_a201c4af-7f3e-4f0d-a191-1b3461d79739.png?v=1797611923"
+    ],
+    "options": [
+      {
+        "name": "Size",
+        "position": 1,
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL"
+        ]
+      },
+      {
+        "name": "Color",
+        "position": 2,
+        "values": [
+          "Alpine Green",
+          "Black",
+          "Navy",
+          "Charcoal Heather"
+        ]
+      }
+    ],
+    "availableColors": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "availableSizes": [
+      "Alpine Green",
+      "Black",
+      "Navy",
+      "Charcoal Heather"
+    ],
+    "variants": [
+      {
+        "id": 51899481227519,
+        "title": "XS / Alpine Green",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "21860847219455352271",
+        "option1": "XS",
+        "option2": "Alpine Green",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6964548014687771276_2048.jpg?v=1797568574",
+        "checkoutUrl": "https://armornglory.com/cart/51899481227519:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481260287,
+        "title": "XS / Black",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "30552739117420006383",
+        "option1": "XS",
+        "option2": "Black",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12162574706928587933_2048.jpg?v=1797568584",
+        "checkoutUrl": "https://armornglory.com/cart/51899481260287:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481293055,
+        "title": "XS / Navy",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "39266293802080995813",
+        "option1": "XS",
+        "option2": "Navy",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17137976545167785606_2048.jpg?v=1797568581",
+        "checkoutUrl": "https://armornglory.com/cart/51899481293055:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481325823,
+        "title": "S / Alpine Green",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "24041776341543602688",
+        "option1": "S",
+        "option2": "Alpine Green",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6964548014687771276_2048.jpg?v=1797568574",
+        "checkoutUrl": "https://armornglory.com/cart/51899481325823:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481358591,
+        "title": "S / Black",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "14001954459305995020",
+        "option1": "S",
+        "option2": "Black",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12162574706928587933_2048.jpg?v=1797568584",
+        "checkoutUrl": "https://armornglory.com/cart/51899481358591:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481391359,
+        "title": "S / Charcoal Heather",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "27173956347997524833",
+        "option1": "S",
+        "option2": "Charcoal Heather",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13935556688881591208_2048.jpg?v=1797568578",
+        "checkoutUrl": "https://armornglory.com/cart/51899481391359:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481424127,
+        "title": "S / Navy",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "10520759558428646502",
+        "option1": "S",
+        "option2": "Navy",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17137976545167785606_2048.jpg?v=1797568581",
+        "checkoutUrl": "https://armornglory.com/cart/51899481424127:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481456895,
+        "title": "M / Alpine Green",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "93447739522246093310",
+        "option1": "M",
+        "option2": "Alpine Green",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6964548014687771276_2048.jpg?v=1797568574",
+        "checkoutUrl": "https://armornglory.com/cart/51899481456895:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481489663,
+        "title": "M / Black",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "18869463551538720555",
+        "option1": "M",
+        "option2": "Black",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12162574706928587933_2048.jpg?v=1797568584",
+        "checkoutUrl": "https://armornglory.com/cart/51899481489663:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481522431,
+        "title": "M / Charcoal Heather",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "11645480603521636005",
+        "option1": "M",
+        "option2": "Charcoal Heather",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13935556688881591208_2048.jpg?v=1797568578",
+        "checkoutUrl": "https://armornglory.com/cart/51899481522431:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481555199,
+        "title": "M / Navy",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "25537111298331010431",
+        "option1": "M",
+        "option2": "Navy",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17137976545167785606_2048.jpg?v=1797568581",
+        "checkoutUrl": "https://armornglory.com/cart/51899481555199:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481587967,
+        "title": "L / Alpine Green",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "11077170278710841441",
+        "option1": "L",
+        "option2": "Alpine Green",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6964548014687771276_2048.jpg?v=1797568574",
+        "checkoutUrl": "https://armornglory.com/cart/51899481587967:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481620735,
+        "title": "L / Black",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "14427979984809240893",
+        "option1": "L",
+        "option2": "Black",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12162574706928587933_2048.jpg?v=1797568584",
+        "checkoutUrl": "https://armornglory.com/cart/51899481620735:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481653503,
+        "title": "L / Charcoal Heather",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "13017829586457002611",
+        "option1": "L",
+        "option2": "Charcoal Heather",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13935556688881591208_2048.jpg?v=1797568578",
+        "checkoutUrl": "https://armornglory.com/cart/51899481653503:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481686271,
+        "title": "L / Navy",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "55777334801910086516",
+        "option1": "L",
+        "option2": "Navy",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17137976545167785606_2048.jpg?v=1797568581",
+        "checkoutUrl": "https://armornglory.com/cart/51899481686271:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481719039,
+        "title": "XL / Alpine Green",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "49718461608802302277",
+        "option1": "XL",
+        "option2": "Alpine Green",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6964548014687771276_2048.jpg?v=1797568574",
+        "checkoutUrl": "https://armornglory.com/cart/51899481719039:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481751807,
+        "title": "XL / Black",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "29301964343819065916",
+        "option1": "XL",
+        "option2": "Black",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12162574706928587933_2048.jpg?v=1797568584",
+        "checkoutUrl": "https://armornglory.com/cart/51899481751807:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481784575,
+        "title": "XL / Charcoal Heather",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "31791999967280632289",
+        "option1": "XL",
+        "option2": "Charcoal Heather",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13935556688881591208_2048.jpg?v=1797568578",
+        "checkoutUrl": "https://armornglory.com/cart/51899481784575:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481817343,
+        "title": "XL / Navy",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "28894154674632488465",
+        "option1": "XL",
+        "option2": "Navy",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17137976545167785606_2048.jpg?v=1797568581",
+        "checkoutUrl": "https://armornglory.com/cart/51899481817343:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481850111,
+        "title": "2XL / Alpine Green",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "30662537712904825667",
+        "option1": "2XL",
+        "option2": "Alpine Green",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6964548014687771276_2048.jpg?v=1797568574",
+        "checkoutUrl": "https://armornglory.com/cart/51899481850111:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481882879,
+        "title": "2XL / Black",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "63799834771515668335",
+        "option1": "2XL",
+        "option2": "Black",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12162574706928587933_2048.jpg?v=1797568584",
+        "checkoutUrl": "https://armornglory.com/cart/51899481882879:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481915647,
+        "title": "2XL / Charcoal Heather",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "30261205595061774915",
+        "option1": "2XL",
+        "option2": "Charcoal Heather",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13935556688881591208_2048.jpg?v=1797568578",
+        "checkoutUrl": "https://armornglory.com/cart/51899481915647:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481948415,
+        "title": "2XL / Navy",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "21894248127191531552",
+        "option1": "2XL",
+        "option2": "Navy",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17137976545167785606_2048.jpg?v=1797568581",
+        "checkoutUrl": "https://armornglory.com/cart/51899481948415:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899481981183,
+        "title": "3XL / Alpine Green",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "81871585287160966520",
+        "option1": "3XL",
+        "option2": "Alpine Green",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6964548014687771276_2048.jpg?v=1797568574",
+        "checkoutUrl": "https://armornglory.com/cart/51899481981183:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899482013951,
+        "title": "3XL / Black",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "14562834046514712921",
+        "option1": "3XL",
+        "option2": "Black",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12162574706928587933_2048.jpg?v=1797568584",
+        "checkoutUrl": "https://armornglory.com/cart/51899482013951:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899482046719,
+        "title": "3XL / Charcoal Heather",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "51722880784702344065",
+        "option1": "3XL",
+        "option2": "Charcoal Heather",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13935556688881591208_2048.jpg?v=1797568578",
+        "checkoutUrl": "https://armornglory.com/cart/51899482046719:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      },
+      {
+        "id": 51899482079487,
+        "title": "3XL / Navy",
+        "price": 68.99,
+        "priceFormatted": "$68.99",
+        "available": true,
+        "sku": "83353522233456504553",
+        "option1": "3XL",
+        "option2": "Navy",
+        "option3": null,
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17137976545167785606_2048.jpg?v=1797568581",
+        "checkoutUrl": "https://armornglory.com/cart/51899482079487:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation"
+      }
+    ],
+    "story": {
+      "summary": "Above The Flood | Heavyweight Christian Hoodie — Crisp bone-cream topographic ocean-swell lines rising beneath a minimalist Ark hull across the back with a matching left-chest vessel mark. Rooted in Genesis 7:18 and crafted as part of The Ark Collection by Armor & Glory.",
+      "meaningBehindDesign": null,
+      "whyYouWillLoveIt": null,
+      "fitGuidance": null,
+      "specifications": "& Fit \n\n Independent Trading Company IND4000 Unisex Heavyweight Hooded Sweatshirt; 70% cotton / 30% polyester fleece (fabric composition varies slightly by colorway), heavyweight 10.0 oz/yd² (340 g/m²) fabric, classic unisex fit, fleece-lined hood, split-stitch double-needle seams, 1x1 ribbing at cuffs and waistband, tear-away label, and flat-printed front left-chest and full-back DTG artwork.\n Care: Machine wash cold inside out with similar colors on a gentle cycle. Tumble dry low or lay flat to dry. Do not bleach or iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection .\n\n Frequently Asked Questions What design is featured on this hoodie? The design is titled “Above The Flood | Heavyweight Christian Hoodie.” See the product images for the complete artwork and placement.\n\n Which sizes are available? Available sizes on this listing: XS, S, M, L, XL, 2XL, 3XL. The attached Independent Trading IND4000 Heavyweight Hoodie guide shows the supplier measurements for this listing.\n\n How should I care for it? Machine wash cold inside out with similar colors on a gentle cycle. Tumble dry low or lay flat to dry. Do not bleach or iron directly over the printed artwork.",
+      "careInstructions": null,
+      "shippingInfo": null
+    },
+    "rawBody": "Above The Flood | Heavyweight Christian Hoodie — Crisp bone-cream topographic ocean-swell lines rising beneath a minimalist Ark hull across the back with a matching left-chest vessel mark. Rooted in Genesis 7:18 and crafted as part of The Ark Collection by Armor & Glory.\n\n Specifications & Fit \n\n Independent Trading Company IND4000 Unisex Heavyweight Hooded Sweatshirt; 70% cotton / 30% polyester fleece (fabric composition varies slightly by colorway), heavyweight 10.0 oz/yd² (340 g/m²) fabric, classic unisex fit, fleece-lined hood, split-stitch double-needle seams, 1x1 ribbing at cuffs and waistband, tear-away label, and flat-printed front left-chest and full-back DTG artwork.\n Care: Machine wash cold inside out with similar colors on a gentle cycle. Tumble dry low or lay flat to dry. Do not bleach or iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection .\n\n Frequently Asked Questions What design is featured on this hoodie? The design is titled “Above The Flood | Heavyweight Christian Hoodie.” See the product images for the complete artwork and placement.\n\n Which sizes are available? Available sizes on this listing: XS, S, M, L, XL, 2XL, 3XL. The attached Independent Trading IND4000 Heavyweight Hoodie guide shows the supplier measurements for this listing.\n\n How should I care for it? Machine wash cold inside out with similar colors on a gentle cycle. Tumble dry low or lay flat to dry. Do not bleach or iron directly over the printed artwork."
+  },
+  {
     "id": 10522831487231,
     "title": "TEVAH — Embroidered Christian Cuff Beanie",
     "handle": "tevah-embroidered-christian-cuff-beanie",
@@ -33,7 +1149,9 @@
     "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/3113236678813977891_2048.jpg?v=1797061480",
     "images": [
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/3113236678813977891_2048.jpg?v=1797061480",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2829069542613438662_2048.jpg?v=1797061487"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2829069542613438662_2048.jpg?v=1797061487",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10522831487231-lifestyle.png?v=1797609652",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_bdf908c8499897_dc53e4e4-a60a-4a27-a123-5193dfdb18ee.png?v=1797611917"
     ],
     "options": [
       {
@@ -143,7 +1261,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8228359024239872530_2048.jpg?v=1797061455",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17949580088398931724_2048.jpg?v=1797061463",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2229150861910225912_2048.jpg?v=1797061468",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/15255660950575022290_2048.jpg?v=1797061473"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/15255660950575022290_2048.jpg?v=1797061473",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_87b553694e4d5d.png?v=1797611910"
     ],
     "options": [
       {
@@ -217,11 +1336,11 @@
       "meaningBehindDesign": null,
       "whyYouWillLoveIt": null,
       "fitGuidance": null,
-      "specifications": "& Fit \n\n Yupoong 6006 5-Panel Classic Trucker Cap; structured foam-backed front panel with matching undervisor, breathable mesh back, adjustable one-size snapback closure, and full-color front DTF print.\n Care: Spot clean gently with warm water, mild soap, and a soft cloth or brush. Do not machine wash or soak the structured crown.\n\n Explore more pieces in The Ark Collection .",
+      "specifications": "& Fit \n\n Yupoong 6006 5-Panel Classic Trucker Cap; structured foam-backed front panel with matching undervisor, breathable mesh back, adjustable one-size snapback closure, and full-color front DTF print.\n Care: Spot clean gently with warm water, mild soap, and a soft cloth or brush. Do not machine wash or soak the structured crown.\n\n Explore more pieces in The Ark Collection .\n\n Frequently Asked Questions What design is featured on this hat? The design is titled “STILL BUILDING | Genesis 6:22 Printed 5-Panel Trucker Cap.” See the product images for the complete artwork and placement.\n\n Which size or format should I choose? Choose from the options currently listed for this product: Navy / One size, Black / One size, Charcoal / One size. Check the attached guide before selecting.\n\n How should I care for it? Spot clean gently with warm water, mild soap, and a soft cloth or brush. Do not machine wash or soak the structured crown.",
       "careInstructions": null,
       "shippingInfo": null
     },
-    "rawBody": "STILL BUILDING | Genesis 6:22 Printed 5-Panel Trucker Cap — Weathered charcoal-silver geometric wave bar above condensed STILL BUILDING typography on a structured seamless-front 5-panel trucker cap. Rooted in Genesis 6:22 and crafted as part of The Ark Collection by Armor & Glory.\n\n Specifications & Fit \n\n Yupoong 6006 5-Panel Classic Trucker Cap; structured foam-backed front panel with matching undervisor, breathable mesh back, adjustable one-size snapback closure, and full-color front DTF print.\n Care: Spot clean gently with warm water, mild soap, and a soft cloth or brush. Do not machine wash or soak the structured crown.\n\n Explore more pieces in The Ark Collection ."
+    "rawBody": "STILL BUILDING | Genesis 6:22 Printed 5-Panel Trucker Cap — Weathered charcoal-silver geometric wave bar above condensed STILL BUILDING typography on a structured seamless-front 5-panel trucker cap. Rooted in Genesis 6:22 and crafted as part of The Ark Collection by Armor & Glory.\n\n Specifications & Fit \n\n Yupoong 6006 5-Panel Classic Trucker Cap; structured foam-backed front panel with matching undervisor, breathable mesh back, adjustable one-size snapback closure, and full-color front DTF print.\n Care: Spot clean gently with warm water, mild soap, and a soft cloth or brush. Do not machine wash or soak the structured crown.\n\n Explore more pieces in The Ark Collection .\n\n Frequently Asked Questions What design is featured on this hat? The design is titled “STILL BUILDING | Genesis 6:22 Printed 5-Panel Trucker Cap.” See the product images for the complete artwork and placement.\n\n Which size or format should I choose? Choose from the options currently listed for this product: Navy / One size, Black / One size, Charcoal / One size. Check the attached guide before selecting.\n\n How should I care for it? Spot clean gently with warm water, mild soap, and a soft cloth or brush. Do not machine wash or soak the structured crown."
   },
   {
     "id": 10522822017279,
@@ -271,7 +1390,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13305833300468754096_2048.jpg?v=1797061360",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12644729018869353568_2048.jpg?v=1797061369",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2171854765092430284_2048.jpg?v=1797061376",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8725421744321227083_2048.jpg?v=1797061376"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8725421744321227083_2048.jpg?v=1797061376",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_417dcf37503deb.png?v=1797611890"
     ],
     "options": [
       {
@@ -671,11 +1791,11 @@
       "meaningBehindDesign": null,
       "whyYouWillLoveIt": null,
       "fitGuidance": null,
-      "specifications": "& Fit \n\n Independent Trading Company IND4000 Unisex Heavyweight Hooded Sweatshirt; 70% cotton / 30% polyester fleece (fabric composition varies slightly by colorway), heavyweight 10.0 oz/yd² (340 g/m²) fabric, classic unisex fit, fleece-lined hood, split-stitch double-needle seams, 1x1 ribbing at cuffs and waistband, tear-away label, and flat-printed front left-chest and full-back DTG artwork.\n Care: Machine wash cold inside out with similar colors on a gentle cycle. Tumble dry low or lay flat to dry. Do not bleach or iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection .",
+      "specifications": "& Fit \n\n Independent Trading Company IND4000 Unisex Heavyweight Hooded Sweatshirt; 70% cotton / 30% polyester fleece (fabric composition varies slightly by colorway), heavyweight 10.0 oz/yd² (340 g/m²) fabric, classic unisex fit, fleece-lined hood, split-stitch double-needle seams, 1x1 ribbing at cuffs and waistband, tear-away label, and flat-printed front left-chest and full-back DTG artwork.\n Care: Machine wash cold inside out with similar colors on a gentle cycle. Tumble dry low or lay flat to dry. Do not bleach or iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection .\n\n Frequently Asked Questions What design is featured on this hoodie? The design is titled “Covenant In The Clouds | Heavyweight Christian Hoodie.” See the product images for the complete artwork and placement.\n\n Which sizes are available? Available sizes on this listing: XS, S, M, L, XL, 2XL, 3XL. The attached Independent Trading IND4000 Heavyweight Hoodie guide shows the supplier measurements for this listing.\n\n How should I care for it? Machine wash cold inside out with similar colors on a gentle cycle. Tumble dry low or lay flat to dry. Do not bleach or iron directly over the printed artwork.",
       "careInstructions": null,
       "shippingInfo": null
     },
-    "rawBody": "Covenant In The Clouds | Heavyweight Christian Hoodie — Muted stone, sand, and dusty-slate architectural covenant arch rising over Mount Ararat peaks and wave contours on heavyweight 10 oz fleece. Rooted in Genesis 9:13 and crafted as part of The Ark Collection by Armor & Glory.\n\n Specifications & Fit \n\n Independent Trading Company IND4000 Unisex Heavyweight Hooded Sweatshirt; 70% cotton / 30% polyester fleece (fabric composition varies slightly by colorway), heavyweight 10.0 oz/yd² (340 g/m²) fabric, classic unisex fit, fleece-lined hood, split-stitch double-needle seams, 1x1 ribbing at cuffs and waistband, tear-away label, and flat-printed front left-chest and full-back DTG artwork.\n Care: Machine wash cold inside out with similar colors on a gentle cycle. Tumble dry low or lay flat to dry. Do not bleach or iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection ."
+    "rawBody": "Covenant In The Clouds | Heavyweight Christian Hoodie — Muted stone, sand, and dusty-slate architectural covenant arch rising over Mount Ararat peaks and wave contours on heavyweight 10 oz fleece. Rooted in Genesis 9:13 and crafted as part of The Ark Collection by Armor & Glory.\n\n Specifications & Fit \n\n Independent Trading Company IND4000 Unisex Heavyweight Hooded Sweatshirt; 70% cotton / 30% polyester fleece (fabric composition varies slightly by colorway), heavyweight 10.0 oz/yd² (340 g/m²) fabric, classic unisex fit, fleece-lined hood, split-stitch double-needle seams, 1x1 ribbing at cuffs and waistband, tear-away label, and flat-printed front left-chest and full-back DTG artwork.\n Care: Machine wash cold inside out with similar colors on a gentle cycle. Tumble dry low or lay flat to dry. Do not bleach or iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection .\n\n Frequently Asked Questions What design is featured on this hoodie? The design is titled “Covenant In The Clouds | Heavyweight Christian Hoodie.” See the product images for the complete artwork and placement.\n\n Which sizes are available? Available sizes on this listing: XS, S, M, L, XL, 2XL, 3XL. The attached Independent Trading IND4000 Heavyweight Hoodie guide shows the supplier measurements for this listing.\n\n How should I care for it? Machine wash cold inside out with similar colors on a gentle cycle. Tumble dry low or lay flat to dry. Do not bleach or iron directly over the printed artwork."
   },
   {
     "id": 10522810024191,
@@ -729,7 +1849,9 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/1133705161775093442_2048_gpu.jpg?v=1797061150",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4295887620406817240_2048_gpu.jpg?v=1797061151",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/836238176410644002_2048_gpu.jpg?v=1797061152",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/1673919947943899566_2048_gpu.jpg?v=1797061152"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/1673919947943899566_2048_gpu.jpg?v=1797061152",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10522810024191-lifestyle.png?v=1797610977",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_1b072ff50118ca_a3a33390-6608-4269-bdfd-08cbd457640d.png?v=1797611869"
     ],
     "options": [
       {
@@ -1168,11 +2290,11 @@
       "meaningBehindDesign": null,
       "whyYouWillLoveIt": null,
       "fitGuidance": null,
-      "specifications": "& Fit \n\n Comfort Colors® 1717 Unisex Garment-Dyed T-shirt; 100% ring-spun US cotton, heavyweight 6.1 oz fabric, relaxed unisex fit, sewn-in label, and printed DTG artwork.\n Care: Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection .",
+      "specifications": "& Fit \n\n Comfort Colors® 1717 Unisex Garment-Dyed T-shirt; 100% ring-spun US cotton, heavyweight 6.1 oz fabric, relaxed unisex fit, sewn-in label, and printed DTG artwork.\n Care: Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection .\n\n Frequently Asked Questions What design is featured on this t-shirt? The design is titled “The Ark Collection Pocket-Mark Tee | Comfort Colors Christian Shirt.” See the product images for the complete artwork and placement.\n\n Which sizes are available? Available sizes on this listing: S, M, L, XL, 2XL, 3XL. The attached Comfort Colors 1717 Garment-Dyed Tee guide shows the supplier measurements for this listing.\n\n How should I care for it? Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.",
       "careInstructions": null,
       "shippingInfo": null
     },
-    "rawBody": "The Ark Collection Pocket-Mark Tee | Comfort Colors Christian Shirt — Minimalist left-chest signature four-wave Ark emblem in deep charcoal on soft garment-dyed cotton with a completely clean back for effortless daily rotation. Rooted in Genesis 6–9 and crafted as part of The Ark Collection by Armor & Glory.\n\n Specifications & Fit \n\n Comfort Colors® 1717 Unisex Garment-Dyed T-shirt; 100% ring-spun US cotton, heavyweight 6.1 oz fabric, relaxed unisex fit, sewn-in label, and printed DTG artwork.\n Care: Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection ."
+    "rawBody": "The Ark Collection Pocket-Mark Tee | Comfort Colors Christian Shirt — Minimalist left-chest signature four-wave Ark emblem in deep charcoal on soft garment-dyed cotton with a completely clean back for effortless daily rotation. Rooted in Genesis 6–9 and crafted as part of The Ark Collection by Armor & Glory.\n\n Specifications & Fit \n\n Comfort Colors® 1717 Unisex Garment-Dyed T-shirt; 100% ring-spun US cotton, heavyweight 6.1 oz fabric, relaxed unisex fit, sewn-in label, and printed DTG artwork.\n Care: Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection .\n\n Frequently Asked Questions What design is featured on this t-shirt? The design is titled “The Ark Collection Pocket-Mark Tee | Comfort Colors Christian Shirt.” See the product images for the complete artwork and placement.\n\n Which sizes are available? Available sizes on this listing: S, M, L, XL, 2XL, 3XL. The attached Comfort Colors 1717 Garment-Dyed Tee guide shows the supplier measurements for this listing.\n\n How should I care for it? Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork."
   },
   {
     "id": 10522803339519,
@@ -1227,7 +2349,9 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2459273260522898806_2048_gpu.jpg?v=1797061116",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/183915305535275608_2048_gpu.jpg?v=1797061117",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4131571933791418065_2048_gpu.jpg?v=1797061118",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17587061179505303902_2048_gpu.jpg?v=1797061118"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17587061179505303902_2048_gpu.jpg?v=1797061118",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10522803339519-lifestyle.png?v=1797610998",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_1b072ff50118ca.png?v=1797611848"
     ],
     "options": [
       {
@@ -1666,11 +2790,11 @@
       "meaningBehindDesign": null,
       "whyYouWillLoveIt": null,
       "fitGuidance": null,
-      "specifications": "& Fit \n\n Comfort Colors® 1717 Unisex Garment-Dyed T-shirt; 100% ring-spun US cotton, heavyweight 6.1 oz fabric, relaxed unisex fit, sewn-in label, and printed DTG artwork.\n Care: Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection .",
+      "specifications": "& Fit \n\n Comfort Colors® 1717 Unisex Garment-Dyed T-shirt; 100% ring-spun US cotton, heavyweight 6.1 oz fabric, relaxed unisex fit, sewn-in label, and printed DTG artwork.\n Care: Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection .\n\n Frequently Asked Questions What design is featured on this t-shirt? The design is titled “Still Building | Genesis 6:22 Minimalist Comfort Colors Tee.” See the product images for the complete artwork and placement.\n\n Which sizes are available? Available sizes on this listing: S, M, L, XL, 2XL, 3XL. The attached Comfort Colors 1717 Garment-Dyed Tee guide shows the supplier measurements for this listing.\n\n How should I care for it? Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.",
       "careInstructions": null,
       "shippingInfo": null
     },
-    "rawBody": "Still Building | Genesis 6:22 Minimalist Comfort Colors Tee — Restrained three-tier chest print honoring faithful obedience in dry seasons—built long before a single drop of rain confirms the promise. Rooted in Genesis 6:22 and crafted as part of The Ark Collection by Armor & Glory.\n\n Specifications & Fit \n\n Comfort Colors® 1717 Unisex Garment-Dyed T-shirt; 100% ring-spun US cotton, heavyweight 6.1 oz fabric, relaxed unisex fit, sewn-in label, and printed DTG artwork.\n Care: Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection ."
+    "rawBody": "Still Building | Genesis 6:22 Minimalist Comfort Colors Tee — Restrained three-tier chest print honoring faithful obedience in dry seasons—built long before a single drop of rain confirms the promise. Rooted in Genesis 6:22 and crafted as part of The Ark Collection by Armor & Glory.\n\n Specifications & Fit \n\n Comfort Colors® 1717 Unisex Garment-Dyed T-shirt; 100% ring-spun US cotton, heavyweight 6.1 oz fabric, relaxed unisex fit, sewn-in label, and printed DTG artwork.\n Care: Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork.\n\n Explore more pieces in The Ark Collection .\n\n Frequently Asked Questions What design is featured on this t-shirt? The design is titled “Still Building | Genesis 6:22 Minimalist Comfort Colors Tee.” See the product images for the complete artwork and placement.\n\n Which sizes are available? Available sizes on this listing: S, M, L, XL, 2XL, 3XL. The attached Comfort Colors 1717 Garment-Dyed Tee guide shows the supplier measurements for this listing.\n\n How should I care for it? Machine wash inside out in cold water with like colors on a gentle cycle. Avoid bleach, tumble dry low or hang dry, and do not iron directly over the printed artwork."
   },
   {
     "id": 10522799538431,
@@ -1718,7 +2842,9 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8581841766151161248_2048.jpg?v=1797061083",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8837254463185108162_2048.jpg?v=1797061090",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10815635187759546327_2048.jpg?v=1797061099",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/9327328613014731159_2048.jpg?v=1797061104"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/9327328613014731159_2048.jpg?v=1797061104",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10522799538431-lifestyle.png?v=1797611675",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_bc17a64338f57f.png?v=1797611841"
     ],
     "options": [
       {
@@ -1792,11 +2918,11 @@
       "meaningBehindDesign": null,
       "whyYouWillLoveIt": null,
       "fitGuidance": null,
-      "specifications": "& Fit \n\n Yupoong 6245CM Classic Dad Cap; 100% chino cotton twill, unstructured 6-panel low-profile crown, curved visor, adjustable self-fabric strap with antique-brass buckle, and flat front DTF print.\n Care: Spot clean gently with warm water, mild soap, and a soft-bristled brush. Do not soak or machine wash.\n\n Explore more pieces in The Ark Collection .",
+      "specifications": "& Fit \n\n Yupoong 6245CM Classic Dad Cap; 100% chino cotton twill, unstructured 6-panel low-profile crown, curved visor, adjustable self-fabric strap with antique-brass buckle, and flat front DTF print.\n Care: Spot clean gently with warm water, mild soap, and a soft-bristled brush. Do not soak or machine wash.\n\n Explore more pieces in The Ark Collection .\n\n Frequently Asked Questions What design is featured on this hat? The design is titled “SEALED | Genesis 7:16 Printed Dad Cap.” See the product images for the complete artwork and placement.\n\n Which size or format should I choose? Choose from the options currently listed for this product: One size / Black, One size / Dark Grey, One size / Navy. Check the attached guide before selecting.\n\n How should I care for it? Spot clean gently with warm water, mild soap, and a soft-bristled brush. Do not soak or machine wash.",
       "careInstructions": null,
       "shippingInfo": null
     },
-    "rawBody": "SEALED | Genesis 7:16 Printed Dad Cap — Centered stacked front print pairing the four sweeping Ark waves above SEALED / GEN 7:16 on an unstructured low-profile cotton twill dad cap. Rooted in Genesis 7:16 and crafted as part of The Ark Collection by Armor & Glory.\n\n Specifications & Fit \n\n Yupoong 6245CM Classic Dad Cap; 100% chino cotton twill, unstructured 6-panel low-profile crown, curved visor, adjustable self-fabric strap with antique-brass buckle, and flat front DTF print.\n Care: Spot clean gently with warm water, mild soap, and a soft-bristled brush. Do not soak or machine wash.\n\n Explore more pieces in The Ark Collection ."
+    "rawBody": "SEALED | Genesis 7:16 Printed Dad Cap — Centered stacked front print pairing the four sweeping Ark waves above SEALED / GEN 7:16 on an unstructured low-profile cotton twill dad cap. Rooted in Genesis 7:16 and crafted as part of The Ark Collection by Armor & Glory.\n\n Specifications & Fit \n\n Yupoong 6245CM Classic Dad Cap; 100% chino cotton twill, unstructured 6-panel low-profile crown, curved visor, adjustable self-fabric strap with antique-brass buckle, and flat front DTF print.\n Care: Spot clean gently with warm water, mild soap, and a soft-bristled brush. Do not soak or machine wash.\n\n Explore more pieces in The Ark Collection .\n\n Frequently Asked Questions What design is featured on this hat? The design is titled “SEALED | Genesis 7:16 Printed Dad Cap.” See the product images for the complete artwork and placement.\n\n Which size or format should I choose? Choose from the options currently listed for this product: One size / Black, One size / Dark Grey, One size / Navy. Check the attached guide before selecting.\n\n How should I care for it? Spot clean gently with warm water, mild soap, and a soft-bristled brush. Do not soak or machine wash."
   },
   {
     "id": 10522794492159,
@@ -1832,7 +2958,9 @@
     "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10453800416426893713_2048.jpg?v=1797061021",
     "images": [
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10453800416426893713_2048.jpg?v=1797061021",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/14323763414091193661_2048.jpg?v=1797061028"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/14323763414091193661_2048.jpg?v=1797061028",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10522794492159-lifestyle.png?v=1797609728",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_bdf908c8499897.png?v=1797611835"
     ],
     "options": [
       {
@@ -2121,7 +3249,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/3555311640186289927_2048.jpg?v=1796973358",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/9882896111970485728_2048.jpg?v=1796973364",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2169544677963372687_2048.jpg?v=1796973365",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/independent_ind4000_xs_3xl.png?v=1796974006"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/independent_ind4000_xs_3xl.png?v=1796974006",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10517277835519-lifestyle.png?v=1797611698"
     ],
     "options": [
       {
@@ -2488,7 +3617,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/14979498614922234199_2048_gpu.jpg?v=1796973293",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12431994567741205035_2048_gpu.jpg?v=1796973293",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/798973624905583201_2048_gpu.jpg?v=1796973294",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/comfort_colors_1717_s_3xl_6f48b3fb-ca94-4aff-a212-80b8cb648abd.png?v=1796974222"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/comfort_colors_1717_s_3xl_6f48b3fb-ca94-4aff-a212-80b8cb648abd.png?v=1796974222",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10517276426495-lifestyle.png?v=1797611013"
     ],
     "options": [
       {
@@ -4000,7 +5130,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/5259616918813604388_2048.jpg?v=1796969007",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/5831715599068639763_2048.jpg?v=1796969011",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/15125545640926919789_2048.jpg?v=1796969014",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/yupoong_6245cm_e277add1-240f-4f57-aaa1-94366b187bbf.png?v=1796974061"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/yupoong_6245cm_e277add1-240f-4f57-aaa1-94366b187bbf.png?v=1796974061",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10517225341183-lifestyle.png?v=1797611714"
     ],
     "options": [
       {
@@ -4134,7 +5265,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7375746912220743150_2048_gpu.jpg?v=1796968911",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/14415834282346828174_2048_gpu.jpg?v=1796968911",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/9781284706787789764_2048_gpu.jpg?v=1796968912",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/comfort_colors_1717_s_3xl_325dff7e-10f2-44f3-9873-ab6a4d66605f.png?v=1796974253"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/comfort_colors_1717_s_3xl_325dff7e-10f2-44f3-9873-ab6a4d66605f.png?v=1796974253",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10517224947967-lifestyle.png?v=1797611308"
     ],
     "options": [
       {
@@ -4633,7 +5765,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/15867119349476298840_2048_gpu.jpg?v=1796968877",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13713986819655510002_2048_gpu.jpg?v=1796968878",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/11575629788728250821_2048_gpu.jpg?v=1796968878",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/comfort_colors_1717_s_3xl_00feebcf-e309-41eb-a557-f134f26b7df6.png?v=1796974283"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/comfort_colors_1717_s_3xl_00feebcf-e309-41eb-a557-f134f26b7df6.png?v=1796974283",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10517224816895-lifestyle.png?v=1797611728"
     ],
     "options": [
       {
@@ -5132,7 +6265,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7429809846574714056_2048_gpu.jpg?v=1796968846",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/5256245481278179395_2048_gpu.jpg?v=1796968847",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/15427740195146557749_2048_gpu.jpg?v=1796968848",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/comfort_colors_1717_s_3xl_ce397bff-e6f8-4da5-a9ad-c75f62d8513f.png?v=1796974343"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/comfort_colors_1717_s_3xl_ce397bff-e6f8-4da5-a9ad-c75f62d8513f.png?v=1796974343",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10517224489215-lifestyle.png?v=1797611743"
     ],
     "options": [
       {
@@ -5620,7 +6754,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/3990965520829290262_2048_gpu.jpg?v=1796968402",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16914876291492639657_2048_gpu.jpg?v=1796968402",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6702181547684533868_2048_gpu.jpg?v=1796968403",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/comfort_colors_1717_s_3xl_0877e89b-05e7-4416-96f4-8a5b89deac36.png?v=1796973982"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/comfort_colors_1717_s_3xl_0877e89b-05e7-4416-96f4-8a5b89deac36.png?v=1796973982",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10517219737855-lifestyle.png?v=1797611323"
     ],
     "options": [
       {
@@ -6919,7 +8054,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/1824333720421929976_2048_gpu.jpg?v=1796954057",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7936145121898643379_2048_gpu.jpg?v=1796954058",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18117693808392654028_2048_gpu.jpg?v=1796954058",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/comfort_colors_1717_s_3xl.png?v=1796973961"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/comfort_colors_1717_s_3xl.png?v=1796973961",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10516819607807-lifestyle.png?v=1797612154"
     ],
     "options": [
       {
@@ -7331,7 +8467,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ark_collection_hero_banner.jpg?v=1796916357",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ark_story_01_tevah_hull.jpg?v=1796916291",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ark_story_02_ararat_covenant.jpg?v=1796916291",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/yupoong_6245cm_size_guide.png?v=1796916289"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/yupoong_6245cm_size_guide.png?v=1796916289",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10513885692159-lifestyle.png?v=1797611338"
     ],
     "options": [
       {
@@ -20537,7 +21674,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/208700294980589207_2048.jpg?v=1796268602",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18207562396792748571_2048.jpg?v=1796268604",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/angel-collection-buttercream-meadow-plaid-christian-pajama-pants__female_relaxed_sofa__20261204.png?v=1796440118",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/angel-collection-buttercream-meadow-plaid-christian-pajama-pants__female_seated_bed__20261204.png?v=1796440118"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/angel-collection-buttercream-meadow-plaid-christian-pajama-pants__female_seated_bed__20261204.png?v=1796440118",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_e9382bf7ecd61b.png?v=1797612655"
     ],
     "options": [
       {
@@ -20690,7 +21828,7 @@
       "careInstructions": null,
       "shippingInfo": null
     },
-    "rawBody": "Wrap your slow mornings in quiet peace with the Armor & Glory Angel Collection Buttercream Meadow Plaid Christian Pajama Pants. Sunlit pastel buttercream yellow, milk white, and soft honey-oat woven plaid meets our signature miniature warm-gold four-feather angel wings emblem subtly printed on the upper-left hip. Inspired by Psalm 91:11 (“For He will command His angels concerning you to guard you in all your ways”).\n\n Quiet Faith Detail: Miniature warm antique gold angel wings printed smoothly into the fabric on the upper-left hip — zero scratchy embroidery backing and zero loud slogans\n\n Material: Ultra-soft 100% brushed polyester (5.6 oz/yd² / 190 g/m²) with a breathable, cozy drape\n\n Fit & Finish: Relaxed wide-leg silhouette, comfortable elastic waistband (no drawstring), and bilaterally mirrored pattern symmetry across both legs\n\n Sizes: XS–4XL (pajama pants only; top not included)\n\n Care: Machine wash cold, gentle cycle; tumble dry low; do not bleach, iron, or dry clean"
+    "rawBody": "Wrap your slow mornings in quiet peace with the Armor & Glory Angel Collection Buttercream Meadow Plaid Christian Pajama Pants. Sunlit pastel buttercream yellow, milk white, and soft honey-oat woven plaid meets our signature miniature warm-gold four-feather angel wings emblem subtly printed on the upper-left hip. Inspired by Psalm 91:11 (“For He will command His angels concerning you to guard you in all your ways”).\n\n Quiet Faith Detail: Miniature warm antique gold angel wings printed smoothly into the fabric on the upper-left hip — zero scratchy embroidery backing and zero loud slogans\n\n Material: Ultra-soft 100% brushed polyester (5.6 oz/yd² / 190 g/m²) with a breathable, cozy drape\n\n Fit & Finish: Relaxed wide-leg silhouette, comfortable elastic waistband (no drawstring), and bilaterally mirrored pattern symmetry across both legs\n\n Sizes: XS–4XL (pajama pants only; top not included)\n\n Care: Machine wash cold, gentle cycle; tumble dry low; do not bleach, iron, or dry clean\n\n Frequently Asked Questions What is included? This listing is for the pajama pants only. A matching top is not included.\n\n Which sizes are available? The available sizes are XS, S, M, L, XL, 2XL, 3XL, 4XL.\n\n How does the waistband fit? The listing describes a relaxed wide-leg silhouette with an elastic waistband and no drawstring."
   },
   {
     "id": 10483100680447,
@@ -35937,7 +37075,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12414531696419224315_2048.jpg?v=1794389669",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/15378544928781621364_2048.jpg?v=1794389670",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/900608767914162528_2048.jpg?v=1794389672",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_ac099cbeed7f27_97ac70c9-984b-45db-a073-9c7964c5b5f8.png?v=1794497058"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_ac099cbeed7f27_97ac70c9-984b-45db-a073-9c7964c5b5f8.png?v=1794497058",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10428696035583-lifestyle.png?v=1797610159"
     ],
     "options": [
       {
@@ -37763,7 +38902,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17492103795546463930_2048.jpg?v=1794166993",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/3606845470494773620_2048.jpg?v=1794166994",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/1055115997702685190_2048.jpg?v=1794166994",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_5c1cb1fa2be521_02b4a79a-1f2f-4f87-b397-386aa45360c2.png?v=1794497046"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_5c1cb1fa2be521_02b4a79a-1f2f-4f87-b397-386aa45360c2.png?v=1794497046",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10424415355135-lifestyle.png?v=1797609794"
     ],
     "options": [
       {
@@ -38022,7 +39162,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2482445934244957302_2048.jpg?v=1794166744",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/3280365059846638226_2048.jpg?v=1794166746",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18184963461217428688_2048.jpg?v=1794166748",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_ac099cbeed7f27_9baeb66c-d7c4-428c-9564-1fa51fe43d6e.png?v=1794497042"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_ac099cbeed7f27_9baeb66c-d7c4-428c-9564-1fa51fe43d6e.png?v=1794497042",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10424410341631-lifestyle.png?v=1797610056"
     ],
     "options": [
       {
@@ -38742,7 +39883,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8276033332262185698_2048.jpg?v=1794157130",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/691619530655723773_2048.jpg?v=1794157132",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8510451937267478179_2048.jpg?v=1794157136",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_ac099cbeed7f27_8deaf210-71d4-431f-8d7f-c89f3f4489ad.png?v=1794497040"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_ac099cbeed7f27_8deaf210-71d4-431f-8d7f-c89f3f4489ad.png?v=1794497040",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10424261673215-lifestyle.png?v=1797610101"
     ],
     "options": [
       {
@@ -40183,7 +41325,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16462574819845774916_2048.jpg?v=1793979593",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/564723797056696305_2048.jpg?v=1793979595",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/14377451824584418546_2048.jpg?v=1793979596",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_ac099cbeed7f27_d8742163-1d1d-42de-97e2-4a69d0b5e2e5.png?v=1794497033"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_ac099cbeed7f27_d8742163-1d1d-42de-97e2-4a69d0b5e2e5.png?v=1794497033",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10422021390591-lifestyle.png?v=1797610198"
     ],
     "options": [
       {
@@ -41630,7 +42773,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4059602165567996710_2048.jpg?v=1793935685",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/3496103089123218637_2048.jpg?v=1793935687",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8585994343602759042_2048.jpg?v=1793935689",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_ac099cbeed7f27_88746475-35e2-4b0c-b87d-6aa6b5686f51.png?v=1793940117"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_ac099cbeed7f27_88746475-35e2-4b0c-b87d-6aa6b5686f51.png?v=1793940117",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10421162574079-lifestyle.png?v=1797610079"
     ],
     "options": [
       {
@@ -44438,7 +45582,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/324136139285946108_2048.jpg?v=1793493080",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4660494976503534301_2048.jpg?v=1793493081",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6392769446331767776_2048.jpg?v=1793493081",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_cc2c2b05f9867c_516b1af3-53c4-4688-a535-82c63088b954.png?v=1793494140"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_cc2c2b05f9867c_516b1af3-53c4-4688-a535-82c63088b954.png?v=1793494140",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10408213774591-lifestyle.png?v=1797609934"
     ],
     "options": [
       {
@@ -45362,7 +46507,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16181794958710099291_2048.jpg?v=1793487441",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/18368019241140918384_2048.jpg?v=1793487442",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/15546891857403951285_2048.jpg?v=1793487442",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_cc2c2b05f9867c_8bc0b226-7299-40f7-9a4f-cd957997110f.png?v=1793494136"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_cc2c2b05f9867c_8bc0b226-7299-40f7-9a4f-cd957997110f.png?v=1793494136",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10408173175039-lifestyle.png?v=1797609965"
     ],
     "options": [
       {
@@ -45744,7 +46890,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4721416296027409654_2048.jpg?v=1793487365",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4816857986446507741_2048.jpg?v=1793487366",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/15191660279559808790_2048.jpg?v=1793487366",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_5c1cb1fa2be521_222f1794-10f6-4a6c-9e40-adff0c7a4a74.png?v=1793494134"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_5c1cb1fa2be521_222f1794-10f6-4a6c-9e40-adff0c7a4a74.png?v=1793494134",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10408172716287-lifestyle.png?v=1797609949"
     ],
     "options": [
       {
@@ -46260,7 +47407,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/17421787112841516286_2048.jpg?v=1793256030",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/3338018907706739955_2048.jpg?v=1793256030",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/3597720847091063692_2048.jpg?v=1793256031",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_cc2c2b05f9867c_6c2cd392-83f4-40ea-91f1-ea627f0f199f.png?v=1793494130"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_cc2c2b05f9867c_6c2cd392-83f4-40ea-91f1-ea627f0f199f.png?v=1793494130",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10401257259263-lifestyle.png?v=1797609898"
     ],
     "options": [
       {
@@ -46716,7 +47864,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/11944845854223973318_2048.jpg?v=1793255953",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/15087809680379294254_2048.jpg?v=1793255954",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/12653668658960243428_2048.jpg?v=1793255954",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_cc2c2b05f9867c_bc8a01aa-d624-4341-8d37-913d7a406dd7.png?v=1793494129"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_cc2c2b05f9867c_bc8a01aa-d624-4341-8d37-913d7a406dd7.png?v=1793494129",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10401251000575-lifestyle.png?v=1797609918"
     ],
     "options": [
       {
@@ -47875,7 +49024,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/11771109930724306537_2048.jpg?v=1792851976",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/14759915723385561813_2048.jpg?v=1792851976",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/608035722235911888_2048.jpg?v=1792851977",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_5c1cb1fa2be521_6e2ca9ee-3f24-4002-852b-2000a91b2d42.png?v=1793494122"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_5c1cb1fa2be521_6e2ca9ee-3f24-4002-852b-2000a91b2d42.png?v=1793494122",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10381167132927-lifestyle.png?v=1797609781"
     ],
     "options": [
       {
@@ -48041,7 +49191,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7062659413718244879_2048.jpg?v=1792851889",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2567007586900300184_2048.jpg?v=1792851890",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13718291377960353828_2048.jpg?v=1792851891",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_5c1cb1fa2be521_6c4aff8c-d873-4af0-8edb-ae78481a6970.png?v=1793494120"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_5c1cb1fa2be521_6c4aff8c-d873-4af0-8edb-ae78481a6970.png?v=1793494120",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10381164478719-lifestyle.png?v=1797609761"
     ],
     "options": [
       {
@@ -48632,7 +49783,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/10769029390726657102_2048.jpg?v=1792641916",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/9327444880105923517_2048.jpg?v=1792641916",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/908229040769121586_2048.jpg?v=1792641919",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_ea3047a152fe0f_995b144a-74a1-458d-adf9-819ed89dec08.png?v=1792769280"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_ea3047a152fe0f_995b144a-74a1-458d-adf9-819ed89dec08.png?v=1792769280",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10375992180991-lifestyle.png?v=1797610179"
     ],
     "options": [
       {
@@ -52537,7 +53689,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/9669063399173763857_2048.jpg?v=1791618490",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/1662788289822011937_2048.jpg?v=1791618492",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8544727644159735625_2048.jpg?v=1791618495",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/yupoong_6245cm.png?v=1791653380"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/yupoong_6245cm.png?v=1791653380",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10353986470143-lifestyle.png?v=1797611352"
     ],
     "options": [
       {
@@ -52716,7 +53869,8 @@
     "featuredImage": "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4469599459769149237_2048.jpg?v=1791618465",
     "images": [
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4469599459769149237_2048.jpg?v=1791618465",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/as_colour_as1154.png?v=1791653377"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/as_colour_as1154.png?v=1791653377",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10353986404607-lifestyle.png?v=1797611368"
     ],
     "options": [
       {
@@ -52807,7 +53961,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6343873656167920274_2048.jpg?v=1791618458",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/1709759005365979087_2048.jpg?v=1791618460",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/2824302072960978411_2048.jpg?v=1791618463",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/as_colour_as1117.png?v=1791653375"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/as_colour_as1117.png?v=1791653375",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10353986306303-lifestyle.png?v=1797611383"
     ],
     "options": [
       {
@@ -53226,7 +54381,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/14468796953657394293_2048.jpg?v=1791166900",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/13246659807879471006_2048.jpg?v=1791166902",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/5373458390402024202_2048.jpg?v=1791166903",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/duffel_bag_372_883f41d8-e044-4989-a721-959741b73c31.png?v=1791653430"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/duffel_bag_372_883f41d8-e044-4989-a721-959741b73c31.png?v=1791653430",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10346587291903-lifestyle.png?v=1797612646"
     ],
     "options": [
       {
@@ -53418,7 +54574,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/4734744223365863619_2048.jpg?v=1791166865",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16797094967424910353_2048.jpg?v=1791166870",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/1652321378226696810_2048.jpg?v=1791166875",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/pickleball_kit_1480_8723232c-4d55-4c7e-9ab3-1e2850c77a59.png?v=1791653426"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/pickleball_kit_1480_8723232c-4d55-4c7e-9ab3-1e2850c77a59.png?v=1791653426",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-10346587160831-lifestyle.png?v=1797612715"
     ],
     "options": [
       {
@@ -87521,7 +88678,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/7668146336658787252_2048.jpg?v=1786593235",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/8254510620606397161_2048.jpg?v=1786593239",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/6832583371400239183_2048.jpg?v=1786593242",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_d90e60c1006a36.png?v=1791660148"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_d90e60c1006a36.png?v=1791660148",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/ag-9634023637247-lifestyle.png?v=1797612478"
     ],
     "options": [
       {
@@ -129512,7 +130670,8 @@
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/16951271218898981149_2048_gpu.jpg?v=1796791972",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/11229963420014924513_2048_gpu.jpg?v=1796791972",
       "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/9769406732322859543_2048_gpu.jpg?v=1796791973",
-      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/545939926352187079_2048_gpu.jpg?v=1796791974"
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/545939926352187079_2048_gpu.jpg?v=1796791974",
+      "https://cdn.shopify.com/s/files/1/0786/6256/6143/files/catalog_60f0ae30f8d102.png?v=1797611971"
     ],
     "options": [
       {
