@@ -31,8 +31,9 @@ When speaking as or for ArmorNGlory:
 | Category | Hero Items | Key Value Proposition |
 | :--- | :--- | :--- |
 | **Hats & Headwear** | 5-Panel DTF Trucker Caps, Embroidered Foam Front Snapbacks, Dad Hats, Beanies | Structured front panel, breathable mesh, roomier DTF artwork placement, adjustable snapback. ($19.99 - $46.80) |
-| **T-Shirts & Tops** | Heavyweight Graphic Tees, Minimalist Faith Tops, Faith in America Tees | Premium 100% ring-spun cotton (Comfort Colors 1717 blanks on core tees), durable DTF prints, unisex streetwear drape. ($10.93 - $67.18) |
-| **Hoodies & Sweatshirts** | "Comfort Meets Conviction" Fleece Hoodies, Crewnecks | Heavyweight warm fleece, relaxed unisex fit, double-needle stitching, kangaroo pockets. ($29.99 - $69.99) |
+| **T-Shirts & Tops** | Heavyweight Graphic Tees, Minimalist Faith Tops, Faith Gym Tees, Faith in America Tees | Premium 100% ring-spun cotton (Comfort Colors 1717 & American Apparel 1301GD garment-dyed heavyweight blanks), durable DTF prints, unisex streetwear drape. ($14.99 - $67.18) |
+| **Hoodies & Sweatshirts** | "Comfort Meets Conviction" Fleece Hoodies, Crewnecks | Heavyweight warm fleece, relaxed unisex fit, double-needle stitching, kangaroo pockets. ($29.99 - $103.99) |
+| **Footwear & Clogs** | Sacred Symbols & Scripture EVA Foam Clogs (Faith Slip-Ons) | Lightweight all-over-print EVA foam clogs with pivoting heel strap and anti-slip sole. ($29.99 - $44.99) |
 | **Phone Cases** | Tough Dual-Layer Magnetic Cases (iPhone MagSafe & Samsung Galaxy S26 Series) | Impact-resistant polycarbonate outer shell, cushioned TPU liner, matte/glossy options. ($24.99 - $45.99) |
 | **Pajamas & Sleepwear** | All-Over-Print Christian Pajama Pants (Plaid, Botanical Cross, Living Water) | Soft brushed polyester loungewear with elastic waistband, core women's styles XS–4XL. ($39.99 - $64.99) |
 | **Drinkware & Water Bottles** | Faith Training Gear Stainless Steel Water Bottles, Mugs, Tumblers | Double-wall 100% stainless steel body with BPA-free polypropylene lid (cold up to 24h, warm up to 12h). ($13.00 - $49.99) |

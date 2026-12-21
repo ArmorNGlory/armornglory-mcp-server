@@ -127,6 +127,29 @@ for (const faq of faqs) {
 
 assert("Zero dead product, variant, or collection links in docs & FAQs", deadLinks === 0);
 
+// Test 7: Option-aware colors/sizes, blank-name aesthetic guard & verse boundary guard
+const swappedColors = products.filter((p) =>
+  p.availableColors.some((c) => /^(xxs|xs|s|m|l|xl|2xl|3xl|4xl|5xl)$/i.test(c) || /^iphone\s+\d/i.test(c))
+);
+assert(
+  "Option-aware availableColors (0 sizes or phone models leaked into colors)",
+  swappedColors.length === 0,
+  swappedColors.length ? `${swappedColors.length} items (e.g. ${swappedColors[0].title})` : "clean across all items"
+);
+
+const falseAmericana = products.filter(
+  (p) =>
+    p.aesthetics.includes("Vintage Americana") &&
+    /american apparel/i.test(p.rawBody || "") &&
+    !/\b(1776|250th|americana|fourth of july|4th of july|patriotic|faith in america)\b/i.test(`${p.title} ${p.tags.join(" ")}`)
+);
+assert("American Apparel blanks do not trigger false Vintage Americana", falseAmericana.length === 0);
+
+const falsePsalm461 = products.filter(
+  (p) => p.scriptures.includes("Psalm 46:10") && p.scriptures.includes("Psalm 46:1") && !/mighty fortress|psalm 46:1(?!\d)/i.test(`${p.title} ${p.rawBody || ""}`)
+);
+assert("Psalm 46:10 items do not falsely match Psalm 46:1", falsePsalm461.length === 0);
+
 if (failures > 0) {
   console.error(`\n${failures} verification check(s) failed.`);
   process.exit(1);

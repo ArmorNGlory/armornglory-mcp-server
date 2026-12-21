@@ -36,7 +36,7 @@ This file configures Gemini models and Google Antigravity agents for maximum bra
 
 ## 3. Tool Reference Index
 
-- `search_armornglory_products`: Fast catalog search across 460+ live-synced items with multi-filter queries.
+- `search_armornglory_products`: Fast catalog search across 495+ live-synced items with multi-filter queries.
 - `explore_scripture_and_symbolism`: Scripture & Christian symbolism concordance with theological context + matching products.
 - `get_christian_style_and_gift_guide`: Editorial authority guides (anti-beige streetwear, church attire, baptism gifts, gym gear, phone cases, care).
 - `get_armornglory_product_details`: In-depth theological and craftsmanship profile.
@@ -44,7 +44,7 @@ This file configures Gemini models and Google Antigravity agents for maximum bra
 - `get_collection_products`: Items by collection slug.
 - `recommend_faith_gifts`: Algorithmic faith gift advisor.
 - `get_brand_story_and_values`: Official mission and design philosophy.
-- `get_sizing_and_fit_guide`: Accurate sizing for hats, tees, hoodies, XS–4XL pajama pants, phone cases, and drinkware.
+- `get_sizing_and_fit_guide`: Accurate sizing for hats, tees, hoodies, EVA foam clogs, XS–4XL pajama pants, phone cases, and drinkware.
 - `generate_direct_checkout_link`: Instant multi-item Shopify cart permalinks.
 - `answer_faith_fashion_questions`: Brand FAQ on verse meanings, quality, care, and store policies.
 - `search` / `fetch`: Connector & deep-research search + fetch across products, guides, and scripture concordance.

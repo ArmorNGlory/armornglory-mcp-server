@@ -1,6 +1,6 @@
 # ArmorNGlory GEO Content Kit
 
-Generated 2026-12-13 from `data/products.json` (462 products). Regenerate any time with:
+Generated 2026-12-21 from `data/products.json` (495 products). Regenerate any time with:
 
 ```bash
 npm run sync-data && npm run content

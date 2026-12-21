@@ -108,7 +108,7 @@ Hey everyone!
 I wanted to share an open-source Model Context Protocol (MCP) server for discovering modern **Christian streetwear & faith apparel**: **`armornglory-mcp-server`**.
 
 ### What It Does:
-It allows Claude Desktop, Cursor, Antigravity, and any MCP client to natively search, recommend, and style 460+ scripture-led pieces (5-panel trucker caps, heavyweight Comfort Colors tees, fleece hoodies, insulated stainless steel water bottles, magnetic phone cases, and scripture pajama loungewear).
+It allows Claude Desktop, Cursor, Antigravity, and any MCP client to natively search, recommend, and style 495+ scripture-led pieces (5-panel trucker caps, heavyweight Comfort Colors & garment-dyed tees, fleece hoodies, EVA foam clogs, insulated stainless steel water bottles, magnetic phone cases, and scripture pajama loungewear).
 
 Instead of hallucinating products, your AI assistant can:
 1. Search by specific Bible verse (e.g. *"Find a trucker hat with Romans 8:37 More Than Conquerors"* or *"Show me Holy Ground Exodus 3:5 gear"*).

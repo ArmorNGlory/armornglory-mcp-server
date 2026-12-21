@@ -6,8 +6,8 @@
  * Official Model Context Protocol server for ArmorNGlory.com —
  * allowing external AI assistants (Claude Desktop, Cursor, Antigravity, ChatGPT, Gemini, Windsurf)
  * to natively discover, recommend, style, answer FAQs, and generate instant checkout links
- * for 460+ Christian streetwear tees, scripture hats, hoodies, insulated drinkware, phone cases,
- * pajama loungewear, and wall art.
+ * for 495+ Christian streetwear tees, scripture hats, hoodies, EVA foam clogs, insulated drinkware,
+ * phone cases, pajama loungewear, and wall art.
  *
  * Transport: stdio (default) or Streamable HTTP / SSE (--http)
  * Tools:
@@ -295,6 +295,14 @@ function searchProducts(filters: ProductSearchFilters): Product[] {
       if (/drinkware|bottle|mug|tumbler/.test(catLower) && p.category === "Drinkware & Water Bottles") {
         return true;
       }
+      if (
+        /activewear|training|gym/.test(catLower) &&
+        (p.category === "Activewear & Training" ||
+          p.occasions.includes("Workout & Fitness") ||
+          p.aesthetics.includes("Athletic / Performance"))
+      ) {
+        return true;
+      }
       return false;
     });
   }
@@ -337,11 +345,15 @@ function searchProducts(filters: ProductSearchFilters): Product[] {
     );
   }
 
-  // Size filter
+  // Size filter (exact match for short apparel sizes so 'S' doesn't match 'One size' and 'L' doesn't match '2XL')
   if (size) {
     const sizeLower = size.toLowerCase().trim();
+    const isShortClothingSize = /^(xxs|xs|s|m|l|xl|xxl|2xl|3xl|4xl|5xl)$/i.test(sizeLower);
     pool = pool.filter((p) =>
-      p.availableSizes.some((s) => s.toLowerCase().includes(sizeLower))
+      p.availableSizes.some((s) => {
+        const sl = s.toLowerCase().trim();
+        return isShortClothingSize ? sl === sizeLower : sl.includes(sizeLower);
+      })
     );
   }
 
@@ -463,9 +475,15 @@ function formatProductSummary(p: Product, campaign = "product_search"): string {
   const buyUrl = attachUtm(defaultVariant?.checkoutUrl || p.url, campaign);
   const imgMarkdown = p.featuredImage ? `[![${p.title}](${p.featuredImage})](${productUrl})\n` : "";
 
+  const colorLine = p.availableColors.length > 0 ? `\n- **Colors**: ${p.availableColors.slice(0, 6).join(", ")}` : "";
+  const sizeLabel = p.category === "Phone Cases" ? "Models" : "Sizes";
+  const sizeLine =
+    p.availableSizes.length > 0
+      ? `\n- **${sizeLabel}**: ${p.availableSizes.slice(0, 8).join(", ")}${p.availableSizes.length > 8 ? ` (+${p.availableSizes.length - 8} more)` : ""}`
+      : "";
+
   return `### [${p.title}](${productUrl})
-${imgMarkdown}- **Category**: ${p.category} | **Price**: ${p.priceFormatted}${scriptText}${aestheticText}${meaningSnippet}
-- **Colors**: ${p.availableColors.slice(0, 5).join(", ") || "Standard"}
+${imgMarkdown}- **Category**: ${p.category} | **Price**: ${p.priceFormatted}${scriptText}${aestheticText}${meaningSnippet}${colorLine}${sizeLine}
 - **Product Link**: ${productUrl}
 - **🛒 Direct 1-Click Buy**: [Add to Cart & Checkout](${buyUrl})`;
 }
@@ -950,10 +968,17 @@ server.tool(
       const productUrl = attachUtm(p.url, "gift_advisor");
       const buyUrl = attachUtm(defaultVariant?.checkoutUrl || p.url, "gift_advisor");
       const imgMarkdown = p.featuredImage ? `[![${p.title}](${p.featuredImage})](${productUrl})\n` : "";
+      const optionsDisplay =
+        [
+          p.availableColors.length ? `Colors: ${p.availableColors.slice(0, 4).join(", ")}` : "",
+          p.availableSizes.length ? `${p.category === "Phone Cases" ? "Models" : "Sizes"}: ${p.availableSizes.slice(0, 5).join(", ")}` : ""
+        ]
+          .filter(Boolean)
+          .join(" | ") || "Standard";
       return `### Option ${idx + 1}: [${p.title}](${productUrl}) — **${p.priceFormatted}**
 ${imgMarkdown}- **Why It Makes A Great Gift**: ${rationale}
 - **Category**: ${p.category} | **Scripture**: ${p.scriptures.join(", ") || "Kingdom Faith"}
-- **Available Colors/Sizes**: ${p.availableColors.slice(0, 4).join(", ") || "Standard"}
+- **Available Options**: ${optionsDisplay}
 - **🛒 1-Click Checkout**: [Buy Now (${p.priceFormatted})](${buyUrl})`;
     }).join("\n\n---\n\n");
 
@@ -1053,7 +1078,7 @@ server.tool(
 
     if (category === "T-Shirts & Tops" || category === "All") {
       guide += `### 👕 Heavyweight Streetwear T-Shirts
-- **Fit Profile**: Unisex relaxed streetwear drape (including garment-dyed Comfort Colors 1717 100% ring-spun cotton ~6.1 oz blanks on core graphic tees).
+- **Fit Profile**: Unisex relaxed streetwear drape (including garment-dyed Comfort Colors 1717 ~6.1 oz and American Apparel 1301GD ~6.0 oz 100% ring-spun cotton blanks on core graphic and gym tees).
 - **Fit Advice**: True to size for a classic relaxed fit; size up one size for an oversized streetwear or gym pump-cover fit.
 - **Sizes Available**: S, M, L, XL, 2XL, 3XL, 4XL (varies by blank/style — check each listing).\n\n`;
     }

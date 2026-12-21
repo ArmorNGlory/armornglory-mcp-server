@@ -15,11 +15,31 @@ export async function sync() {
     fs.mkdirSync(dataDir, { recursive: true });
   }
 
-  const snapshot = await fetchLiveCatalog({
-    storeUrl: "https://armornglory.com",
-    includeCollectionMemberships: true,
-    onProgress: (msg) => console.log(msg)
-  });
+  let snapshot;
+  const maxAttempts = 4;
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    try {
+      snapshot = await fetchLiveCatalog({
+        storeUrl: "https://armornglory.com",
+        includeCollectionMemberships: true,
+        onProgress: (msg) => console.log(msg)
+      });
+      break;
+    } catch (err) {
+      const code = err?.cause?.code || err?.code || "";
+      const isTransient =
+        ["ENOTFOUND", "EAI_AGAIN", "ECONNRESET", "ETIMEDOUT", "ENETUNREACH"].includes(code) ||
+        err?.name === "TimeoutError" ||
+        err?.name === "AbortError" ||
+        /fetch failed|timeout|ENOTFOUND|EAI_AGAIN/i.test(String(err?.message || err));
+      if (!isTransient || attempt === maxAttempts) {
+        throw err;
+      }
+      const delayMs = attempt * 5000;
+      console.log(`[Sync] Transient network error (${code || err.message}); waiting ${delayMs / 1000}s before retry ${attempt + 1}/${maxAttempts}...`);
+      await new Promise((r) => setTimeout(r, delayMs));
+    }
+  }
 
   fs.writeFileSync(path.join(dataDir, "products.json"), JSON.stringify(snapshot.products, null, 2) + "\n", "utf-8");
   fs.writeFileSync(path.join(dataDir, "collections.json"), JSON.stringify(snapshot.collections, null, 2) + "\n", "utf-8");

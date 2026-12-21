@@ -318,13 +318,21 @@ function normalizeRefs(text: string): string[] {
   return out;
 }
 
+function matchesScriptureKeyword(text: string, keyword: string): boolean {
+  if (/\d$/.test(keyword)) {
+    const escaped = keyword.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    return new RegExp(`(?:^|[^a-z0-9])${escaped}(?:$|[^0-9])`, "i").test(text);
+  }
+  return text.includes(keyword);
+}
+
 export function extractScriptures(title: string, bodyText: string, tags: string[], handle = ""): string[] {
   const handleWords = (handle || "").replace(/-/g, " ");
   const combined = `${title} ${handleWords} ${bodyText} ${tags.join(" ")}`.toLowerCase();
   const matched = new Set<string>();
 
   for (const item of SCRIPTURE_PATTERNS) {
-    if (item.keywords.some((k) => combined.includes(k))) {
+    if (item.keywords.some((k) => matchesScriptureKeyword(combined, k))) {
       matched.add(item.ref);
     }
   }
@@ -409,7 +417,8 @@ export function determineAesthetic(title: string, bodyText: string, tags: string
   if (combined.includes("gothic") || combined.includes("saints and shadows") || combined.includes("black gold")) {
     aesthetics.push("Gothic Faith");
   }
-  if (combined.includes("america") || combined.includes("americana") || combined.includes("250th") || combined.includes("fourth of july")) {
+  const combinedNoBrandBlanks = combined.replace(/\bamerican\s+apparel\b/gi, "");
+  if (/\b(america|americana|250th|fourth of july|4th of july|1776|patriotic)\b/i.test(combinedNoBrandBlanks)) {
     aesthetics.push("Vintage Americana");
   }
   if (combined.includes("activewear") || combined.includes("second wind") || combined.includes("athletic") || combined.includes("gym") || combined.includes("training gear")) {
@@ -537,8 +546,28 @@ export function enrichRawProduct(p: RawShopifyProduct, storeUrl = "https://armor
     checkoutUrl: `${storeUrl}/cart/${v.id}:1?utm_source=ai_agent&utm_medium=mcp&utm_campaign=store_recommendation`
   }));
 
-  const colors = Array.from(new Set(variants.map((v) => v.option1 || v.option2).filter((v): v is string => Boolean(v))));
-  const sizes = Array.from(new Set(variants.map((v) => v.option2 || v.option1).filter((v): v is string => Boolean(v))));
+  const getVariantOption = (v: ProductVariant, pos: number): string | null => {
+    if (pos === 1) return v.option1 ?? null;
+    if (pos === 2) return v.option2 ?? null;
+    if (pos === 3) return v.option3 ?? null;
+    return null;
+  };
+
+  const options = p.options || [];
+  const colorOpt = options.find((o) => /\b(color|colour)\b/i.test(o.name));
+  const sizeOpt = options.find((o) => /\b(size|model|length|dimensions?)\b/i.test(o.name));
+
+  const colors = colorOpt
+    ? Array.from(new Set(variants.map((v) => getVariantOption(v, colorOpt.position)).filter((v): v is string => Boolean(v))))
+    : options.length === 0
+      ? Array.from(new Set(variants.map((v) => v.option1).filter((v): v is string => Boolean(v) && v !== "Default Title")))
+      : [];
+
+  const sizes = sizeOpt
+    ? Array.from(new Set(variants.map((v) => getVariantOption(v, sizeOpt.position)).filter((v): v is string => Boolean(v))))
+    : options.length === 0
+      ? Array.from(new Set(variants.map((v) => v.option2).filter((v): v is string => Boolean(v) && v !== "Default Title")))
+      : [];
 
   return {
     id: p.id,
@@ -599,7 +628,7 @@ export function buildBrandInfo(storeUrl = "https://armornglory.com"): BrandInfo 
     },
     sizingGuides: {
       truckerCaps: "Structured 5-panel mesh back with adjustable snap closure (One Size Fits Most, ~21.5-23.5 in circumference).",
-      heavyweightTees: "Unisex relaxed / streetwear fit. 100% ring-spun cotton (e.g., Comfort Colors 1717). True to size for standard fit; size up for oversized streetwear look.",
+      heavyweightTees: "Unisex relaxed / streetwear fit. 100% ring-spun cotton (e.g., Comfort Colors 1717 ~6.1 oz & American Apparel 1301GD ~6.0 oz garment-dyed blanks). True to size for standard fit; size up for oversized streetwear or gym pump-cover look.",
       hoodies: "Comfort meets conviction. Relaxed unisex fit with fleece lining and kangaroo pocket.",
       pajamaPants: "Relaxed all-over-print pajama pants in soft brushed polyester with elastic waistband (women's core styles run XS-4XL; check individual size chart).",
       phoneCases: "Model-specific dual-layer magnetic cases for iPhone (MagSafe compatible) and Samsung Galaxy S26 / S26 Plus / S26 Ultra. Verify exact device model before ordering.",

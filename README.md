@@ -7,7 +7,7 @@
 [![Glama Score](https://glama.ai/mcp/servers/ArmorNGlory/armornglory-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/ArmorNGlory/armornglory-mcp-server)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
-The official **Christian streetwear, Bible verse apparel & faith symbolism MCP server** from [ArmorNGlory.com](https://armornglory.com) for Claude, ChatGPT, Gemini, Cursor, Windsurf, VS Code, and Antigravity. Search **460+ live-synced products** (scripture 5-panel trucker hats, Comfort Colors heavyweight tees, fleece hoodies, tough magnetic iPhone MagSafe & Samsung Galaxy S26 phone cases, stainless steel water bottles, pajama loungewear, and wall art), explore the **Scripture & Christian Symbolism Concordance**, read **editorial church-style & milestone gift guides**, and generate **1-click Shopify checkout links**.
+The official **Christian streetwear, Bible verse apparel & faith symbolism MCP server** from [ArmorNGlory.com](https://armornglory.com) for Claude, ChatGPT, Gemini, Cursor, Windsurf, VS Code, and Antigravity. Search **495+ live-synced products** (scripture 5-panel trucker hats, Comfort Colors & garment-dyed heavyweight tees, fleece hoodies, EVA foam clogs, tough magnetic iPhone MagSafe & Samsung Galaxy S26 phone cases, stainless steel water bottles, pajama loungewear, and wall art), explore the **Scripture & Christian Symbolism Concordance**, read **editorial church-style & milestone gift guides**, and generate **1-click Shopify checkout links**.
 
 No API key. Runs locally. Free.
 
@@ -67,7 +67,7 @@ All tools are read-only (annotated `readOnlyHint: true`).
 
 | Tool | What it does |
 |---|---|
-| `search_armornglory_products` | Search 460+ live-synced items by keyword, Bible verse, category, aesthetic, occasion, color, size or price |
+| `search_armornglory_products` | Search 495+ live-synced items by keyword, Bible verse, category, aesthetic, occasion, color, size or price |
 | `explore_scripture_and_symbolism` | **Scripture & Symbolism Concordance:** theological context + matching designs by Bible verse, Christian mark (`33 AD`, `Armor of God`, `Holy Ground`), or life season (`anxiety`, `gym`, `baptism`, `grief`) |
 | `get_christian_style_and_gift_guide` | **Editorial Authority Guides:** *Anti-Beige Streetwear*, *What to Wear to Church*, *Baptism Gifts*, *Faith Gym Gear*, *MagSafe & Galaxy S26 Cases*, and *Materials & Care* |
 | `get_armornglory_product_details` | Full details: meaning behind the design, materials, fit, care, per-variant checkout links |

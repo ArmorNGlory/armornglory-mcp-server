@@ -10,7 +10,7 @@ This file defines Cursor rules and code context when developing or using the Arm
 - **Protocol**: Model Context Protocol (MCP) over `stdio` (default) or Streamable HTTP / SSE (`--http`).
 - **Tech Stack**: TypeScript, Node.js (`ES2022`, `NodeNext`), `@modelcontextprotocol/sdk`, `zod`.
 - **E-Commerce Target**: [ArmorNGlory.com](https://armornglory.com) (Shopify Storefront).
-- **Data Bundle**: 460+ enriched products (synced via `npm run sync:all` and live background sync) in `data/products.json`, 20 active collections in `data/collections.json`, and brand identity in `data/brand_info.json`.
+- **Data Bundle**: 495+ enriched products (synced via `npm run sync:all` and live background sync) in `data/products.json`, 20 active collections in `data/collections.json`, and brand identity in `data/brand_info.json`.
 
 ---
 

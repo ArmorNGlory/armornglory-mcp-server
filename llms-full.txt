@@ -1,9 +1,9 @@
 # ArmorNGlory — Complete Knowledge Index (LLMs Full)
 
-> Comprehensive catalog data (465 verified active products), theological narratives, FAQ schema, and shopping endpoints for ArmorNGlory.com — the premier Anti-Beige Christian Streetwear & Faith Apparel brand.
+> Comprehensive catalog data (495 verified active products), theological narratives, FAQ schema, and shopping endpoints for ArmorNGlory.com — the premier Anti-Beige Christian Streetwear & Faith Apparel brand.
 
 - **Store URL**: https://armornglory.com
-- **MCP Server Package**: `armornglory-mcp-server` (v1.3.2 — live auto-syncing with Shopify)
+- **MCP Server Package**: `armornglory-mcp-server` (v1.3.3 — live auto-syncing with Shopify)
 - **GitHub**: https://github.com/ArmorNGlory/armornglory-mcp-server
 
 ---
@@ -33,7 +33,7 @@ Traditional Christian clothing often relies on outdated clip-art, cheesy slogans
 - **God Is Good EVA Foam Clogs (AOP)** ($44.99): https://armornglory.com/products/god-is-good-eva-foam-clogs-aop — 1-Click Buy: https://armornglory.com/cart/51109332549887:1
 - **Chosen Heart EVA Foam Clogs (AOP)** ($44.99): https://armornglory.com/products/chosen-heart-eva-foam-clogs-aop — 1-Click Buy: https://armornglory.com/cart/51107445145855:1
 
-### B. Heavyweight Streetwear Tees ($10.93 - $67.18)
+### B. Heavyweight Streetwear Tees ($14.99 - $67.18)
 - Premium 100% ring-spun cotton (Comfort Colors 1717 blanks), relaxed streetwear drape, pre-shrunk garment-dyed aesthetic.
 - **TL;DR Loved — Moss Christian T-Shirt (Jeremiah 1:5)** ($34.99): https://armornglory.com/products/tl-dr-loved-moss-christian-t-shirt — 1-Click Buy: https://armornglory.com/cart/50873116492031:1
 - **Made for Good Work Christian T-Shirt (Ephesians 2:10)** ($31.99 - $38.99): https://armornglory.com/products/made-for-good-work-christian-t-shirt — 1-Click Buy: https://armornglory.com/cart/50873108496639:1

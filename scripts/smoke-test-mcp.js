@@ -67,6 +67,15 @@ check("Drinkware & Water Bottles category filter", /Drinkware & Water Bottles/i.
 const pjCat = await client.callTool({ name: "search_armornglory_products", arguments: { category: "Pajamas & Sleepwear", limit: 3 } });
 check("Pajamas & Sleepwear category filter", /Pajamas & Sleepwear/i.test(textOf(pjCat)));
 
+const gymColorSize = await client.callTool({ name: "search_armornglory_products", arguments: { query: "If God Is For Us", color: "Faded Black", size: "L", limit: 3 } });
+check(
+  "Size|Color clothing item matches color & size filters cleanly",
+  /If God Is For Us/i.test(textOf(gymColorSize)) && /Faded Black/i.test(textOf(gymColorSize)) && !/\*\*Colors\*\*:\s*S,\s*M,\s*L/.test(textOf(gymColorSize))
+);
+
+const activeCat = await client.callTool({ name: "search_armornglory_products", arguments: { category: "Activewear & Training", limit: 5 } });
+check("Activewear & Training category includes gym clothing & gear", /Gym|Activewear|Second Wind/i.test(textOf(activeCat)));
+
 const s26 = await client.callTool({ name: "search_armornglory_products", arguments: { query: "Samsung Galaxy S26 phone case" } });
 check("Samsung Galaxy S26 case search", /Samsung Galaxy S26/i.test(textOf(s26)));
 
