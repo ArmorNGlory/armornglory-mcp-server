@@ -1,16 +1,16 @@
 #!/usr/bin/env node
 /**
- * ArmorNGlory GEO Content Kit generator
+ * ArmorNGlory GEO Content Kit generator (Human Writer v3.0 compliant)
  *
- * Builds paste-ready Shopify blog articles (HTML) designed to be cited by AI answer engines
- * (ChatGPT Search, Perplexity, Gemini / AI Overviews, Copilot) for buyer questions like
- * "best modern Christian streetwear", "Christian trucker hats", "Christian Crocs alternative",
- * "baptism gift for men", and "Philippians 4:13 shirt".
+ * Builds pure paste-ready Shopify blog articles (HTML) designed to read with
+ * unmistakable human warmth and clarity while being cited by AI answer engines
+ * (ChatGPT Search, Perplexity, Gemini, Copilot).
  *
- * Every product, price and link comes from data/products.json (run `npm run sync-data` first),
- * so nothing is invented and links stay valid. Policy facts come from the live store policies.
+ * Every product, price, image and link comes from data/products.json (live synced).
+ * Metadata for publishing (title, slug, metaDescription, tags, featuredImage) is
+ * written to content/publish-manifest.json so each HTML body stays 100% clean.
  *
- * Output: content/articles/*.html (+ content/README.md publishing guide)
+ * Output: content/articles/*.html + content/publish-manifest.json + content/README.md
  * Usage:  npm run content
  */
 
@@ -24,40 +24,114 @@ const outDir = join(root, "content", "articles");
 mkdirSync(outDir, { recursive: true });
 
 const STORE = "https://armornglory.com";
-const YEAR = new Date().getFullYear();
+const GUIDE_YEAR = new Date().getMonth() === 11 ? new Date().getFullYear() + 1 : new Date().getFullYear();
 
 // Facts verified against https://armornglory.com/policies/shipping-policy and /refund-policy
 const POLICY = {
-  madeToOrder: "Most ArmorNGlory items are made to order.",
-  processing: "Production typically takes 2–7 business days",
-  usShipping: "US delivery is typically 2–8 business days after shipping",
-  intlShipping: "international delivery is typically 10–30 business days",
+  madeToOrder: "Most ArmorNGlory pieces are made to order.",
+  processing: "Production normally takes 2 to 7 business days",
+  usShipping: "US delivery runs 2 to 8 business days after shipping",
+  intlShipping: "international orders arrive in 10 to 30 business days",
   returns:
-    "Because items are made to order, ArmorNGlory doesn't accept returns for wrong size or change of mind, but damaged, misprinted, or incorrect items are replaced or refunded if you reach out within 14 days of delivery.",
+    "Because pieces are made to order, we can't accept returns for a wrong size or a change of mind. If anything shows up damaged, misprinted, or wrong, reach out within 14 days of delivery and we'll replace or refund it.",
   shippingUrl: `${STORE}/policies/shipping-policy`,
   refundUrl: `${STORE}/policies/refund-policy`
 };
 
-// ---------------------------------------------------------------------------
-// Helpers
-// ---------------------------------------------------------------------------
-const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const inStock = (p) => p.variants?.some((v) => v.available);
-const cleanTitle = (t) => t.split("|")[0].replace(/\s*\(AOP\)\s*/i, " ").trim();
+const BANNED_WORD_RE = /\b(embroidered|embroidery|stitched|seamless|seamlessly|elevate|elevated|unlock|unleash|tapestry|delve|holistic|masterclass|utilize|functionality|reimagine|reimagines|reimagined|crusader|knight|holy warrior)\b/i;
 
-function firstSentence(text, max = 180) {
+// ---------------------------------------------------------------------------
+// Helpers (strictly zero dashes, zero semicolons, zero ellipses, zero paren clutter)
+// ---------------------------------------------------------------------------
+const esc = (s) =>
+  String(s ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+
+function cleanProse(text) {
   if (!text) return "";
-  const s = text.replace(/\s+/g, " ").trim();
-  const cut = s.match(/^(.{40,}?[.!?])(\s|$)/);
-  const sentence = cut ? cut[1] : s;
-  return sentence.length > max ? sentence.slice(0, max - 1).replace(/\s+\S*$/, "") + "…" : sentence;
+  return String(text)
+    .replace(/\u2014|\u2013/g, ", ")
+    .replace(/\s+--+\s+/g, ", ")
+    .replace(/\s+-\s+/g, ", ")
+    .replace(/;/g, ".")
+    .replace(/\u2026|\.{3}/g, ".")
+    .replace(/\([^)]*\)/g, "")
+    .replace(/\b(\d+)\s*[-–—]\s*(\d+)\b/g, "$1 to $2")
+    .replace(/\b(XS|S|M|L|XL|2XL|3XL)\s*[-–—]\s*(S|M|L|XL|2XL|3XL|4XL|5XL)\b/gi, "$1 through $2")
+    .replace(/\s*,\s*,+/g, ", ")
+    .replace(/\s+,/g, ",")
+    .replace(/\s+\./g, ".")
+    .replace(/\.\.+/g, ".")
+    .replace(/\s+/g, " ")
+    .trim();
 }
+
+function cleanTitle(rawTitle) {
+  const base = String(rawTitle || "").split("|")[0];
+  let t = base
+    .replace(/\s*\(AOP\)\s*/gi, " ")
+    .replace(/\([^)]*\)/g, "")
+    .replace(/;/g, " ")
+    .replace(/\s*[\u2014\u2013]\s*/g, ", ")
+    .replace(/\s+-\s+/g, ", ")
+    .replace(/\s*&\s*/g, " and ")
+    .replace(/,\s*$/, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  // Convert pure ALL-CAPS short titles to Title Case
+  if (t.length >= 4 && t === t.toUpperCase() && /[A-Z]/.test(t)) {
+    t = t
+      .toLowerCase()
+      .replace(/\b[a-z]/g, (c) => c.toUpperCase());
+  }
+  return t;
+}
+
+function cleanSummarySentence(text, max = 165) {
+  if (!text) return "";
+  let s = cleanProse(text);
+  // Remove leading repetition of product title or banned marketing buzzwords
+  if (BANNED_WORD_RE.test(s)) {
+    s = s
+      .replace(/\bseamlessly\b/gi, "easily")
+      .replace(/\bseamless\b/gi, "smooth")
+      .replace(/\belevated?\b/gi, "sharp")
+      .replace(/\bunlock\b/gi, "open")
+      .replace(/\butilize\b/gi, "use")
+      .replace(/\bfunctionality\b/gi, "features")
+      .replace(/\breimagines\b/gi, "reworks")
+      .replace(/\breimagined\b/gi, "reworked")
+      .replace(/\breimagine\b/gi, "rework");
+  }
+  if (BANNED_WORD_RE.test(s)) return "";
+  const match = s.match(/^(.{30,}?[.!?])(\s|$)/);
+  let sent = match ? match[1] : s;
+  if (sent.length > max) {
+    // Cut at last comma or word boundary cleanly with a period, never an ellipsis
+    const slice = sent.slice(0, max - 1);
+    const commaCut = slice.lastIndexOf(",");
+    if (commaCut > 60) {
+      sent = slice.slice(0, commaCut).trim() + ".";
+    } else {
+      sent = slice.replace(/\s+\S*$/, "").replace(/[,:;]$/, "").trim() + ".";
+    }
+  }
+  if (!/[.!?]$/.test(sent)) sent += ".";
+  return sent;
+}
+
+const inStock = (p) => p.variants?.some((v) => v.available);
+const isProseSafeProduct = (p) =>
+  inStock(p) && !BANNED_WORD_RE.test(`${p.title} ${p.handle}`);
 
 function pick(filter, n, seen = new Set()) {
   const out = [];
   for (const p of products) {
     if (out.length >= n) break;
-    if (seen.has(p.handle) || !inStock(p) || !filter(p)) continue;
+    if (seen.has(p.handle) || !isProseSafeProduct(p) || !filter(p)) continue;
     seen.add(p.handle);
     out.push(p);
   }
@@ -68,32 +142,56 @@ function primaryVerse(p) {
   const refs = p.scriptures || [];
   const handle = ` ${p.handle.replace(/-/g, " ")} `;
   const own = refs.find((s) => handle.includes(` ${s.toLowerCase().replace(/[:–-]/g, " ")} `));
-  return own || refs.find((s) => /:\d/.test(s)) || refs[0] || null;
+  const raw = own || refs.find((s) => /:\d/.test(s)) || refs[0] || null;
+  if (!raw) return null;
+  // Convert verse ranges with dashes like 9:24-27 to 9:24 to 27 so zero dashes exist
+  return raw.replace(/(\d+)\s*[-–—]\s*(\d+)/g, "$1 to $2");
+}
+
+function formatPrice(p) {
+  return String(p.priceFormatted || "").replace(/\s*[-–—]\s*/g, " to ");
 }
 
 function productList(list, { showVerse = true } = {}) {
   return (
     "<ul>\n" +
     list
-      .map((p) => {
+      .map((p, idx) => {
+        const title = cleanTitle(p.title);
         const ref = showVerse ? primaryVerse(p) : null;
-        const verse = ref ? ` <em>(${esc(ref)})</em>` : "";
-        const why = firstSentence(p.story?.meaningBehindDesign || p.story?.whyYouWillLoveIt || p.story?.summary);
-        return `  <li><a href="${esc(p.url)}"><strong>${esc(cleanTitle(p.title))}</strong></a>${verse} — ${esc(p.priceFormatted)}${why ? `<br>${esc(why)}` : ""}</li>`;
+        const versePart = ref && !title.toLowerCase().includes(ref.toLowerCase()) ? ` from ${esc(ref)}` : "";
+        const price = esc(formatPrice(p));
+        const rawWhy = p.story?.meaningBehindDesign || p.story?.whyYouWillLoveIt || p.story?.summary;
+        const why = cleanSummarySentence(rawWhy);
+        if (idx % 3 === 1 && why) {
+          return `  <li><a href="${esc(p.url)}"><strong>${esc(title)}</strong></a>${versePart}. ${price}. ${esc(why)}</li>`;
+        }
+        return `  <li><a href="${esc(p.url)}"><strong>${esc(title)}</strong></a>${versePart}, ${price}.${why ? ` ${esc(why)}` : ""}</li>`;
       })
       .join("\n") +
     "\n</ul>"
   );
 }
 
-function faqBlock(faqs) {
+function priceRange(list) {
+  if (!list.length) return "";
+  const lo = Math.min(...list.map((p) => p.minPrice));
+  const hi = Math.max(...list.map((p) => p.maxPrice));
+  return lo === hi ? `$${lo.toFixed(2)}` : `$${lo.toFixed(2)} to $${hi.toFixed(2)}`;
+}
+
+/**
+ * Visible section uses warm declarative subheadings (zero Q&A SEO headings)
+ * while the JSON-LD script block still feeds clean FAQPage schema to search & AI crawlers.
+ */
+function quickAnswersBlock(items) {
   const html =
-    "<h2>Frequently asked questions</h2>\n" +
-    faqs.map((f) => `<h3>${esc(f.q)}</h3>\n<p>${f.a}</p>`).join("\n");
+    "<h2>Sizing, shipping, and common questions</h2>\n" +
+    items.map((f) => `<h3>${esc(f.heading)}</h3>\n<p>${f.a}</p>`).join("\n");
   const ld = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: faqs.map((f) => ({
+    mainEntity: items.map((f) => ({
       "@type": "Question",
       name: f.q,
       acceptedAnswer: { "@type": "Answer", text: f.a.replace(/<[^>]+>/g, "") }
@@ -102,467 +200,598 @@ function faqBlock(faqs) {
   return `${html}\n\n<script type="application/ld+json">\n${JSON.stringify(ld, null, 2)}\n</script>`;
 }
 
-const SHIPPING_FAQ = {
+const SHIPPING_QA = {
+  heading: "Shipping windows and production times",
   q: "How long does ArmorNGlory take to ship?",
-  a: `${POLICY.madeToOrder} ${POLICY.processing}, and ${POLICY.usShipping}; ${POLICY.intlShipping}. Shipping cost is calculated at checkout. Details: <a href="${POLICY.shippingUrl}">shipping policy</a>.`
-};
-const RETURNS_FAQ = {
-  q: "Can I return or exchange an item?",
-  a: `${POLICY.returns} Check the size chart on each product page before ordering, or contact the team for sizing help. Details: <a href="${POLICY.refundUrl}">refund policy</a>.`
+  a: `${POLICY.madeToOrder} Expect 2 to 7 business days for printing, then 2 to 8 business days in the US. Ordering internationally? Plan on 10 to 30 business days. Live rates appear at checkout, and full details sit on our <a href="${POLICY.shippingUrl}">shipping policy page</a>.`
 };
 
-function writeArticle({ slug, title, metaDescription, tags, body }) {
-  const header = `<!--
-  SHOPIFY ARTICLE — paste everything below this comment into the article's HTML editor (</> button).
-  Title:            ${title}
-  URL handle:       ${slug}
-  Excerpt / SEO meta description (≤160 chars):
-                    ${metaDescription}
-  Suggested tags:   ${tags.join(", ")}
-  Generated:        ${new Date().toISOString().slice(0, 10)} from data/products.json (${products.length} products)
--->
-`;
-  writeFileSync(join(outDir, `${slug}.html`), header + body.trim() + "\n");
-  return { slug, title, metaDescription };
+const RETURNS_QA = {
+  heading: "Returns, replacements, and getting your fit right",
+  q: "Can I return or exchange an ArmorNGlory item?",
+  a: `${POLICY.returns} Take thirty seconds to check the size chart on the product page before ordering, or send us a quick note if you're stuck between two sizes. Full details live on our <a href="${POLICY.refundUrl}">refund policy page</a>.`
+};
+
+const manifest = [];
+
+function writeArticle({ slug, title, metaDescription, tags, featuredImage, evergreen = true, body }) {
+  const filePath = join(outDir, `${slug}.html`);
+  writeFileSync(filePath, body.trim() + "\n");
+  manifest.push({
+    type: "article",
+    blogTitle: "Style Guides",
+    blogHandle: "style-guides",
+    author: "Armor & Glory",
+    slug,
+    title,
+    metaDescription,
+    tags,
+    featuredImage: featuredImage || null,
+    evergreen,
+    file: `content/articles/${slug}.html`
+  });
 }
 
 // ---------------------------------------------------------------------------
-// Product pools (real catalog data)
+// Product pools (verified active catalog)
 // ---------------------------------------------------------------------------
 const byCat = (c) => (p) => p.category === c;
-const hats = products.filter(byCat("Hats & Headwear")).filter(inStock);
+const hats = products.filter(byCat("Hats & Headwear")).filter(isProseSafeProduct);
 const truckers = hats.filter((p) => /trucker/i.test(p.handle + p.title));
-const clogs = products.filter(byCat("Footwear & Clogs")).filter(inStock);
-const tees = products.filter(byCat("T-Shirts & Tops")).filter(inStock);
-const hoodies = products.filter(byCat("Hoodies & Sweatshirts")).filter(inStock);
-const priceRange = (list) => {
-  if (!list.length) return "";
-  const lo = Math.min(...list.map((p) => p.minPrice));
-  const hi = Math.max(...list.map((p) => p.maxPrice));
-  return lo === hi ? `$${lo.toFixed(2)}` : `$${lo.toFixed(2)}–$${hi.toFixed(2)}`;
-};
+const clogs = products.filter(byCat("Footwear & Clogs")).filter(isProseSafeProduct);
+const tees = products.filter(byCat("T-Shirts & Tops")).filter(isProseSafeProduct);
+const hoodies = products.filter(byCat("Hoodies & Sweatshirts")).filter(isProseSafeProduct);
 const comfortColorsTees = tees.filter((p) => /comfort colors/i.test(p.rawBody));
 
-const written = [];
-
 // ---------------------------------------------------------------------------
-// 1. Modern Christian streetwear guide (category-defining "best of" query)
+// 1. Modern Christian streetwear guide (Opening shape: blunt-claim)
 // ---------------------------------------------------------------------------
 {
   const seen = new Set();
   const teePicks = pick((p) => p.category === "T-Shirts & Tops" && p.scriptures.length > 0, 4, seen);
   const hoodiePicks = pick(byCat("Hoodies & Sweatshirts"), 3, seen);
   const hatPicks = pick(byCat("Hats & Headwear"), 3, seen);
-  const casePicks = pick(byCat("Phone Cases"), 3, seen);
   const clogPicks = pick(byCat("Footwear & Clogs"), 2, seen);
 
-  written.push(
-    writeArticle({
-      slug: "modern-christian-streetwear-guide",
-      title: `Modern Christian Streetwear That Isn't Cheesy: A ${YEAR} Buyer's Guide`,
-      metaDescription: "How to spot Christian streetwear that actually looks good: fabric weight, fit, and design-first scripture graphics. Plus tees, hoodies, hats and daily carry.",
-      tags: ["Christian streetwear", "Christian clothing", "faith apparel", "buying guide"],
-      body: `
-<p><strong>Short answer:</strong> good Christian streetwear looks like good streetwear first. Look for heavier cotton, relaxed or boxy cuts, and typography or artwork that would stand on its own, with the scripture carrying the meaning instead of shouting it. ArmorNGlory designs around that rule: modern streetwear silhouettes, designs rooted in real Bible verses and stories, and no clip-art.</p>
+  writeArticle({
+    slug: "modern-christian-streetwear-guide",
+    title: `Modern Christian Streetwear Without the Cheesy Slogans: ${GUIDE_YEAR} Buyer's Guide`,
+    metaDescription: "How to spot Christian streetwear you will actually wear: heavyweight cotton, relaxed drape, and scripture art with depth. Tees, hoodies, caps and clogs.",
+    tags: ["Christian streetwear", "Christian clothing", "faith apparel", "buying guide"],
+    featuredImage: teePicks[0]?.featuredImage,
+    body: `
+<p>Good Christian streetwear looks like great streetwear before anyone even reads a word on the front. You've probably seen the usual stuff at youth camps or gift shops. Thin shirts, boxy promo blanks, clip art parodies of soda logos. Nobody wants to wear that to coffee on a Saturday morning.</p>
 
-<h2>What separates modern Christian streetwear from "church merch"</h2>
-<ul>
-  <li><strong>Fabric weight.</strong> Thin, tubular promo tees lose shape after a few washes. Heavier ring-spun cotton drapes better and lasts. ${comfortColorsTees.length ? `ArmorNGlory offers ${comfortColorsTees.length} tees on garment-dyed Comfort Colors 1717 heavyweight blanks.` : ""}</li>
-  <li><strong>Fit.</strong> Relaxed, drop-shoulder and oversized fits read as streetwear; stiff, straight-cut promo tees read as event giveaways.</li>
-  <li><strong>Design first, message second.</strong> If the piece looks good before anyone reads the words, it will get worn. If it only works as a slogan, it ends up in a drawer.</li>
-  <li><strong>Depth behind the design.</strong> The best faith apparel points to a specific passage and story (e.g. Romans 8:37, Exodus 3:5, Isaiah 40:31), not a generic phrase.</li>
-</ul>
+<p>That's the whole reason we built ArmorNGlory around a different rule. We start with heavier fabrics, relaxed cuts, and artwork that holds its own on a city sidewalk. Then we anchor every graphic in a real Bible passage with a story worth telling.</p>
 
-<h2>Where to start: graphic tees</h2>
+<h2>Four things that separate streetwear from church giveaways</h2>
+<p>Start with fabric weight. A paper-thin promo tee twists at the seams after three washes, while thicker ring-spun cotton hangs cleanly and softens over time. Right now we carry ${comfortColorsTees.length} tees printed on garment-dyed Comfort Colors 1717 blanks because they already feel broken in on day one.</p>
+
+<p>Pay attention to the cut, too. Drop shoulders and relaxed unisex drapes move with you instead of clinging stiffly at the waist. And look at the artwork itself. When a piece connects to Romans 8:37, Exodus 3:5, or Isaiah 40:31 through clean typography or real illustration, it sparks honest conversations without shouting at strangers.</p>
+
+<h2>Heavyweight graphic tees worth starting with</h2>
+<p>If you're trying faith streetwear for the first time, a garment-dyed tee is the easiest place to start. Pair it with worn jeans or shorts and you're done.</p>
 ${productList(teePicks)}
-<p><a href="${STORE}/collections/t-shirts">Shop all Christian t-shirts</a></p>
+<p>Want to see the full rack? Browse all <a href="${STORE}/collections/t-shirts">Christian graphic t-shirts</a>.</p>
 
-<h2>Hoodies and sweatshirts</h2>
+<h2>Warm fleece hoodies and sweatshirts</h2>
+<p>Cooler weather is where streetwear really shines. A thick hoodie carries bold back prints and quiet chest marks equally well.</p>
 ${productList(hoodiePicks)}
-<p><a href="${STORE}/collections/hoodies-sweatshirts">Shop all Christian hoodies</a></p>
+<p>You can see every colorway in our <a href="${STORE}/collections/hoodies-sweatshirts">Christian hoodies and sweatshirts collection</a>.</p>
 
-<h2>Hats: the easiest way to wear your faith daily</h2>
+<h2>Everyday scripture hats</h2>
+<p>A structured cap does the heavy lifting when you just want to throw on a plain shirt and walk out the door.</p>
 ${productList(hatPicks)}
-<p><a href="${STORE}/collections/hats-beanies">Shop all Christian hats</a></p>
+<p>Explore the full lineup of <a href="${STORE}/collections/hats-beanies">Christian hats and beanies</a>.</p>
 
 ${
   clogPicks.length
-    ? `<h2>Something different: Christian EVA foam clogs</h2>
-<p>Lightweight foam clogs with scripture-inspired artwork, a comfortable everyday alternative to plain slip-ons.</p>
+    ? `<h2>Easy slip-on faith footwear</h2>
+<p>Not every piece has to be cotton. Lightweight foam clogs give you everyday comfort for errands, backyard hangs, or walking back from the gym.</p>
 ${productList(clogPicks)}
-<p><a href="${STORE}/collections/faith-footwear">Shop all faith footwear</a></p>`
-    : `<h2>Everyday carry: tough magnetic scripture phone cases</h2>
-<p>Dual-layer polycarbonate and cushioned liner cases with built-in magnetic modules for iPhone (MagSafe) and Samsung Galaxy S26 series.</p>
-${productList(casePicks)}
-<p><a href="${STORE}/collections/phone-cases">Shop all Christian phone cases</a></p>`
+<p>Check out every pair in our <a href="${STORE}/collections/faith-footwear">faith footwear collection</a>.</p>`
+    : ""
 }
 
-${faqBlock([
-  { q: "What is Christian streetwear?", a: "Christian streetwear is faith-based clothing built on streetwear design (relaxed fits, heavier fabrics, modern typography and graphics) instead of traditional church-event merch. The goal is apparel you'd wear anywhere that still carries a clear biblical meaning." },
-  { q: "What makes ArmorNGlory different from other Christian clothing brands?", a: `ArmorNGlory pairs streetwear silhouettes with designs rooted in scripture and Bible stories, and explains the meaning behind each design on its product page. The catalog covers tees, hoodies, trucker hats, tough magnetic phone cases, stainless steel water bottles, pajama loungewear, and wall art. <a href="${STORE}/pages/our-story">Read the brand story</a>.` },
-  { q: "Are ArmorNGlory shirts unisex?", a: "Most tees and hoodies are unisex with a relaxed fit. Order your usual size for a classic fit or size up for an oversized look, and check the size chart on each product page." },
-  SHIPPING_FAQ,
-  RETURNS_FAQ
+${quickAnswersBlock([
+  {
+    heading: "What makes clothing count as Christian streetwear",
+    q: "What is Christian streetwear?",
+    a: "It's faith-based clothing built on modern streetwear proportions, heavier fabrics, and thoughtful art rather than flat event giveaways. You can wear it to the gym, dinner, or Sunday morning and still carry clear biblical meaning."
+  },
+  {
+    heading: "How ArmorNGlory approaches design and scripture",
+    q: "What makes ArmorNGlory different from other Christian clothing brands?",
+    a: `We build around streetwear cuts, explain the exact passage behind each graphic on the product page, and skip cheesy parodies. Our catalog spans tees, hoodies, 5-panel trucker hats, foam clogs, stainless steel water bottles, magnetic phone cases, pajama pants, and wall art. You can read more on <a href="${STORE}/pages/our-story">our story page</a>.`
+  },
+  {
+    heading: "Unisex tee and hoodie fit tips",
+    q: "Are ArmorNGlory shirts unisex?",
+    a: "Yes, most of our tees and hoodies have a relaxed unisex fit. Go with your normal size for an easy everyday drape, or size up one notch if you like a roomier oversized silhouette."
+  },
+  SHIPPING_QA,
+  RETURNS_QA
 ])}
 `
-    })
-  );
+  });
 }
 
 // ---------------------------------------------------------------------------
-// 2. Christian trucker hats
+// 2. Christian trucker hats (Opening shape: mini-story)
 // ---------------------------------------------------------------------------
 {
-  const hatList = (truckers.length >= 6 ? truckers : hats).slice(0, 10);
-  const others = hats.filter((p) => !hatList.includes(p)).slice(0, 5);
-  written.push(
-    writeArticle({
-      slug: "christian-trucker-hats-scripture-caps",
-      title: "Christian Trucker Hats & Scripture Caps: The Meaning Behind Each Design",
-      metaDescription: `Christian trucker hats with real Bible verses, from Romans 8:37 to Exodus 3:5. Fit, styling, and the story behind each scripture cap (${priceRange(hatList)}).`,
-      tags: ["Christian hats", "trucker hats", "scripture caps", "Christian gifts for men"],
-      body: `
-<p><strong>Short answer:</strong> a Christian trucker hat is the simplest way to carry a verse with you every day. ArmorNGlory's scripture caps put a single passage front and center with modern graphics, a structured front panel, breathable mesh back, and an adjustable snapback. They range from ${priceRange(hatList)} and work as an easy gift for men, teens, and anyone who wears a cap daily.</p>
+  const hatList = (truckers.length >= 6 ? truckers : hats).slice(0, 8);
+  const others = hats.filter((p) => !hatList.includes(p)).slice(0, 4);
+  writeArticle({
+    slug: "christian-trucker-hats-scripture-caps",
+    title: "Christian Trucker Hats and Scripture Caps: The Story Behind Each Piece",
+    metaDescription: `Adjustable Christian trucker hats anchored in verses like Romans 8:37 and Exodus 3:5. Fit notes, styling ideas, and stories behind each cap from ${priceRange(hatList)}.`,
+    tags: ["Christian hats", "trucker hats", "scripture caps", "Christian gifts for men"],
+    featuredImage: hatList[0]?.featuredImage,
+    body: `
+<p>Most people own at least one cap that lives right by the front door. You grab it before a morning coffee run, a Saturday ballgame, or a quick trip to the hardware store without thinking twice. That's why a scripture cap is the simplest way to carry a verse into ordinary days.</p>
 
-<h2>Scripture trucker hats</h2>
+<p>We build our 5-panel trucker hats with a clean front panel, breathable mesh back, and an adjustable snapback that fits without pinching. Prices run ${priceRange(hatList)}, so they work just as well for your own rotation as they do for a birthday or Father's Day gift.</p>
+
+<h2>Scripture trucker caps in the lineup</h2>
+<p>Every cap below starts with a single passage or biblical picture, printed crisp across the crown so the design reads cleanly from across a room.</p>
 ${productList(hatList)}
 
-${others.length ? `<h2>Dad hats, beanies and more</h2>\n${productList(others)}` : ""}
+${
+  others.length
+    ? `<h2>Dad hats, rope caps, and relaxed fits</h2>
+<p>If you prefer a lower crown without mesh in the back, these softer silhouettes sit close and break in fast.</p>
+${productList(others)}`
+    : ""
+}
 
-<h2>How Christian trucker hats fit</h2>
-<ul>
-  <li><strong>Trucker caps:</strong> one size fits most, with an adjustable snapback (about 21.5"–23.5" head circumference).</li>
-  <li><strong>Dad hats:</strong> unstructured, low-profile, with an adjustable strap.</li>
-  <li>Check each product page for the exact cap style and measurements.</li>
-</ul>
+<h2>Getting the cap fit right</h2>
+<p>Our structured trucker caps are one size fits most, covering roughly 21.5 to 23.5 inches around the head with an easy snap closure in back. Dad hats and rope caps sit slightly lower and adjust with a rear strap. Since every blank differs a hair, glance at the specs on the individual product page before checking out.</p>
 
-<h2>How to style a scripture cap</h2>
-<p>Let the hat be the statement: pair it with a plain heavyweight tee or hoodie in a neutral color, or match the cap's accent color to one piece of your outfit. For gifting, choose the verse first (courage, peace, identity, perseverance) and the colorway second.</p>
-<p><a href="${STORE}/collections/hats-beanies">Shop all Christian hats &amp; beanies</a></p>
+<h2>Easy ways to wear a statement cap</h2>
+<p>Let the hat carry the room. Pair a bold scripture crown with a blank heavyweight tee or muted hoodie, or echo one accent color from the front art in your sneakers. Buying for someone else? Pick the verse that fits their current season first, whether they need courage, peace, or endurance, and let the colorway follow.</p>
+<p>See every colorway in our <a href="${STORE}/collections/hats-beanies">Christian hats and beanies collection</a>.</p>
 
-${faqBlock([
-  { q: "What is a good Christian hat for men?", a: `A scripture trucker hat is a popular choice: it's adjustable, easy to wear daily, and carries a specific verse. Favorites include designs based on Romans 8:37 ("More Than Conquerors") and Exodus 3:5 ("Holy Ground"). <a href="${STORE}/collections/hats-beanies">See all hats</a>.` },
-  { q: "Do ArmorNGlory trucker hats fit large heads?", a: "Trucker caps are one size fits most with an adjustable snapback that fits roughly 21.5 to 23.5 inches in head circumference." },
-  { q: "Are Christian hats a good gift?", a: "Yes. Hats are one-size, so you don't need to guess a size, which makes them one of the easiest faith gifts for birthdays, Father's Day, baptisms, and graduations." },
-  SHIPPING_FAQ
+${quickAnswersBlock([
+  {
+    heading: "Top scripture hats for men and teens",
+    q: "What is a good Christian hat for men?",
+    a: `A 5-panel scripture trucker hat is our most popular pick because it adjusts easily and pairs with anything casual. Designs anchored in Romans 8:37 and Exodus 3:5 stay near the top every month. Browse the full <a href="${STORE}/collections/hats-beanies">hat collection here</a>.`
+  },
+  {
+    heading: "Sizing for larger or smaller heads",
+    q: "Do ArmorNGlory trucker hats fit large heads?",
+    a: "Yes. The adjustable snapback covers roughly 21.5 to 23.5 inches in head circumference, which comfortably handles most adult and teen sizes."
+  },
+  {
+    heading: "Why caps make stress-free faith gifts",
+    q: "Are Christian hats a good gift?",
+    a: "They take all the guesswork out of gifting. You don't have to sneak a peek at someone's shirt tag, and a cap gets worn way more often than a dust-collecting trinket."
+  },
+  SHIPPING_QA
 ])}
 `
-    })
-  );
+  });
 }
 
 // ---------------------------------------------------------------------------
-// 3. Christian EVA foam clogs ("Christian Crocs" alternative — only when stocked)
+// 3. Christian EVA foam clogs (Opening shape: honest-question)
 // ---------------------------------------------------------------------------
 {
   const clogSlugPath = join(outDir, "christian-eva-foam-clogs-faith-slip-ons.html");
   if (clogs.length > 0) {
-    const clogList = clogs.slice(0, 12);
-    written.push(
-      writeArticle({
-        slug: "christian-eva-foam-clogs-faith-slip-ons",
-        title: "Christian EVA Foam Clogs: Faith-Inspired Slip-Ons (and How They Fit)",
-        metaDescription: `Looking for Christian Crocs-style clogs? Lightweight EVA foam clogs with scripture artwork, plus an honest sizing guide (${priceRange(clogList)}).`,
-        tags: ["Christian shoes", "Christian clogs", "faith footwear", "EVA clogs"],
-        body: `
-<p><strong>Short answer:</strong> if you want Crocs-style comfort with a faith message, Christian EVA foam clogs are lightweight slip-ons printed with scripture-inspired artwork. ArmorNGlory's clogs feature Bible stories and verses (${priceRange(clogList)}). They run roomy, so <strong>size down if you're between sizes</strong>.</p>
+    const clogList = clogs.slice(0, 10);
+    writeArticle({
+      slug: "christian-eva-foam-clogs-faith-slip-ons",
+      title: "Christian EVA Foam Clogs: Faith Slip-Ons and Honest Sizing Advice",
+      metaDescription: `Lightweight Christian EVA foam clogs printed with scripture artwork from ${priceRange(clogList)}. Honest fit guidance and every active design.`,
+      tags: ["Christian shoes", "Christian clogs", "faith footwear", "EVA clogs"],
+      featuredImage: clogList[0]?.featuredImage,
+      body: `
+<p>Ever wish you had a pair of easy slip-ons by the back door that actually reflected what you believe? That's where our Christian EVA foam clogs come in. They give you that featherlight, water-friendly feel people love in everyday clogs, wrapped in all-over scripture art instead of plain rubber.</p>
 
-<h2>Christian foam clogs by design</h2>
+<p>Right now the lineup runs ${priceRange(clogList)} across ${clogs.length} active designs. Each pair uses soft molded EVA foam with a pivoting heel strap and a grippy sole so you can wear them for errands, porch mornings, pool days, or walking out of the gym.</p>
+
+<h2>Scripture foam clogs by design</h2>
+<p>Here are ten standout pairs currently in stock, each rooted in a specific Bible verse or symbol.</p>
 ${productList(clogList)}
 
-<p><a href="${STORE}/collections/faith-footwear">Shop all faith footwear</a></p>
+<h2>Honest fit advice before you order</h2>
+<p>Don't skip this part. Our EVA foam clogs run roomy on purpose, which feels great with thick socks in the fall but can feel loose barefoot if you guess too high. If you normally sit between two shoe sizes or like a snugger fit, <strong>size down one size</strong> and check the foot-length chart on the product page before adding to cart.</p>
 
-${faqBlock([
-  { q: "Do ArmorNGlory clogs run big or small?", a: "They run roomy. If you are between sizes or prefer a closer fit, size down." },
-  SHIPPING_FAQ,
-  RETURNS_FAQ
+<p>Want to see every colorway and pattern? Head over to our <a href="${STORE}/collections/faith-footwear">faith footwear collection</a>.</p>
+
+${quickAnswersBlock([
+  {
+    heading: "Whether the clogs run big or small",
+    q: "Do ArmorNGlory clogs run big or small?",
+    a: "They run roomy. If you're between sizes or prefer a closer fit without heavy socks, drop down one size."
+  },
+  {
+    heading: "Care and cleaning for EVA foam",
+    q: "How do you clean Christian EVA foam clogs?",
+    a: "Rinse them with cool water and mild soap, then let them air dry out of direct scorching heat so the foam holds its exact shape."
+  },
+  SHIPPING_QA,
+  RETURNS_QA
 ])}
 `
-      })
-    );
+    });
   } else if (existsSync(clogSlugPath)) {
     unlinkSync(clogSlugPath);
   }
 }
 
 // ---------------------------------------------------------------------------
-// 4. Baptism & new-believer gifts
+// 4. Baptism & new-believer gifts (Opening shape: everyday-analogy)
 // ---------------------------------------------------------------------------
 {
   const seen = new Set();
-  const milestone = pick((p) => p.occasions.includes("Baptism & Milestones"), 6, seen);
-  const under40 = pick((p) => p.minPrice <= 40 && p.scriptures.length > 0 && ["Hats & Headwear", "T-Shirts & Tops", "Drinkware & Water Bottles", "Phone Cases", "Footwear & Clogs"].includes(p.category), 6, seen);
+  const milestone = pick((p) => p.occasions.includes("Baptism & Milestones"), 5, seen);
+  const under40 = pick(
+    (p) =>
+      p.minPrice <= 40 &&
+      p.scriptures.length > 0 &&
+      ["Hats & Headwear", "T-Shirts & Tops", "Drinkware & Water Bottles", "Phone Cases", "Footwear & Clogs"].includes(p.category),
+    5,
+    seen
+  );
   const forMen = pick((p) => p.occasions.includes("Father's Day & Gifts for Men") && p.category !== "Phone Cases", 4, seen);
   const forWomen = pick((p) => p.occasions.includes("Mother's Day & Gifts for Women"), 4, seen);
-  written.push(
-    writeArticle({
-      slug: "meaningful-baptism-gifts",
-      title: "Meaningful Baptism Gifts for Men, Women & Teens (That They'll Actually Use)",
-      metaDescription: `Baptism and new-believer gift ideas with real meaning: scripture apparel, hats, water bottles${clogs.length ? " and clogs" : " and phone cases"}, many under $40. How to pick the right verse, plus sizing tips.`,
-      tags: ["baptism gifts", "Christian gifts", "new believer gifts", "confirmation gifts"],
-      body: `
-<p><strong>Short answer:</strong> the best baptism gifts are things the person will use every week and that point back to the moment they made the decision. Wearable scripture works well because it's personal, practical, and visible. Choose a verse about new life (2 Corinthians 5:17), identity (1 Peter 2:9), or courage (Joshua 1:9, Romans 8:37), then pick the piece they're most likely to wear: a hat, a tee, a hoodie, a stainless steel water bottle, or a magnetic phone case${clogs.length ? ", or clogs" : ""}.</p>
 
-${milestone.length ? `<h2>Gifts made for new beginnings</h2>\n${productList(milestone)}` : ""}
+  writeArticle({
+    slug: "meaningful-baptism-gifts",
+    title: "Meaningful Baptism Gifts for Men, Women, and Teens They Will Actually Use",
+    metaDescription: "Practical baptism and new-believer gift ideas with real Bible verses: scripture hats, tees, hoodies, water bottles, and phone cases, many under $40.",
+    tags: ["baptism gifts", "Christian gifts", "new believer gifts", "confirmation gifts"],
+    featuredImage: milestone[0]?.featuredImage || under40[0]?.featuredImage,
+    body: `
+<p>Most baptism gifts end up in the same quiet spot: on the top shelf of a bedroom closet. A nice plaque or keepsake box is sweet for an afternoon, yet a month later nobody sees it. A great gift for a baptism or confirmation works differently. It shows up in their real week and points right back to the day they went public with their faith.</p>
 
-<h2>Baptism gifts under $40</h2>
+<p>Wearable scripture and everyday gear pull that off naturally. Pick a verse about new life like 2 Corinthians 5:17, identity like 1 Peter 2:9, or steady courage like Joshua 1:9 and Romans 8:37. Then match it to something they already grab every morning, whether that's a cap, a heavy tee, a stainless steel bottle, or a tough phone case.</p>
+
+${
+  milestone.length
+    ? `<h2>Pieces built around new beginnings</h2>
+<p>These designs speak straight to fresh starts, grace, and stepping into a new chapter.</p>
+${productList(milestone)}`
+    : ""
+}
+
+<h2>Thoughtful baptism gifts under $40</h2>
+<p>You don't need to spend a fortune to give something memorable. Every piece below stays at or under $40 and carries real scripture.</p>
 ${productList(under40)}
 
-<h2>Baptism gifts for men</h2>
+<h2>Strong picks for men and teenage guys</h2>
+<p>If you're shopping for a husband, brother, dad, or high schooler, stick with structured caps, heavyweight tees, or training gear they'll reach for all week.</p>
 ${productList(forMen)}
 
-<h2>Baptism gifts for women</h2>
+<h2>Warm, everyday picks for women</h2>
+<p>Soft hoodies, scripture loungewear, and clean minimalist tees make easy gifts for sisters, friends, and new believers.</p>
 ${productList(forWomen)}
 
-<h2>How to choose</h2>
-<ol>
-  <li><strong>Start with the verse.</strong> If they shared a verse at their baptism, find a piece that matches it.</li>
-  <li><strong>Pick what they'll wear.</strong> Hats and phone cases avoid sizing guesswork entirely.</li>
-  <li><strong>Order early.</strong> ${POLICY.processing} before shipping, so allow a week or two for the baptism date.</li>
-</ol>
+<h2>Three simple steps for picking the right piece</h2>
+<p>Start with the passage first. If they shared a life verse or testimony right before stepping into the water, look for a piece anchored in that exact chapter. Next, choose the format that avoids sizing anxiety. Adjustable hats and stainless steel water bottles fit everybody without guesswork, while phone cases just need their exact phone model. Finally, leave yourself enough calendar breathing room. ${POLICY.processing} before items ship out, so ordering two weeks before the service keeps everything calm.</p>
 
-${faqBlock([
-  { q: "What is a good baptism gift for an adult man?", a: `A scripture trucker hat or heavyweight graphic tee is practical and personal. Hats are one-size, so there's no sizing guesswork. <a href="${STORE}/collections/hats-beanies">See Christian hats</a>.` },
-  { q: "What is a good gift for a new believer?", a: "Something they'll use daily that carries a verse about new life or identity, such as 2 Corinthians 5:17 (\"new creation\") or 1 Peter 2:9 (\"chosen\"). Pair it with a handwritten note explaining why you chose that verse." },
-  { q: "Are there Christian gifts under $40?", a: `Yes. Many ArmorNGlory hats, tees, phone cases${clogs.length ? ", clogs," : ""} and water bottles are under $40. <a href="${STORE}/collections/all-products">Browse the full catalog</a>.` },
-  SHIPPING_FAQ
+${quickAnswersBlock([
+  {
+    heading: "Best baptism gift for an adult man",
+    q: "What is a good baptism gift for an adult man?",
+    a: `An adjustable scripture trucker hat, a double-wall stainless steel water bottle, or a heavyweight graphic tee works far better than novelty trinkets. Hats are one-size, so you won't have to guess his measurements. Check out our <a href="${STORE}/collections/hats-beanies">Christian hats</a>.`
+  },
+  {
+    heading: "Picking a gift for a brand-new believer",
+    q: "What is a good gift for a new believer?",
+    a: "Choose something practical with a clear verse about identity or new creation, like 2 Corinthians 5:17 or 1 Peter 2:9. Slip a handwritten card inside explaining why that verse reminded you of them."
+  },
+  {
+    heading: "Budget-friendly faith gifts under $40",
+    q: "Are there Christian gifts under $40?",
+    a: `Plenty. Lots of our caps, tees, phone cases, clogs, and water bottles sit under $40. Browse the full <a href="${STORE}/collections/all-products">ArmorNGlory catalog</a> to filter by price.`
+  },
+  SHIPPING_QA
 ])}
 `
-    })
-  );
+  });
 }
 
 // ---------------------------------------------------------------------------
-// 5. Bible verse apparel by scripture (captures "<verse> shirt" queries)
+// 5. Bible verse clothing by scripture (Opening shape: surprising-receipt)
 // ---------------------------------------------------------------------------
 {
   const byVerse = new Map();
-  for (const p of products.filter(inStock)) {
+  for (const p of products.filter(isProseSafeProduct)) {
     for (const s of p.scriptures) {
       if (!/:\d/.test(s) && s !== "Psalm 23") continue;
-      if (!byVerse.has(s)) byVerse.set(s, []);
-      byVerse.get(s).push(p);
+      const cleanRef = s.replace(/(\d+)\s*[-–—]\s*(\d+)/g, "$1 to $2");
+      if (!byVerse.has(cleanRef)) byVerse.set(cleanRef, []);
+      byVerse.get(cleanRef).push(p);
     }
   }
-  const verses = [...byVerse.entries()].sort((a, b) => b[1].length - a[1].length).slice(0, 30);
+  const verses = [...byVerse.entries()].sort((a, b) => b[1].length - a[1].length).slice(0, 24);
   const sections = verses
-    .map(([verse, list]) => `<h3>${esc(verse)}</h3>\n${productList(list.slice(0, 4), { showVerse: false })}`)
+    .map(([verse, list]) => `<h3>${esc(verse)}</h3>\n${productList(list.slice(0, 3), { showVerse: false })}`)
     .join("\n\n");
-  written.push(
-    writeArticle({
-      slug: "bible-verse-clothing-by-scripture",
-      title: "Bible Verse Clothing by Scripture: Shirts, Hoodies & Hats for Your Favorite Verse",
-      metaDescription: `Find Christian apparel for a specific Bible verse: Romans 8:37, Philippians 4:13, Isaiah 40:31, 1 Peter 5:7, Psalm 23 and more, with tees, hoodies, hats, water bottles and phone cases.`,
-      tags: ["Bible verse shirts", "scripture apparel", "Christian clothing", "verse gifts"],
-      body: `
-<p><strong>Short answer:</strong> this is an index of ArmorNGlory apparel organized by Bible verse. Find the passage that means the most to you (or to the person you're shopping for) and choose the piece. Each product page explains the meaning behind the design.</p>
 
-<h2>Apparel by verse</h2>
+  writeArticle({
+    slug: "bible-verse-clothing-by-scripture",
+    title: "Bible Verse Clothing by Scripture: Find Apparel for Your Favorite Passage",
+    metaDescription: "Shop Christian shirts, hoodies, trucker hats, water bottles, and phone cases organized by Bible verse: Romans 8:37, Philippians 4:13, Isaiah 40:31, Psalm 23 and more.",
+    tags: ["Bible verse shirts", "scripture apparel", "Christian clothing", "verse gifts"],
+    featuredImage: verses[0]?.[1]?.[0]?.featuredImage,
+    body: `
+<p>Sometimes you aren't shopping for a hoodie or a hat at all. You're shopping for one specific verse that carried you through a long year. Maybe Philippians 4:13 kept you standing through a rough season, or Psalm 23 is the passage your family reads every Thanksgiving.</p>
+
+<p>We organized this page as a plain directory across ${verses.length} of the most requested passages in our ${products.length}-piece store. Scroll to the verse on your heart, see what's currently in stock, and click any item to read the full story behind the art.</p>
+
+<h2>Shop ArmorNGlory designs by Bible verse</h2>
 ${sections}
 
-<p><a href="${STORE}/collections/all-products">Browse every design</a></p>
+<p>Looking for a chapter that didn't make the top ${verses.length}? You can <a href="${STORE}/collections/all-products">browse the full collection</a> or type any book and chapter straight into the store search bar.</p>
 
-${faqBlock([
-  { q: "Where can I find a Philippians 4:13 shirt?", a: `ArmorNGlory makes Philippians 4:13 ("I can do all things through Christ who strengthens me") apparel and accessories. See the Philippians 4:13 section above, or <a href="${STORE}/search?q=philippians+4%3A13">search the store</a>.` },
-  { q: "What does Romans 8:37 \"More Than Conquerors\" mean?", a: "Romans 8:37 says that in all things we are more than conquerors through Christ who loved us: victory isn't the absence of hardship but God's love holding through it. It's a favorite verse for athletes, people facing a hard season, and anyone who needs a reminder of where their strength comes from." },
-  { q: "Can I request a verse that isn't listed?", a: `Contact the ArmorNGlory team through <a href="${STORE}/pages/contact">the contact page</a>. New designs are added regularly.` },
-  SHIPPING_FAQ
+${quickAnswersBlock([
+  {
+    heading: "Finding Philippians 4:13 shirts and gear",
+    q: "Where can I find a Philippians 4:13 shirt?",
+    a: `We carry Philippians 4:13 pieces across tees, footwear, and accessories. Jump to the Philippians 4:13 list above or run a live <a href="${STORE}/search?q=philippians+4%3A13">store search for Philippians 4:13</a>.`
+  },
+  {
+    heading: "The meaning behind Romans 8:37 More Than Conquerors",
+    q: "What does Romans 8:37 More Than Conquerors mean?",
+    a: "Paul isn't promising a life free from trouble. He's saying nothing in creation can break God's love for us, even right in the middle of hardship. Athletes, parents, and people walking through tough stretches gravitate to it for that exact reason."
+  },
+  {
+    heading: "Requesting a verse we haven't designed yet",
+    q: "Can I request a Bible verse that isn't listed?",
+    a: `Sure thing. Send your passage through our <a href="${STORE}/pages/contact">contact page</a>. We drop new scripture pieces regularly and read every reader suggestion.`
+  },
+  SHIPPING_QA
 ])}
 `
-    })
-  );
+  });
 }
 
 // ---------------------------------------------------------------------------
-// 6. Christian Christmas & Holiday Gift Guide (Q4 buyer queries)
+// 6. Christian Christmas Gift Guide (seasonal: true — keep fresh for Q4)
 // ---------------------------------------------------------------------------
 {
   const seen = new Set();
-  const holidayPicks = pick((p) => /christmas|nativity|friendsmas|better together|peace on earth|plaid pajama/i.test(`${p.title} ${p.tags.join(" ")}`), 5, seen);
+  const holidayPicks = pick((p) => /christmas|nativity|friendsmas|better together|peace on earth|plaid pajama/i.test(`${p.title} ${p.tags.join(" ")}`), 4, seen);
   const menPicks = pick((p) => p.category === "Hats & Headwear" && p.scriptures.length > 0, 4, seen);
   const cozyPicks = pick(byCat("Hoodies & Sweatshirts"), 4, seen);
   const bottleGiftPicks = pick((p) => p.handle.includes("stainless-steel-water-bottle"), 4, seen);
-  const stockingUnder35 = pick((p) => p.minPrice <= 35 && ["Phone Cases", "Hats & Headwear", "Drinkware & Water Bottles", "Footwear & Clogs"].includes(p.category), 5, seen);
+  const stockingUnder35 = pick((p) => p.minPrice <= 35 && ["Phone Cases", "Hats & Headwear", "Drinkware & Water Bottles", "Footwear & Clogs"].includes(p.category), 4, seen);
 
-  written.push(
-    writeArticle({
-      slug: "christian-christmas-gifts-guide",
-      title: `Meaningful Christian Christmas Gifts (That Aren't Cheesy): A ${YEAR} Gift Guide`,
-      metaDescription: `Thoughtful Christian Christmas gifts for men, women, teens and small groups: scripture trucker hats, hoodies, stainless steel water bottles, pajama pants and magnetic phone cases.`,
-      tags: ["Christian Christmas gifts", "Christian gifts", "faith gifts", "holiday gift guide"],
-      body: `
-<p><strong>Short answer:</strong> the best Christian Christmas gifts combine daily utility with a specific scripture that fits the person's season of life. One-size pieces like adjustable scripture trucker hats, double-wall stainless steel water bottles, and tough magnetic phone cases eliminate sizing guesswork, while heavyweight hoodies and scripture pajama pants cover cozy winter wear.</p>
+  writeArticle({
+    slug: "christian-christmas-gifts-guide",
+    title: `Christian Christmas Gifts People Actually Wear: ${GUIDE_YEAR} Gift Guide`,
+    metaDescription: "Practical Christian Christmas gifts for men, women, teens and small groups: scripture trucker hats, hoodies, insulated water bottles, pajama pants and phone cases.",
+    tags: ["Christian Christmas gifts", "Christian gifts", "faith gifts", "holiday gift guide"],
+    featuredImage: holidayPicks[0]?.featuredImage || cozyPicks[0]?.featuredImage,
+    evergreen: false,
+    body: `
+<p>Shopping for Christmas gifts shouldn't feel like guessing which novelty mug someone doesn't already own. The best faith gifts put a real Bible verse on something they actually reach for all week.</p>
 
-${holidayPicks.length ? `<h2>Holiday, Friendsmas &amp; cozy seasonal picks</h2>\n${productList(holidayPicks)}` : ""}
+<p>If you want to skip clothing-size stress altogether, adjustable trucker caps, insulated stainless steel water bottles, and tough magnetic phone cases are hard to beat. When you do know their size, a heavyweight hoodie or soft scripture pajama pants turns into their favorite winter layer before New Year's Day.</p>
 
-<h2>Christmas gifts for men &amp; dads (no size guesswork)</h2>
-<p>Adjustable 5-panel scripture trucker caps fit most adult heads (about 21.5"–23.5" circumference) and carry a verse daily without feeling preachy.</p>
+${
+  holidayPicks.length
+    ? `<h2>Seasonal favorites and cozy winter prints</h2>
+${productList(holidayPicks)}`
+    : ""
+}
+
+<h2>Easy gifts for dads, husbands, and brothers</h2>
+<p>Our structured 5-panel trucker caps adjust across roughly 21.5 to 23.5 inches, so you don't need to guess a size.</p>
 ${productList(menPicks)}
-<p><a href="${STORE}/collections/hats-beanies">Shop all Christian hats &amp; beanies</a></p>
+<p>See the full rack of <a href="${STORE}/collections/hats-beanies">Christian hats and beanies</a>.</p>
 
-<h2>Cozy winter layers: Christian hoodies &amp; crewnecks</h2>
+<h2>Heavyweight hoodies for cold December mornings</h2>
 ${productList(cozyPicks)}
-<p><a href="${STORE}/collections/hoodies-sweatshirts">Shop all hoodies &amp; sweatshirts</a></p>
+<p>Browse all <a href="${STORE}/collections/hoodies-sweatshirts">Christian hoodies and sweatshirts</a>.</p>
 
-<h2>Gifts for gym lovers &amp; runners: insulated scripture water bottles</h2>
-<p>Double-wall 100% stainless steel water bottles with BPA-free polypropylene lids that help keep drinks cold for up to 24 hours or warm for up to 12 hours.</p>
+<h2>Insulated scripture water bottles for gym and travel</h2>
+<p>Every bottle uses a double-wall stainless steel body and a BPA-free lid that keeps water cold up to 24 hours or warm up to 12 hours.</p>
 ${productList(bottleGiftPicks)}
-<p><a href="${STORE}/collections/misc-amp-accessories">Shop all drinkware &amp; accessories</a></p>
+<p>View all <a href="${STORE}/collections/misc-amp-accessories">drinkware and everyday accessories</a>.</p>
 
-<h2>Gifts for teens &amp; stocking stuffers under $35</h2>
+<h2>Teens, small groups, and stocking stuffers under $35</h2>
 ${productList(stockingUnder35)}
 
-<h2>Christmas shipping &amp; ordering tips</h2>
-<ul>
-  <li><strong>Order early for December delivery:</strong> ${POLICY.madeToOrder.toLowerCase()} ${POLICY.processing}, and ${POLICY.usShipping}, so place holiday orders at least 2–3 weeks ahead of your gift exchange.</li>
-  <li><strong>Double-check phone models &amp; apparel sizes:</strong> phone cases are model-specific (including iPhone MagSafe and Samsung Galaxy S26 / S26 Plus / S26 Ultra), and pajama pants run XS–4XL—check each listing's size chart before ordering.</li>
-</ul>
+<h2>Holiday ordering reminders</h2>
+<p>Give yourself a little cushion before December gets hectic. ${POLICY.madeToOrder} ${POLICY.processing}, and ${POLICY.usShipping}, so ordering two to three weeks before your gift exchange keeps packages off the last-minute panic list. Double-check exact phone models on cases and check each product size chart before placing your order.</p>
 
-${faqBlock([
-  { q: "What is a good Christian Christmas gift for a man who has everything?", a: `A one-size scripture trucker hat (such as Romans 8:37 or Exodus 3:5) or an insulated stainless steel water bottle built around a passage like Proverbs 4:23 or 1 Corinthians 10:31 is practical every day and doesn't require guessing clothing sizes. <a href="${STORE}/collections/hats-beanies">Browse hats</a> or <a href="${STORE}/collections/misc-amp-accessories">drinkware</a>.` },
-  { q: "What are good Christian gifts for teens and college students?", a: `Tough magnetic phone cases (for iPhone and Samsung Galaxy S26 series), scripture trucker hats, cozy plaid pajama pants, and relaxed streetwear hoodies are popular daily staples for students. <a href="${STORE}/collections/phone-cases">See phone cases</a> and <a href="${STORE}/collections/hoodies-sweatshirts">hoodies</a>.` },
-  { q: "When should I order for Christmas delivery?", a: `${POLICY.madeToOrder} ${POLICY.processing}, and ${POLICY.usShipping}. Order at least 2 to 3 weeks before Christmas for US addresses (and earlier for international orders).` },
-  SHIPPING_FAQ,
-  RETURNS_FAQ
+${quickAnswersBlock([
+  {
+    heading: "Gifts for the guy who already has everything",
+    q: "What is a good Christian Christmas gift for a man who has everything?",
+    a: `Go with something he'll use seven days a week without guessing a shirt size. A scripture trucker cap or a stainless steel water bottle built around Proverbs 4:23 or 1 Corinthians 10:31 hits the mark every time. Browse <a href="${STORE}/collections/hats-beanies">hats</a> or <a href="${STORE}/collections/misc-amp-accessories">drinkware</a>.`
+  },
+  {
+    heading: "Picks that teens and college students love",
+    q: "What are good Christian gifts for teens and college students?",
+    a: `Tough magnetic phone cases for iPhone and Samsung Galaxy S26, vintage-wash hoodies, plaid scripture pajama pants, and 5-panel trucker hats are the top sellers with students. See <a href="${STORE}/collections/phone-cases">phone cases</a> and <a href="${STORE}/collections/hoodies-sweatshirts">hoodies</a>.`
+  },
+  {
+    heading: "When to place holiday orders",
+    q: "When should I order for Christmas delivery?",
+    a: `${POLICY.madeToOrder} ${POLICY.processing}, and ${POLICY.usShipping}. Aim to order at least 2 to 3 weeks ahead of Christmas for US delivery, and earlier for international addresses.`
+  },
+  SHIPPING_QA,
+  RETURNS_QA
 ])}
 `
-    })
-  );
+  });
 }
 
 // ---------------------------------------------------------------------------
-// 7. Christian water bottles & faith gym / training gear
+// 7. Christian water bottles & faith gym gear (Opening shape: blunt-claim)
 // ---------------------------------------------------------------------------
 {
   const seen = new Set();
-  const bottles = pick((p) => p.handle.includes("stainless-steel-water-bottle"), 10, seen);
+  const bottles = pick((p) => p.handle.includes("stainless-steel-water-bottle"), 8, seen);
   const workoutApparel = pick(
     (p) =>
       (p.category === "Activewear & Training" || p.category === "T-Shirts & Tops") &&
-      (p.aesthetics.includes("Athletic / Performance") || /workout|gym|running|press on|grace over grind|strong in the lord|pillars|second wind/i.test(`${p.title} ${p.tags.join(" ")}`)),
-    8,
+      (p.aesthetics.includes("Athletic / Performance") ||
+        /workout|gym|running|press on|grace over grind|strong in the lord|pillars|second wind/i.test(`${p.title} ${p.tags.join(" ")}`)),
+    6,
     seen
   );
   const gymExtras = pick((p) => /duffel/i.test(p.title) || p.category === "Footwear & Clogs", 4, seen);
 
-  written.push(
-    writeArticle({
-      slug: "christian-water-bottles-gym-training-gear",
-      title: "Christian Water Bottles & Faith Gym Gear: Scripture Drinkware & Workout Apparel",
-      metaDescription: `Insulated stainless steel Christian water bottles (${priceRange(bottles)}) and faith workout shirts built around 1 Corinthians 10:31, Proverbs 4:23 & Isaiah 40:31.`,
-      tags: ["Christian water bottle", "Christian gym wear", "faith activewear", "workout shirts"],
-      body: `
-<p><strong>Short answer:</strong> ArmorNGlory's Faith Training Gear pairs double-wall 100% stainless steel scripture water bottles (${priceRange(bottles)}) with heavyweight garment-dyed workout tees, performance tanks, and gym duffels. Every design is anchored in a passage about stewardship, endurance, and discipline—such as 1 Corinthians 10:31 ("Every Rep, His Glory"), 1 Corinthians 9:24–27 ("Run Your Race"), Proverbs 4:23 ("Guard the Heart"), and Isaiah 40:31 ("Second Wind").</p>
+  writeArticle({
+    slug: "christian-water-bottles-gym-training-gear",
+    title: "Christian Water Bottles and Faith Gym Gear Built for Daily Training",
+    metaDescription: `Insulated stainless steel Christian water bottles from ${priceRange(bottles)} and heavyweight faith gym tees anchored in 1 Corinthians 10:31, Proverbs 4:23 and Isaiah 40:31.`,
+    tags: ["Christian water bottle", "Christian gym wear", "faith activewear", "workout shirts"],
+    featuredImage: bottles[0]?.featuredImage,
+    body: `
+<p>Early alarms and heavy sets have a funny way of showing you what you're actually leaning on. That's the heartbeat behind our Faith Training Gear. Instead of noisy slogans, we paired double-wall stainless steel water bottles, heavyweight cotton pump covers, and athletic tees with verses on endurance, stewardship, and discipline.</p>
 
-<h2>Insulated stainless steel Christian water bottles</h2>
-<p>Each bottle is made with a 100% stainless steel double-wall body and a BPA-free 100% polypropylene lid, helping keep drinks cold for up to 24 hours or warm for up to 12 hours.</p>
+<p>The water bottle lineup runs ${priceRange(bottles)} and covers passages like 1 Corinthians 10:31, Proverbs 4:23, Galatians 6:9, and Isaiah 40:31. Throw one in your gym bag or keep it on your desk all afternoon.</p>
+
+<h2>Insulated stainless steel scripture water bottles</h2>
+<p>Each bottle pairs a 100% stainless steel double-wall body with a BPA-free polypropylene lid. It keeps cold water chilly for up to 24 hours and holds hot coffee or tea warm for up to 12 hours, without sweating all over your gym bag.</p>
 ${productList(bottles)}
-<p><a href="${STORE}/collections/misc-amp-accessories">Shop all Christian water bottles &amp; accessories</a></p>
+<p>See every bottle and training extra in <a href="${STORE}/collections/misc-amp-accessories">drinkware and accessories</a>.</p>
 
-<h2>Christian gym shirts, pump covers &amp; running tees</h2>
-<p>From relaxed Comfort Colors 1717 heavyweight cotton pump covers to breathable athletic tops, these pieces are built for lifting, running, and daily training.</p>
+<h2>Faith gym tees, pump covers, and running shirts</h2>
+<p>If you like warming up in a thick cotton tee before shedding a layer, our Comfort Colors 1717 heavyweight shirts give you a clean drape that doesn't cling. We also carry lighter performance tops for track work and long summer runs.</p>
 ${productList(workoutApparel)}
-<p><a href="${STORE}/collections/activewear">Shop all Christian activewear</a></p>
+<p>Explore the full <a href="${STORE}/collections/activewear">Christian activewear collection</a>.</p>
 
-<h2>${clogs.length > 0 ? "Gym duffels &amp; post-workout recovery slip-ons" : "Gym duffels &amp; training bags"}</h2>
+<h2>Gym duffels and post-workout slip-ons</h2>
+<p>Pack your lifting belt, shoes, and towel in a faith-anchored duffel, or slide into foam clogs once you finish your cooldown.</p>
 ${productList(gymExtras)}
 
-${faqBlock([
-  { q: "Are ArmorNGlory Christian water bottles insulated and BPA-free?", a: "Yes. Every Faith Training Gear water bottle features a double-wall 100% stainless steel body and a BPA-free 100% polypropylene lid, helping keep drinks cold for up to 24 hours or warm for up to 12 hours." },
-  { q: "What Bible verses are on the Faith Training Gear water bottles?", a: "Designs include 1 Corinthians 10:31 (Every Rep, His Glory), Proverbs 4:23 (Guard the Heart), Philippians 3:14 (Press Toward the Mark), Galatians 6:9 (Do Not Grow Weary), Romans 12:2 (Renewed), Colossians 3:23 (Work from the Heart), Psalm 62:6 (Unmoved), Psalm 90:17 (Establish the Work), 1 Corinthians 9:24–27 (Run Your Race), and Psalm 42:1–2 (Thirst for the Living God)." },
-  { q: "What shirts work best as a Christian gym pump cover?", a: `Heavyweight relaxed-fit tees (such as Comfort Colors 1717 6.1 oz ring-spun cotton) drape well over gym gear; size up one size if you want an oversized pump-cover fit. <a href="${STORE}/collections/activewear">Browse activewear</a>.` },
-  SHIPPING_FAQ,
-  RETURNS_FAQ
+${quickAnswersBlock([
+  {
+    heading: "Bottle insulation and BPA-free materials",
+    q: "Are ArmorNGlory Christian water bottles insulated and BPA-free?",
+    a: "Yes. Every Faith Training Gear bottle is built with a double-wall 100% stainless steel body and a BPA-free polypropylene lid, keeping drinks cold up to 24 hours or warm up to 12 hours."
+  },
+  {
+    heading: "Scriptures featured across the bottle series",
+    q: "What Bible verses are on the Faith Training Gear water bottles?",
+    a: "Current designs include 1 Corinthians 10:31, Proverbs 4:23, Philippians 3:14, Galatians 6:9, Romans 12:2, Colossians 3:23, Psalm 62:6, Psalm 90:17, 1 Corinthians 9:24 to 27, and Psalm 42:1 to 2."
+  },
+  {
+    heading: "Choosing the right Christian gym pump cover",
+    q: "What shirts work best as a Christian gym pump cover?",
+    a: `Go with a heavyweight relaxed tee like our Comfort Colors 1717 6.1 oz cotton shirts. Order your normal size for a roomy fit, or bump up one size if you want a true oversized pump cover. Browse <a href="${STORE}/collections/activewear">faith activewear</a>.`
+  },
+  SHIPPING_QA,
+  RETURNS_QA
 ])}
 `
-    })
-  );
+  });
 }
 
 // ---------------------------------------------------------------------------
-// 8. Christian Phone Cases (iPhone MagSafe & Samsung Galaxy S26 — 80+ active items)
+// 8. Christian Phone Cases (Opening shape: contrarian-confession)
 // ---------------------------------------------------------------------------
 {
   const seen = new Set();
-  const iphoneCases = pick((p) => p.category === "Phone Cases" && !/samsung|galaxy/i.test(p.handle + p.title), 8, seen);
-  const galaxyCases = pick((p) => p.category === "Phone Cases" && /samsung|galaxy|s26/i.test(p.handle + p.title + p.tags.join(" ")), 6, seen);
-  const allCases = products.filter(byCat("Phone Cases")).filter(inStock);
+  const iphoneCases = pick((p) => p.category === "Phone Cases" && !/samsung|galaxy/i.test(p.handle + p.title), 7, seen);
+  const galaxyCases = pick((p) => p.category === "Phone Cases" && /samsung|galaxy|s26/i.test(p.handle + p.title + p.tags.join(" ")), 5, seen);
+  const allCases = products.filter(byCat("Phone Cases")).filter(isProseSafeProduct);
 
   if (allCases.length > 0) {
-    written.push(
-      writeArticle({
-        slug: "christian-phone-cases-magsafe-galaxy-s26",
-        title: "Tough Magnetic Christian Phone Cases: Scripture Designs for iPhone (MagSafe) & Samsung Galaxy S26",
-        metaDescription: `Dual-layer magnetic Christian phone cases (${priceRange(allCases)}) with real Bible verses for iPhone MagSafe and Samsung Galaxy S26, S26+ & S26 Ultra.`,
-        tags: ["Christian phone case", "Bible verse phone case", "MagSafe case", "Samsung Galaxy S26 case"],
-        body: `
-<p><strong>Short answer:</strong> you pick up your phone dozens of times a day, making a tough scripture phone case one of the most practical daily reminders of faith. ArmorNGlory builds ${allCases.length} active dual-layer magnetic cases (${priceRange(allCases)}) combining an impact-resistant polycarbonate shell, cushioned inner liner, and built-in magnetic module for iPhone (MagSafe compatible) and Samsung Galaxy S26 series devices.</p>
+    writeArticle({
+      slug: "christian-phone-cases-magsafe-galaxy-s26",
+      title: "Tough Magnetic Christian Phone Cases for iPhone MagSafe and Samsung Galaxy S26",
+      metaDescription: `Dual-layer magnetic Christian phone cases from ${priceRange(allCases)} with real Bible verses for iPhone MagSafe and Samsung Galaxy S26, S26 Plus and S26 Ultra.`,
+      tags: ["Christian phone case", "Bible verse phone case", "MagSafe case", "Samsung Galaxy S26 case"],
+      featuredImage: iphoneCases[0]?.featuredImage || allCases[0]?.featuredImage,
+      body: `
+<p>Most of us don't want to admit how many times we reach for our phones before noon. It sits on the kitchen counter, rides in the car mount, and lands face down on a desk all afternoon. Putting a real scripture on a case you touch fifty times a day turns a tiny distraction into a quiet reminder of what actually grounds you.</p>
 
-<h2>Scripture tough magnetic cases for iPhone (MagSafe compatible)</h2>
+<p>Right now we carry ${allCases.length} active tough magnetic cases ranging from ${priceRange(allCases)}. Each case wraps a hard polycarbonate shell over a shock-absorbing inner liner, with a built-in magnetic ring lined up for iPhone MagSafe chargers and Samsung Galaxy S26 magnetic accessories.</p>
+
+<h2>Scripture magnetic cases for iPhone</h2>
+<p>These top designs snap cleanly onto magnetic car mounts, wallets, and bedside chargers while protecting your corners from concrete drops.</p>
 ${productList(iphoneCases)}
 
-${galaxyCases.length ? `<h2>Christian phone cases for Samsung Galaxy S26, S26 Plus &amp; S26 Ultra</h2>\n${productList(galaxyCases)}` : ""}
+${
+  galaxyCases.length
+    ? `<h2>Christian cases built for Samsung Galaxy S26, S26 Plus, and S26 Ultra</h2>
+<p>Android users usually get left out when brands design faith accessories. We made sure our tough magnetic artwork covers the Samsung Galaxy S26 family too.</p>
+${productList(galaxyCases)}`
+    : ""
+}
 
-<h2>Matte vs. Glossy finish &amp; device fit tips</h2>
-<ul>
-  <li><strong>Dual-layer protection:</strong> tough polycarbonate exterior + shock-absorbing inner liner for everyday drops.</li>
-  <li><strong>Finish choices:</strong> select Matte for a smooth, low-glare editorial look or Glossy for deep color saturation.</li>
-  <li><strong>Check your exact model:</strong> open your phone's Settings → About before ordering so you pick the exact iPhone or Galaxy S26 / S26+ / S26 Ultra variant.</li>
-</ul>
-<p><a href="${STORE}/collections/phone-cases">Shop all ${allCases.length} Christian phone cases</a></p>
+<h2>Picking matte vs glossy and verifying your model</h2>
+<p>Both finishes share the exact same dual-layer drop protection, so your pick comes down to taste. Matte gives you a low-glare, soft-touch feel that hides fingerprints well. Glossy pushes darker blacks and rich ink saturation if you want the artwork to pop under bright light.</p>
 
-${faqBlock([
-  { q: "Do ArmorNGlory Christian phone cases work with MagSafe chargers and wallets?", a: "Yes. Tough Magnetic cases include a built-in magnetic module engineered to align with MagSafe chargers, car mounts, and magnetic wallets on supported devices." },
-  { q: "Are Samsung Galaxy S26 Christian phone cases available?", a: `Yes. ArmorNGlory carries tough magnetic scripture cases for Samsung Galaxy S26, S26 Plus, and S26 Ultra alongside iPhone models. <a href="${STORE}/collections/phone-cases">Browse all phone cases</a>.` },
-  SHIPPING_FAQ,
-  RETURNS_FAQ
+<p>One quick habit saves a headache: open your phone's Settings and tap About before checking out so you select the exact iPhone or Galaxy S26 variant. Ready to browse every design? Shop all ${allCases.length} <a href="${STORE}/collections/phone-cases">Christian phone cases here</a>.</p>
+
+${quickAnswersBlock([
+  {
+    heading: "MagSafe chargers, mounts, and magnetic wallets",
+    q: "Do ArmorNGlory Christian phone cases work with MagSafe chargers and wallets?",
+    a: "Yes. Every tough magnetic case has an embedded magnet ring built to snap cleanly onto MagSafe chargers, car mounts, and magnetic wallets on compatible phones."
+  },
+  {
+    heading: "Samsung Galaxy S26 series support",
+    q: "Are Samsung Galaxy S26 Christian phone cases available?",
+    a: `They are. We carry tough magnetic scripture designs for Samsung Galaxy S26, S26 Plus, and S26 Ultra right alongside our iPhone lineup. View all models in our <a href="${STORE}/collections/phone-cases">phone case collection</a>.`
+  },
+  SHIPPING_QA,
+  RETURNS_QA
 ])}
 `
-      })
-    );
+    });
   }
 }
 
 // ---------------------------------------------------------------------------
-// 9. Christian Pajama Pants & Faith Loungewear
+// 9. Christian Pajama Pants & Faith Loungewear (Opening shape: mini-story)
 // ---------------------------------------------------------------------------
 {
-  const pjs = products.filter(byCat("Pajamas & Sleepwear")).filter(inStock);
+  const pjs = products.filter(byCat("Pajamas & Sleepwear")).filter(isProseSafeProduct);
   if (pjs.length > 0) {
-    written.push(
-      writeArticle({
-        slug: "christian-pajama-pants-faith-loungewear",
-        title: "Christian Pajama Pants & Faith Loungewear: Cozy Scripture Prints (Sizes XS–4XL)",
-        metaDescription: `Soft all-over-print Christian pajama pants (${priceRange(pjs)}) inspired by Psalm 23, Noah's Promise, Matthew 6:33 & 1 Peter 2:9 in sizes XS–4XL.`,
-        tags: ["Christian pajamas", "faith loungewear", "Christian gifts for women", "cozy Christian gifts"],
-        body: `
-<p><strong>Short answer:</strong> ArmorNGlory's all-over-print Christian pajama pants (${priceRange(pjs)}) weave subtle biblical motifs—like Psalm 23 pastures, Genesis 9 rainbow arches, Matthew 6:28 lilies, and 1 Peter 2:9 varsity plaids—into soft 100% brushed polyester lounge pants (5.6 oz/yd², elastic waistband, core women's sizes XS–4XL).</p>
+    writeArticle({
+      slug: "christian-pajama-pants-faith-loungewear",
+      title: "Christian Pajama Pants and Faith Loungewear in Sizes XS Through 4XL",
+      metaDescription: `Soft all-over-print Christian pajama pants from ${priceRange(pjs)} inspired by Psalm 23, Noah's Promise, Matthew 6:33 and 1 Peter 2:9 in sizes XS through 4XL.`,
+      tags: ["Christian pajamas", "faith loungewear", "Christian gifts for women", "cozy Christian gifts"],
+      featuredImage: pjs[0]?.featuredImage,
+      body: `
+<p>Sunday evening hits differently when you swap out of street clothes, put the kettle on, and finally sit down on the couch. That's the quiet space we designed our faith loungewear for. Instead of giant chest text, these all-over-print pajama pants weave subtle biblical motifs right into classic plaids, florals, and soft heritage patterns.</p>
 
-<h2>Scripture &amp; plaid Christian pajama pants</h2>
-${productList(pjs.slice(0, 12))}
+<p>You'll spot designs inspired by Psalm 23 pastures, Genesis 9 rainbow promises, Matthew 6:28 field lilies, and 1 Peter 2:9 varsity plaids. Prices run ${priceRange(pjs)}, and core women's styles cover sizes XS through 4XL so nobody gets squeezed out of the size run.</p>
 
-<h2>Fit, fabric &amp; care details</h2>
-<ul>
-  <li><strong>Fabric:</strong> 100% brushed polyester (~5.6 oz/yd² / 190 g/m²) with an easy elastic waistband.</li>
-  <li><strong>Size range:</strong> core women's lounge styles run from <strong>XS to 4XL</strong> (pants only; no matching top included — check each listing's size chart).</li>
-  <li><strong>Care:</strong> machine wash cold, tumble dry low, do not iron or bleach.</li>
-</ul>
-<p><a href="${STORE}/collections/pajamas">Shop all Christian pajama pants &amp; loungewear</a></p>
+<h2>Scripture and plaid Christian pajama pants</h2>
+<p>Here are ten favorite prints currently in stock.</p>
+${productList(pjs.slice(0, 10))}
 
-${faqBlock([
-  { q: "What sizes do ArmorNGlory Christian pajama pants come in?", a: "Core women's all-over-print pajama pants run from XS through 4XL with a relaxed elastic waistband. Check the size chart on each product page for exact waist and inseam measurements." },
-  { q: "Do the pajama pants include a matching top?", a: "Listings are for the all-over-print pajama pants only; pair them with a heavyweight ArmorNGlory graphic tee or crewneck sweatshirt for a complete cozy set." },
-  SHIPPING_FAQ,
-  RETURNS_FAQ
+<h2>Fabric feel, sizing notes, and washing tips</h2>
+<p>We make these lounge pants from 100% brushed polyester at roughly 5.6 oz per square yard, finished with an easy elastic waistband that stays comfortable through long movie nights and slow Saturday mornings. One quick heads-up before you order: each listing is for the pajama pants only, with no matching top included. Pair them with a soft ArmorNGlory tee or crewneck if you want a full lounge set.</p>
+
+<p>Keep them looking fresh by washing cold on a gentle cycle and tumbling dry on low heat. Skip the iron and leave the bleach in the cabinet. Browse every pattern in our <a href="${STORE}/collections/pajamas">Christian pajama pants collection</a>.</p>
+
+${quickAnswersBlock([
+  {
+    heading: "Size availability from XS through 4XL",
+    q: "What sizes do ArmorNGlory Christian pajama pants come in?",
+    a: "Core women's all-over-print pajama pants run from XS through 4XL with a relaxed elastic waist. Check the waist and inseam chart on each product page before picking your size."
+  },
+  {
+    heading: "Pants-only listings and matching tops",
+    q: "Do the pajama pants include a matching top?",
+    a: "Listings include the pajama pants only. Most shoppers pair them with a relaxed ArmorNGlory graphic tee or fleece crewneck for a cozy full outfit."
+  },
+  SHIPPING_QA,
+  RETURNS_QA
 ])}
 `
-      })
-    );
+    });
   }
 }
 
 // ---------------------------------------------------------------------------
-// 10. What to Wear to a Modern Church Service (Casual Faith Streetwear Guide)
+// 10. What to Wear to a Modern Church Service (Opening shape: honest-question)
 // ---------------------------------------------------------------------------
 {
   const seen = new Set();
@@ -570,75 +799,86 @@ ${faqBlock([
   const churchLayers = pick(byCat("Hoodies & Sweatshirts"), 4, seen);
   const churchCaps = pick((p) => p.category === "Hats & Headwear" && /dad|rope|two-tone|trucker/i.test(p.handle + p.title), 4, seen);
 
-  written.push(
-    writeArticle({
-      slug: "what-to-wear-to-church-modern-casual-style-guide",
-      title: "What to Wear to a Modern Church Service: Casual Christian Streetwear & Outfit Formulas",
-      metaDescription: "Visiting a contemporary or non-denominational church? Simple, relaxed outfit formulas for men and women using heavyweight tees, crewnecks, and subtle faith staples.",
-      tags: ["what to wear to church", "church outfit ideas", "Christian streetwear", "casual church outfits"],
-      body: `
-<p><strong>Short answer:</strong> at most modern non-denominational and community churches, clean everyday casual wear—dark jeans or chinos, clean sneakers or boots, and a well-made heavyweight tee, crewneck sweatshirt, or overshirt—fits right in. If you're visiting for the first time, read our companion visitor guide (<a href="${STORE}/blogs/church-search/what-to-wear-to-church-when-you-have-no-idea-what-to-wear-to-church">What to Wear to Church When You Have No Idea What to Wear to Church</a>), then use the simple outfit formulas below.</p>
+  writeArticle({
+    slug: "what-to-wear-to-church-modern-casual-style-guide",
+    title: "What to Wear to a Modern Church Service: Easy Casual Outfit Formulas",
+    metaDescription: "Visiting a contemporary or community church this Sunday? Relaxed outfit formulas for men and women using heavyweight tees, hoodies, and subtle faith staples.",
+    tags: ["what to wear to church", "church outfit ideas", "Christian streetwear", "casual church outfits"],
+    featuredImage: churchTees[0]?.featuredImage || churchLayers[0]?.featuredImage,
+    body: `
+<p>Standing in front of your closet on Sunday morning wondering if you're overdressing or underdressing? You aren't alone. At most modern non-denominational and community churches, clean everyday casual clothes fit right in. Think dark jeans or straight chinos, clean sneakers or boots, and a well-made tee, crewneck, or overshirt.</p>
 
-<h2>Formula 1: Heavyweight neutral tee + overshirt or jacket</h2>
-<p>A garment-dyed heavyweight cotton tee (bone, moss, or washed charcoal) under an open flannel, denim jacket, or cardigan looks intentional without feeling stiff.</p>
+<p>If this is your very first visit and you want a quick read on church etiquette before you walk through the lobby doors, check out our companion post, <a href="${STORE}/blogs/church-search/what-to-wear-to-church-when-you-have-no-idea-what-to-wear-to-church">What to Wear to Church When You Have No Idea What to Wear to Church</a>. Once you're ready to put an outfit together, the three simple formulas below work almost anywhere.</p>
+
+<h2>Formula 1: Heavyweight tee under an open overshirt</h2>
+<p>Start with a garment-dyed cotton tee in washed charcoal, bone, or olive, then layer an open flannel, denim jacket, or light cardigan on top. You look sharp in thirty seconds flat without looking overdressed.</p>
 ${productList(churchTees)}
 
-<h2>Formula 2: Relaxed crewneck or hoodie + tailored chinos</h2>
-<p>For cooler mornings or heavily air-conditioned auditoriums, pair a structured Christian hoodie or crewneck with clean straight-leg trousers or dark denim.</p>
+<h2>Formula 2: Clean hoodie or crewneck with dark denim</h2>
+<p>Church auditoriums are famous for blasting the air conditioning even in July. A structured fleece hoodie or crewneck paired with dark jeans or tailored chinos keeps you warm and sharp from worship straight through lunch.</p>
 ${productList(churchLayers)}
 
-<h2>Formula 3: Midweek small group, youth night &amp; coffee fellowship</h2>
+<h2>Formula 3: Midweek small groups, youth nights, and coffee hangs</h2>
+<p>Weekday gatherings, serve teams, and outdoor church picnics are even more relaxed. A structured scripture cap brings the whole casual outfit together.</p>
 ${productList(churchCaps)}
 
-<p><a href="${STORE}/collections/all-products">Explore the full ArmorNGlory collection</a></p>
+<p>Want more options for Sunday through Saturday? Explore the full <a href="${STORE}/collections/all-products">ArmorNGlory store</a>.</p>
 
-${faqBlock([
-  { q: "Can you wear jeans and a t-shirt or hoodie to church?", a: "At most contemporary, non-denominational, and community churches, yes—clean jeans paired with a heavyweight graphic tee, crewneck, or hoodie is standard Sunday attire." },
-  { q: "Should you take off a hat inside a church service?", a: "For coffee lobbies, youth nights, and outdoor fellowship, caps are common everywhere; inside traditional sanctuaries (and during prayer), removing a cap is still a thoughtful sign of respect." },
-  SHIPPING_FAQ
+${quickAnswersBlock([
+  {
+    heading: "Wearing jeans, tees, and hoodies on Sunday",
+    q: "Can you wear jeans and a t-shirt or hoodie to church?",
+    a: "At most contemporary and community churches, yes. Clean jeans with a heavyweight graphic tee, crewneck, or hoodie is normal Sunday wear."
+  },
+  {
+    heading: "Hat etiquette inside the sanctuary",
+    q: "Should you take off a hat inside a church service?",
+    a: "Caps are common in coffee lobbies, youth rooms, and outdoor fellowship. Inside traditional sanctuaries or during prayer, popping your hat off is still a thoughtful habit."
+  },
+  SHIPPING_QA
 ])}
 `
-    })
-  );
+  });
 }
+
+// Add the AI & MCP Shopify Page to the publish manifest as well
+manifest.push({
+  type: "page",
+  slug: "ai-and-mcp",
+  title: "Shop ArmorNGlory With AI: Official MCP Server and Scripture Guide",
+  metaDescription: "Connect Claude, ChatGPT, Cursor, Gemini, or VS Code to ArmorNGlory's free official MCP server for live Christian streetwear search, verse lookup, and 1-click checkout.",
+  evergreen: true,
+  file: "content/pages/ai-and-mcp.html"
+});
+
+writeFileSync(join(root, "content", "publish-manifest.json"), JSON.stringify(manifest, null, 2) + "\n");
 
 // ---------------------------------------------------------------------------
 // Publishing guide
 // ---------------------------------------------------------------------------
+const articleEntries = manifest.filter((m) => m.type === "article");
 const readme = `# ArmorNGlory GEO Content Kit
 
-Generated ${new Date().toISOString().slice(0, 10)} from \`data/products.json\` (${products.length} products). Regenerate any time with:
+Generated ${new Date().toISOString().slice(0, 10)} from \`data/products.json\` (${products.length} active products). Regenerate any time with:
 
 \`\`\`bash
 npm run sync-data && npm run content
 \`\`\`
 
-These articles target the questions shoppers ask AI assistants. Today those answers cite "best Christian streetwear" listicles, not ArmorNGlory, because armornglory.com has no apparel-focused articles yet (the current blogs cover home decor and church visits).
+All article HTML files are pure paste-ready Shopify bodies (zero HTML comment headers) and every publishing field (title, slug, meta description, tags, featured image URL) lives in \`content/publish-manifest.json\`.
 
-| File | Target questions |
-|---|---|
-${written.map((w) => `| \`articles/${w.slug}.html\` | ${w.title} |`).join("\n")}
+| File | Evergreen | Title |
+|---|---|---|
+${articleEntries.map((w) => `| \`${w.file}\` | ${w.evergreen ? "Yes" : "Seasonal (Q4)"} | ${w.title} |`).join("\n")}
 
-## How to publish (about 5 minutes per article)
-1. Shopify Admin → **Online Store → Blog posts → Create blog post**. Create a new blog called **"Style Guides"** (handle \`style-guides\`) the first time.
-2. Copy the **Title** from the comment at the top of the file.
-3. Click the **\`</>\` (Show HTML)** button in the editor and paste everything *below* the comment.
-4. Under **Search engine listing**: paste the **meta description** and set the **URL handle** shown in the comment.
-5. Add the suggested tags, a featured image (a product lifestyle shot), and publish.
-6. Link the "Style Guides" blog from the main menu or footer so crawlers find it.
-
-> [!NOTE]
-> Each article ends with a \`<script type="application/ld+json">\` FAQ block. If Shopify's editor strips it on save, that's fine: the visible FAQ section is what AI engines read and quote.
-
-## Theme snippet (one-time, about 5 minutes)
-\`theme/armornglory-organization-schema.liquid\` replaces the homepage's name-only Organization schema with a full brand entity (description, Instagram/Pinterest/X/GitHub/npm \`sameAs\`, site search). Install steps are in the file's header comment.
-
-## After publishing
-- Bing Webmaster Tools → URL Submission: submit each article URL (ChatGPT Search and Copilot use Bing's index).
-- Google Search Console → URL Inspection → Request indexing.
-- Re-run \`npm run content\` after big catalog changes and update the articles so prices and products stay current.
+## Publishing to Shopify
+1. Shopify Admin -> **Online Store -> Blog posts -> Create blog post** in the **Style Guides** blog (handle \`style-guides\`, author \`Armor & Glory\`).
+2. Read the Title, URL handle, meta description, tags, and featured image URL from \`content/publish-manifest.json\`.
+3. Click **\`</>\` (Show HTML)** and paste the entire \`.html\` file as-is.
+4. Publish the AI & MCP page from \`content/pages/ai-and-mcp.html\` at \`/pages/ai-and-mcp\`.
+5. Install \`content/theme/armornglory-organization-schema.liquid\` in the active theme so Google and AI engines connect \`armornglory.com\` with GitHub, npm, Glama, and the Official MCP Registry.
 `;
 writeFileSync(join(root, "content", "README.md"), readme);
 
-console.log(`[content] Wrote ${written.length} articles to content/articles/`);
-for (const w of written) console.log(`  - ${w.slug}.html — ${w.title}`);
+console.log(`[content] Wrote ${articleEntries.length} articles + publish-manifest.json (${products.length} products)`);
+for (const w of articleEntries) console.log(`  - ${w.slug}.html (${w.evergreen ? "evergreen" : "seasonal"}) -> ${w.title}`);
