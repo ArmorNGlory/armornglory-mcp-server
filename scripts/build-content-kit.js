@@ -221,7 +221,7 @@ function writeArticle({ slug, title, metaDescription, tags, featuredImage, everg
     type: "article",
     blogTitle: "Style Guides",
     blogHandle: "style-guides",
-    author: "Armor & Glory",
+    author: "Micah Reid",
     slug,
     title,
     metaDescription,
